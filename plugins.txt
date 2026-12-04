@@ -17,7 +17,6 @@ https://github.com/Tencent/BrowserSkill
 https://github.com/plastic-labs/honcho
 https://github.com/yjh051108/dsh-routing-suite
 https://github.com/dsh-market/dsh-market
-https://github.com/YuJunZhiXue/dsh-purge
 https://github.com/liustack/modlens
 https://github.com/omdsh-dev/DSH-better-sidebar
 https://github.com/xiaobright/dsh-anchored-standard
@@ -39,7 +38,6 @@ https://github.com/Anionex/agent-vision-toolkit
 https://github.com/mem9-ai/mem9
 https://github.com/xyTom/coding-tools-mcp
 https://github.com/0xsline/awesome-deepseek-harness
-https://github.com/corrinehu/dsh-workbuddy-connect
 https://github.com/agentrq/agentrq
 https://github.com/ysr666/dsh-vision-router
 https://github.com/paean-ai/deeptide

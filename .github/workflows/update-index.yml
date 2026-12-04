@@ -53,6 +53,8 @@ jobs:
 
       - name: Generate index.json
         working-directory: .generator/apps/plugin-market-generator
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
         run: |
           before=$(./node_modules/.bin/tsx validate-index.ts "$GITHUB_WORKSPACE/index.json" "$INDEX_URL" || echo 0)
           status=0
