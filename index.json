@@ -2,15 +2,45 @@
   "format": 1,
   "title": "DSH 社群插件精選",
   "description": "從已安裝插件與 GitHub topic:dsh-plugin 熱門倉庫自動產生",
+  "metadata": {
+    "sortKeys": {
+      "github_stars": {
+        "title": {
+          "en": "GitHub stars",
+          "zh": "GitHub 星标数"
+        },
+        "order": "desc"
+      },
+      "npm_weekly_downloads": {
+        "title": {
+          "en": "npm weekly downloads",
+          "zh": "npm 周下载量"
+        },
+        "order": "desc"
+      }
+    }
+  },
   "plugins": [
     {
       "name": "@deepseek-ai/dsh-subagent-claude-code",
       "title": {
         "en": "Claude Code subagent",
+        "de": "Claude Code-Subagent",
+        "es": "Subagente Claude Code",
+        "fr": "Sous-agent Claude Code",
+        "ja": "Claude Code サブエージェント",
+        "pt": "Claude Code subagente",
+        "ru": "Субагент Claude Code",
         "zh": "Claude Code 子智能体"
       },
       "description": {
         "en": "Delegate one task to Claude Code using its native authentication and settings.",
+        "de": "Delegieren Sie eine Aufgabe an Claude Code, indem Sie dessen native Authentifizierung und Einstellungen verwenden.",
+        "es": "Delegue una tarea a Claude Code utilizando su autenticación y configuración nativas.",
+        "fr": "Déléguez une tâche à Claude Code à l’aide de son authentification et de ses paramètres natifs.",
+        "ja": "Claude Code のネイティブの認証と設定を使用して、単独のタスクを委派します。",
+        "pt": "Delegue uma tarefa a Claude Code usando sua autenticação e configurações nativas.",
+        "ru": "Делегируйте одну задачу Claude Code, используя его встроенную аутентификацию и настройки.",
         "zh": "使用 Claude Code 原生认证和设置委派单个任务。"
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMzYiIGhlaWdodD0iMzYiIHZpZXdCb3g9IjAgMCAzNiAzNiIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB4PSIxNC45ODkzIiB5PSIxNS4xODc3IiB3aWR0aD0iMTIuMjM2NSIgaGVpZ2h0PSIxMi4yMzY1IiByeD0iMiIgZmlsbD0idXJsKCNkc2hfcGx1Z2luX2FydF9SMGEpIiBmaWxsLW9wYWNpdHk9IjAuOCI+PC9yZWN0PjxyZWN0IHg9IjguODcxMDkiIHk9IjkuMDY5NyIgd2lkdGg9IjEyLjIzNjUiIGhlaWdodD0iMTIuMjM2NSIgcng9IjIiIGZpbGw9InVybCgjZHNoX3BsdWdpbl9hcnRfUjBiKSIgZmlsbC1vcGFjaXR5PSIwLjgiPjwvcmVjdD48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImRzaF9wbHVnaW5fYXJ0X1IwYSIgeDE9IjIxLjEwNzUiIHkxPSIxNS4xODc3IiB4Mj0iMjEuMTA3NSIgeTI9IjI3LjQyNDMiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj48c3RvcCBzdG9wLWNvbG9yPSIjNDVFN0E0Ij48L3N0b3A+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMDU5MDlEIj48L3N0b3A+PC9saW5lYXJHcmFkaWVudD48bGluZWFyR3JhZGllbnQgaWQ9ImRzaF9wbHVnaW5fYXJ0X1IwYiIgeDE9IjE0Ljk4OTQiIHkxPSI5LjA2OTciIHgyPSIxNC45ODk0IiB5Mj0iMjEuMzA2MyIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiPjxzdG9wIHN0b3AtY29sb3I9IiM2OUI5RkYiPjwvc3RvcD48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMzMjRERTIiPjwvc3RvcD48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48L3N2Zz4K",
@@ -19,6 +49,126 @@
         "directory": "packages/subagent/subagent-claude-code"
       },
       "versions": [
+        {
+          "version": "0.2.3-alpha.3",
+          "publishTimestamp": 1795868789,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": "0.2.3-alpha.3"
+          }
+        },
+        {
+          "version": "0.2.3-alpha.2",
+          "publishTimestamp": 1795341110,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": "0.2.3-alpha.2"
+          }
+        },
+        {
+          "version": "0.2.3-alpha.1",
+          "publishTimestamp": 1795318575,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": "0.2.3-alpha.1"
+          }
+        },
+        {
+          "version": "0.2.2-rc.5",
+          "publishTimestamp": 1795007329,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": "0.2.2-rc.5"
+          }
+        },
+        {
+          "version": "0.2.2-rc.4",
+          "publishTimestamp": 1794934552,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": "0.2.2-rc.4"
+          }
+        },
+        {
+          "version": "0.2.2-rc.3",
+          "publishTimestamp": 1794556729,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": "0.2.2-rc.3"
+          }
+        },
+        {
+          "version": "0.2.2-rc.2",
+          "publishTimestamp": 1794449409,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": "0.2.2-rc.2"
+          }
+        },
+        {
+          "version": "0.2.2-rc.1",
+          "publishTimestamp": 1793783648,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": "0.2.2-rc.1"
+          }
+        },
+        {
+          "version": "0.2.2-alpha.3",
+          "publishTimestamp": 1793691736,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": "0.2.2-alpha.3"
+          }
+        },
+        {
+          "version": "0.2.2-alpha.2",
+          "publishTimestamp": 1793127826,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": "0.2.2-alpha.2"
+          }
+        },
+        {
+          "version": "0.2.1-rc.5",
+          "publishTimestamp": 1793282829,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": "0.2.1-rc.5"
+          }
+        },
+        {
+          "version": "0.2.1-rc.4",
+          "publishTimestamp": 1793028213,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": "0.2.1-rc.4"
+          }
+        },
         {
           "version": "0.2.1-rc.3",
           "publishTimestamp": 1792741673,
@@ -319,16 +469,34 @@
             "dsh": "^0.1.0-rc.8"
           }
         }
-      ]
+      ],
+      "metadata": {
+        "sortKeys": {
+          "github_stars": 290816,
+          "npm_weekly_downloads": 19296
+        }
+      }
     },
     {
       "name": "@deepseek-ai/dsh-subagent-codex",
       "title": {
         "en": "Codex subagent",
+        "de": "Codex-Subagent",
+        "es": "Subagente Codex",
+        "fr": "Sous-agent Codex",
+        "ja": "Codex サブエージェント",
+        "pt": "Codex subagente",
+        "ru": "Субагент Codex",
         "zh": "Codex 子智能体"
       },
       "description": {
         "en": "Delegate one task to Codex using its native authentication and settings.",
+        "de": "Delegieren Sie eine Aufgabe an Codex, indem Sie dessen native Authentifizierung und Einstellungen verwenden.",
+        "es": "Delegue una tarea a Codex utilizando su autenticación y configuración nativas.",
+        "fr": "Déléguez une tâche à Codex à l’aide de son authentification et de ses paramètres natifs.",
+        "ja": "Codex のネイティブの認証と設定を使用して、単独のタスクを委派します。",
+        "pt": "Delegue uma tarefa a Codex usando sua autenticação e configurações nativas.",
+        "ru": "Делегируйте одну задачу Codex, используя его встроенную аутентификацию и настройки.",
         "zh": "使用 Codex 原生认证和设置委派单个任务。"
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMzYiIGhlaWdodD0iMzYiIHZpZXdCb3g9IjAgMCAzNiAzNiIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB4PSIxNC45ODkzIiB5PSIxNS4xODc3IiB3aWR0aD0iMTIuMjM2NSIgaGVpZ2h0PSIxMi4yMzY1IiByeD0iMiIgZmlsbD0idXJsKCNkc2hfcGx1Z2luX2FydF9SMGEpIiBmaWxsLW9wYWNpdHk9IjAuOCI+PC9yZWN0PjxyZWN0IHg9IjguODcxMDkiIHk9IjkuMDY5NyIgd2lkdGg9IjEyLjIzNjUiIGhlaWdodD0iMTIuMjM2NSIgcng9IjIiIGZpbGw9InVybCgjZHNoX3BsdWdpbl9hcnRfUjBiKSIgZmlsbC1vcGFjaXR5PSIwLjgiPjwvcmVjdD48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImRzaF9wbHVnaW5fYXJ0X1IwYSIgeDE9IjIxLjEwNzUiIHkxPSIxNS4xODc3IiB4Mj0iMjEuMTA3NSIgeTI9IjI3LjQyNDMiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj48c3RvcCBzdG9wLWNvbG9yPSIjNDVFN0E0Ij48L3N0b3A+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMDU5MDlEIj48L3N0b3A+PC9saW5lYXJHcmFkaWVudD48bGluZWFyR3JhZGllbnQgaWQ9ImRzaF9wbHVnaW5fYXJ0X1IwYiIgeDE9IjE0Ljk4OTQiIHkxPSI5LjA2OTciIHgyPSIxNC45ODk0IiB5Mj0iMjEuMzA2MyIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiPjxzdG9wIHN0b3AtY29sb3I9IiM2OUI5RkYiPjwvc3RvcD48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMzMjRERTIiPjwvc3RvcD48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48L3N2Zz4K",
@@ -337,6 +505,126 @@
         "directory": "packages/subagent/subagent-codex"
       },
       "versions": [
+        {
+          "version": "0.2.3-alpha.3",
+          "publishTimestamp": 1795868742,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": "0.2.3-alpha.3"
+          }
+        },
+        {
+          "version": "0.2.3-alpha.2",
+          "publishTimestamp": 1795341002,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": "0.2.3-alpha.2"
+          }
+        },
+        {
+          "version": "0.2.3-alpha.1",
+          "publishTimestamp": 1795318579,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": "0.2.3-alpha.1"
+          }
+        },
+        {
+          "version": "0.2.2-rc.5",
+          "publishTimestamp": 1795007280,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": "0.2.2-rc.5"
+          }
+        },
+        {
+          "version": "0.2.2-rc.4",
+          "publishTimestamp": 1794934709,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": "0.2.2-rc.4"
+          }
+        },
+        {
+          "version": "0.2.2-rc.3",
+          "publishTimestamp": 1794556919,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": "0.2.2-rc.3"
+          }
+        },
+        {
+          "version": "0.2.2-rc.2",
+          "publishTimestamp": 1794449382,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": "0.2.2-rc.2"
+          }
+        },
+        {
+          "version": "0.2.2-rc.1",
+          "publishTimestamp": 1793783694,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": "0.2.2-rc.1"
+          }
+        },
+        {
+          "version": "0.2.2-alpha.3",
+          "publishTimestamp": 1793691649,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": "0.2.2-alpha.3"
+          }
+        },
+        {
+          "version": "0.2.2-alpha.2",
+          "publishTimestamp": 1793127789,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": "0.2.2-alpha.2"
+          }
+        },
+        {
+          "version": "0.2.1-rc.5",
+          "publishTimestamp": 1793282664,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": "0.2.1-rc.5"
+          }
+        },
+        {
+          "version": "0.2.1-rc.4",
+          "publishTimestamp": 1793028045,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": "0.2.1-rc.4"
+          }
+        },
         {
           "version": "0.2.1-rc.3",
           "publishTimestamp": 1792741759,
@@ -637,7 +925,13 @@
             "dsh": "^0.1.0-rc.8"
           }
         }
-      ]
+      ],
+      "metadata": {
+        "sortKeys": {
+          "github_stars": 290816,
+          "npm_weekly_downloads": 22332
+        }
+      }
     },
     {
       "name": "@furongjun1999/dsh-memory",
@@ -659,9 +953,173 @@
           "multi-agent",
           "spatiotemporal",
           "knowledge-graph"
-        ]
+        ],
+        "sortKeys": {
+          "github_stars": 775,
+          "npm_weekly_downloads": 5382
+        }
       },
       "versions": [
+        {
+          "version": "0.11.4",
+          "publishTimestamp": 1796303708,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.1.0-rc.6"
+          }
+        },
+        {
+          "version": "0.11.3",
+          "publishTimestamp": 1796172474,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.1.0-rc.6"
+          }
+        },
+        {
+          "version": "0.11.2",
+          "publishTimestamp": 1796006153,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.1.0-rc.6"
+          }
+        },
+        {
+          "version": "0.11.1",
+          "publishTimestamp": 1795018760,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.1.0-rc.6"
+          }
+        },
+        {
+          "version": "0.10.4",
+          "publishTimestamp": 1794804559,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.1.0-rc.6"
+          }
+        },
+        {
+          "version": "0.10.3",
+          "publishTimestamp": 1794477247,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.1.0-rc.6"
+          }
+        },
+        {
+          "version": "0.10.1",
+          "publishTimestamp": 1794283741,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.1.0-rc.6"
+          }
+        },
+        {
+          "version": "0.9.23",
+          "publishTimestamp": 1793886973,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.1.0-rc.6"
+          }
+        },
+        {
+          "version": "0.9.22",
+          "publishTimestamp": 1793664545,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.1.0-rc.6"
+          }
+        },
+        {
+          "version": "0.9.21",
+          "publishTimestamp": 1793452548,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.1.0-rc.6"
+          }
+        },
+        {
+          "version": "0.9.18",
+          "publishTimestamp": 1793363849,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.1.0-rc.6"
+          }
+        },
+        {
+          "version": "0.9.17",
+          "publishTimestamp": 1793253161,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.1.0-rc.6"
+          }
+        },
+        {
+          "version": "0.9.16",
+          "publishTimestamp": 1793186020,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.1.0-rc.6"
+          }
+        },
+        {
+          "version": "0.9.15",
+          "publishTimestamp": 1793149095,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.1.0-rc.6"
+          }
+        },
+        {
+          "version": "0.9.14",
+          "publishTimestamp": 1792931699,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.1.0-rc.6"
+          }
+        },
+        {
+          "version": "0.9.13",
+          "publishTimestamp": 1792753735,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.1.0-rc.6"
+          }
+        },
         {
           "version": "0.9.12",
           "publishTimestamp": 1792716985,
@@ -1063,13 +1521,79 @@
     },
     {
       "name": "@linxin666/dsh-client-ui-git-graph",
-      "title": "@linxin666/dsh-client-ui-git-graph",
-      "description": "External dsh web GUI plugin: a blank-session git branch selector + Git graph, with real host-side git operations and guards, as a dsh profile bundle",
+      "title": {
+        "en": "Git graph",
+        "zh": "Git 图谱"
+      },
+      "description": {
+        "en": "Pick a branch and browse the commit graph.",
+        "zh": "选分支并查看提交图谱与操作"
+      },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MTIgNTEyIj4KICA8cGF0aCBmaWxsPSIjNGQ2YmZlIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiIGQ9Ik0gNjcuNSAxMjAgTCA3MC41IDEyMCBMIDcyLjUgMTIxIEwgODAuNSAxMjkgTCA4MS41IDEyOSBMIDg0LjUgMTMyIEwgODUuNSAxMzIgTCA5MC41IDEzNiBMIDkzLjUgMTM3IEwgOTUuNSAxMzkgTCAxMDEuNSAxNDIgTCAxMDMuNSAxNDIgTCAxMDYuNSAxNDQgTCAxMTEuNSAxNDUgTCAxMTIuNSAxNDYgTCAxMTUuNSAxNDYgTCAxMTkuNSAxNDggUSAxMjIuNzUgMTQ3LjI1IDEyMy41IDE0OSBMIDEyNy41IDE0OSBMIDEyOC41IDE1MCBMIDEzMy41IDE1MCBMIDEzNC41IDE1MSBMIDE0MC41IDE1MSBMIDE0MS41IDE1MiBMIDE1MC41IDE1MiBMIDE1MS41IDE1MyBMIDE2MC41IDE1MyBMIDE2MS41IDE1NCBMIDE3MS41IDE1NCBMIDE3Mi41IDE1NSBMIDE3OC41IDE1NSBMIDE3OS41IDE1NiBRIDE4My41IDE1NSAxODQuNSAxNTcgTCAxODkuNSAxNTcgUSAxOTAuNSAxNTkgMTk0LjUgMTU4IEwgMTk1LjUgMTU5IEwgMTk3LjUgMTU5IEwgMTk4LjUgMTYwIEwgMjAwLjUgMTYwIEwgMjAxLjUgMTYxIEwgMjA2LjUgMTYyIEwgMjA5LjUgMTY0IEwgMjExLjUgMTY0IEwgMjE5LjUgMTY4IEwgMjI0LjUgMTcyIEwgMjI3LjUgMTczIEwgMjQ3IDE5MS41IEwgMjQ3IDE5Mi41IEwgMjUzIDE5OS41IEwgMjU1LjUgMjA0IEwgMjU4IDIwMS41IEwgMjYzIDE5My41IEwgMjcyLjUgMTgzIEwgMjczLjUgMTgzIEwgMjgwLjUgMTc2IEwgMjgxLjUgMTc2IEwgMjkyLjUgMTY4IEwgMzAwLjUgMTY0IEwgMzAyLjUgMTY0IEwgMzA1LjUgMTYyIEwgMzA3LjUgMTYyIEwgMzA4LjUgMTYxIEwgMzEwLjUgMTYxIEwgMzE0LjUgMTU5IEwgMzE3LjUgMTU5IEwgMzE4LjUgMTU4IFEgMzIxLjc1IDE1OC43NSAzMjIuNSAxNTcgTCAzMjYuNSAxNTcgTCAzMjcuNSAxNTYgTCAzMzEuNSAxNTYgTCAzMzIuNSAxNTUgTCAzMzcuNSAxNTUgTCAzMzguNSAxNTQgTCAzNDguNSAxNTQgTCAzNDkuNSAxNTMgTCAzNTguNSAxNTMgTCAzNTkuNSAxNTIgTCAzNjguNSAxNTIgTCAzNjkuNSAxNTEgTCAzNzYuNSAxNTEgTCAzNzcuNSAxNTAgTCAzODMuNSAxNTAgTCAzODQuNSAxNDkgTCAzODguNSAxNDkgTCAzODkuNSAxNDggTCAzOTIuNSAxNDggTCAzOTMuNSAxNDcgTCAzOTYuNSAxNDcgTCAzOTcuNSAxNDYgTCAzOTkuNSAxNDYgTCA0MDAuNSAxNDUgTCA0MDUuNSAxNDQgTCA0MjMuNSAxMzUgTCA0MjYuNSAxMzIgTCA0MzEuNSAxMjkgTCA0MzkuNSAxMjEgTCA0NDEuNSAxMjAgTCA0NDQuNSAxMjAgTCA0NDggMTIzLjUgTCA0NDggMTQwLjUgTCA0NDcgMTQxLjUgTCA0NDcgMTQ5LjUgTCA0NDYgMTUwLjUgTCA0NDYgMTU0LjUgTCA0NDUgMTU1LjUgUSA0NDUuNzUgMTU4Ljc1IDQ0NCAxNTkuNSBMIDQ0NCAxNjMuNSBRIDQ0Mi4yNSAxNjQuMjUgNDQzIDE2Ny41IEwgNDQwIDE3My41IEwgNDM5IDE3OC41IEwgNDM1IDE4NS41IEwgNDM1IDE4Ny41IEwgNDMyIDE5My41IEwgNDMwIDE5NS41IEwgNDI5IDE5OC41IEwgNDI3IDIwMC41IEwgNDI1IDIwNC41IEwgNDE5IDIxMS41IEwgNDE5IDIxMi41IEwgNDAyLjUgMjI5IEwgNDAxLjUgMjI5IEwgMzk0LjUgMjM1IEwgMzkzLjUgMjM1IEwgMzg4LjUgMjM5IEwgMzg1LjUgMjQwIEwgMzgzLjUgMjQyIEwgMzcxLjUgMjQ4IEwgMzY5LjUgMjQ4IEwgMzY0LjUgMjUxIEwgMzYyLjUgMjUxIEwgMzYxLjUgMjUyIEwgMzU5LjUgMjUyIEwgMzU4LjUgMjUzIEwgMzU2LjUgMjUzIEwgMzU1LjUgMjU0IEwgMzUzLjUgMjU0IEwgMzQ5LjUgMjU2IEwgMzQyLjUgMjU3IEwgMzM4LjUgMjU5IEwgMzM1LjUgMjU5IEwgMzM0LjUgMjYwIEwgMzI3LjUgMjYxIEwgMzI2LjUgMjYyIEwgMzI0LjUgMjYyIEwgMzIzLjUgMjYzIEwgMzIxLjUgMjYzIEwgMzIwLjUgMjY0IEwgMzE4LjUgMjY0IEwgMzE3LjUgMjY1IEwgMzEyLjUgMjY2IEwgMzA5LjUgMjY4IEwgMzA3LjUgMjY4IEwgMjk1LjUgMjc1IEwgMjg4IDI4Mi41IFEgMjg3LjUgMjg2IDI4NSAyODcuNSBRIDI4NS41IDI5MCAyODQgMjkwLjUgTCAyODQgMjkzLjUgTCAyODMgMjk0LjUgTCAyODMgMzExLjUgTCAyODQgMzEyLjUgTCAyODQgMzE4LjUgTCAyODUgMzE5LjUgTCAyODUgMzIzLjUgTCAyODYgMzI0LjUgTCAyODYgMzI4LjUgUSAyODggMzI5LjUgMjg3IDMzMy41IEwgMjg4IDMzNC41IEwgMjg4IDMzNy41IEwgMjg5IDMzOC41IEwgMjg5IDM0MS41IEwgMjkwIDM0Mi41IEwgMjkwIDM0NS41IEwgMjkxIDM0Ni41IEwgMjkyIDM1My41IEwgMjkzIDM1NC41IEwgMjkzIDM1Ni41IEwgMjk1IDM2MC41IEwgMjk1IDM2My41IEwgMjk2IDM2NC41IEwgMjk2IDM2Ny41IEwgMjk3IDM2OC41IEwgMjk3IDM3MC41IEwgMjk4IDM3MS41IEwgMjk4IDM3My41IEwgMjk5IDM3NC41IEwgMjk5IDM3Ni41IEwgMzAxIDM4MC41IEwgMzAxIDM4Ni41IEwgMjk4LjUgMzg5IEwgMjk0LjUgMzkxIFEgMjkyIDM5MC41IDI5MS41IDM5MiBMIDI4Ni41IDM5MiBMIDI4NS41IDM5MyBMIDI3Mi41IDM5MyBMIDI3MS41IDM5NCBMIDI0MC41IDM5NCBMIDIzOS41IDM5MyBMIDIyNy41IDM5MyBMIDIyNi41IDM5MiBMIDIyMS41IDM5MiBRIDIyMC43NSAzOTAuMjUgMjE3LjUgMzkxIEwgMjEyIDM4Ny41IEwgMjExIDM4NS41IEwgMjExIDM4MS41IEwgMjEyIDM4MC41IFEgMjExLjUgMzc4IDIxMyAzNzcuNSBMIDIxMyAzNzQuNSBMIDIxNCAzNzMuNSBMIDIxNCAzNzEuNSBMIDIxNiAzNjcuNSBMIDIxNiAzNjQuNSBMIDIxNyAzNjMuNSBMIDIxNyAzNjEuNSBMIDIxOSAzNTcuNSBMIDIxOSAzNTQuNSBMIDIyMSAzNTAuNSBMIDIyMSAzNDcuNSBMIDIyMiAzNDYuNSBMIDIyMiAzNDMuNSBMIDIyMyAzNDIuNSBMIDIyMyAzMzkuNSBMIDIyNCAzMzguNSBMIDIyNCAzMzUuNSBMIDIyNSAzMzQuNSBRIDIyNC4yNSAzMzEuMjUgMjI2IDMzMC41IEwgMjI2IDMyNi41IEwgMjI3IDMyNS41IFEgMjI2IDMyMS41IDIyOCAzMjAuNSBMIDIyOCAzMTUuNSBMIDIyOSAzMTQuNSBMIDIyOSAyOTIuNSBMIDIyOCAyOTEuNSBMIDIyNyAyODYuNSBMIDIyNSAyODQuNSBMIDIyMyAyODAuNSBMIDIxOS41IDI3NyBMIDIxOC41IDI3NyBMIDIxMi41IDI3MiBMIDIwMi41IDI2NyBMIDIwMC41IDI2NyBMIDE5Ny41IDI2NSBMIDE5NC41IDI2NSBMIDE5My41IDI2NCBMIDE5MS41IDI2NCBMIDE5MC41IDI2MyBMIDE4OC41IDI2MyBMIDE4NC41IDI2MSBMIDE4MS41IDI2MSBMIDE4MC41IDI2MCBMIDE3My41IDI1OSBMIDE3Mi41IDI1OCBMIDE3MC41IDI1OCBMIDE2Ni41IDI1NiBMIDE1OS41IDI1NSBMIDE1OC41IDI1NCBMIDE1Ni41IDI1NCBMIDE1NS41IDI1MyBMIDE1MC41IDI1MiBMIDE0Ny41IDI1MCBMIDE0NS41IDI1MCBMIDE0Mi41IDI0OCBMIDE0MC41IDI0OCBMIDEyOC41IDI0MiBMIDEyMy41IDIzOCBMIDEyMC41IDIzNyBMIDEwOS41IDIyOCBMIDEwOC41IDIyOCBMIDk1IDIxNC41IEwgOTUgMjEzLjUgTCA4NyAyMDQuNSBMIDg0IDE5OC41IEwgODIgMTk2LjUgTCA4MCAxOTEuNSBMIDc3IDE4Ny41IEwgNzcgMTg1LjUgTCA3MiAxNzUuNSBMIDcyIDE3My41IEwgNzEgMTcyLjUgTCA3MSAxNzAuNSBMIDY5IDE2Ni41IEwgNjkgMTYzLjUgTCA2OCAxNjIuNSBRIDY4Ljc1IDE1OS4yNSA2NyAxNTguNSBMIDY3IDE1NC41IEwgNjYgMTUzLjUgTCA2NiAxNDguNSBMIDY1IDE0Ny41IEwgNjUgMTM5LjUgTCA2NCAxMzguNSBMIDY0IDEyNC41IEwgNjcuNSAxMjAgWiIvPgo8L3N2Zz4K",
       "repository": {
         "url": "https://github.com/zhu1090093659/dsh-web"
       },
       "versions": [
+        {
+          "version": "0.4.14",
+          "publishTimestamp": 1793612651,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.3"
+          }
+        },
+        {
+          "version": "0.4.13",
+          "publishTimestamp": 1793436554,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.3"
+          }
+        },
+        {
+          "version": "0.4.12",
+          "publishTimestamp": 1793233498,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.3"
+          }
+        },
+        {
+          "version": "0.4.11",
+          "publishTimestamp": 1793061940,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.3"
+          }
+        },
+        {
+          "version": "0.4.10",
+          "publishTimestamp": 1793029155,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.3"
+          }
+        },
+        {
+          "version": "0.4.9",
+          "publishTimestamp": 1792999957,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.3"
+          }
+        },
         {
           "version": "0.4.8",
           "publishTimestamp": 1792458226,
@@ -1540,7 +2064,13 @@
             "dsh": "^0.1.0-rc.6"
           }
         }
-      ]
+      ],
+      "metadata": {
+        "sortKeys": {
+          "github_stars": 10735,
+          "npm_weekly_downloads": 2976
+        }
+      }
     },
     {
       "name": "@xmanrui/dsh-im",
@@ -1580,9 +2110,69 @@
           "imessage",
           "matrix",
           "ai-office"
-        ]
+        ],
+        "sortKeys": {
+          "github_stars": 3983,
+          "npm_weekly_downloads": 17476
+        }
       },
       "versions": [
+        {
+          "version": "5.11.0",
+          "publishTimestamp": 1796239848,
+          "source": {
+            "type": "npm"
+          }
+        },
+        {
+          "version": "5.10.0",
+          "publishTimestamp": 1793724813,
+          "source": {
+            "type": "npm"
+          }
+        },
+        {
+          "version": "5.9.1",
+          "publishTimestamp": 1793464689,
+          "source": {
+            "type": "npm"
+          }
+        },
+        {
+          "version": "5.9.0",
+          "publishTimestamp": 1793439989,
+          "source": {
+            "type": "npm"
+          }
+        },
+        {
+          "version": "5.8.0",
+          "publishTimestamp": 1793293987,
+          "source": {
+            "type": "npm"
+          }
+        },
+        {
+          "version": "5.7.0",
+          "publishTimestamp": 1793125419,
+          "source": {
+            "type": "npm"
+          }
+        },
+        {
+          "version": "5.6.0",
+          "publishTimestamp": 1792806648,
+          "source": {
+            "type": "npm"
+          }
+        },
+        {
+          "version": "5.5.0",
+          "publishTimestamp": 1792780913,
+          "source": {
+            "type": "npm"
+          }
+        },
         {
           "version": "5.4.0",
           "publishTimestamp": 1792556648,
@@ -2460,14 +3050,144 @@
         "zh": "Better Sidebar"
       },
       "description": {
-        "en": "A better right sidebar — file tree, editor, changes, tasks and side chat in one column, separate for every conversation.",
-        "zh": "更好用的右侧边栏——文件树、编辑器、文件变动、任务和侧边对话都收在这一栏里，每个会话互不干扰。"
+        "en": "A better right sidebar — file tree, editor, changes, tasks and side chat in one column, separate for every conversation. Configure it in Settings → Side card (bottom-left).",
+        "zh": "更好用的右侧边栏——文件树、编辑器、文件变动、任务和侧边对话都收在这一栏里，每个会话互不干扰。侧边栏配置在左下角「设置 → 侧边卡片」中。"
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMzYiIGhlaWdodD0iMzYiIHZpZXdCb3g9IjAgMCAzNiAzNiIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KICA8cmVjdCB4PSI2LjUiIHk9IjkiIHdpZHRoPSIyMyIgaGVpZ2h0PSIxOCIgcng9IjIuNSIgZmlsbD0idXJsKCNhKSIgLz4KICA8cmVjdCB4PSIyMS41IiB5PSI5IiB3aWR0aD0iOCIgaGVpZ2h0PSIxOCIgcng9IjIuNSIgZmlsbD0idXJsKCNiKSIgLz4KICA8ZGVmcz4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0iYSIgeDE9IjYuNSIgeTE9IjkiIHgyPSIyOS41IiB5Mj0iMjciIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj4KICAgICAgPHN0b3Agc3RvcC1jb2xvcj0iIzY5QjlGRiIgLz4KICAgICAgPHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMzI0REUyIiAvPgogICAgPC9saW5lYXJHcmFkaWVudD4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0iYiIgeDE9IjI1LjUiIHkxPSI5IiB4Mj0iMjUuNSIgeTI9IjI3IiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+CiAgICAgIDxzdG9wIHN0b3AtY29sb3I9IiM0NUU3QTQiIC8+CiAgICAgIDxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzA1OTA5RCIgLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgPC9kZWZzPgo8L3N2Zz4K",
       "repository": {
         "url": "https://github.com/omdsh-dev/DSH-better-sidebar"
       },
       "versions": [
+        {
+          "version": "0.34.0-alpha.3",
+          "publishTimestamp": 1796369509,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.3-alpha.3 <0.3.0"
+          }
+        },
+        {
+          "version": "0.34.0-alpha.2",
+          "publishTimestamp": 1795959639,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.3-alpha.3 <0.3.0"
+          }
+        },
+        {
+          "version": "0.34.0-alpha.1",
+          "publishTimestamp": 1795788252,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.3-alpha.2 <0.3.0"
+          }
+        },
+        {
+          "version": "0.34.0-alpha.0",
+          "publishTimestamp": 1795675261,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.3-alpha.2 <0.3.0"
+          }
+        },
+        {
+          "version": "0.33.0",
+          "publishTimestamp": 1795508546,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.3 <0.3.0"
+          }
+        },
+        {
+          "version": "0.32.1",
+          "publishTimestamp": 1794491586,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": "^0.2.2-rc.2"
+          }
+        },
+        {
+          "version": "0.32.0",
+          "publishTimestamp": 1794468141,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": "^0.2.2-rc.1"
+          }
+        },
+        {
+          "version": "0.31.1",
+          "publishTimestamp": 1794406078,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": "^0.2.2-rc.1"
+          }
+        },
+        {
+          "version": "0.31.0",
+          "publishTimestamp": 1794404920,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": "^0.2.2-rc.1"
+          }
+        },
+        {
+          "version": "0.30.1",
+          "publishTimestamp": 1793848027,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": "^0.2.2-rc.1"
+          }
+        },
+        {
+          "version": "0.30.0",
+          "publishTimestamp": 1793804506,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": "^0.2.2-rc.1"
+          }
+        },
+        {
+          "version": "0.28.2",
+          "publishTimestamp": 1793114071,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": "^0.2.1-rc.1"
+          }
+        },
+        {
+          "version": "0.28.1",
+          "publishTimestamp": 1793008660,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": "^0.2.1-rc.1"
+          }
+        },
         {
           "version": "0.28.0",
           "publishTimestamp": 1792218651,
@@ -2788,17 +3508,35 @@
             "dsh": "^0.1.0-rc.6"
           }
         }
-      ]
+      ],
+      "metadata": {
+        "sortKeys": {
+          "github_stars": 5424,
+          "npm_weekly_downloads": 61673
+        }
+      }
     },
     {
       "name": "dsh-context",
       "title": {
         "en": "Context (dsh-context)",
+        "de": "Kontext (dsh-context)",
+        "es": "Contexto (dsh-context)",
+        "fr": "Contexte (dsh-context)",
+        "ja": "コンテキスト (dsh-context)",
+        "pt": "Contexto (dsh-context)",
+        "ru": "Контекст (dsh-context)",
         "zh": "上下文 (dsh-context)"
       },
       "description": {
-        "en": "Context insights and management, with dashboard, browser, dynamics and commands, for understanding how the context composites, and how it evolves.",
-        "zh": "上下文洞察与管理插件：提供跨会话的上下文仪表盘、上下文浏览器、上下文动态、/context 命令，看清上下文的构成与演变。"
+        "en": "DeepSeek Harness officially recommended context insight and management plugin provides a context browser, context trends, a multi-agent collaboration view, key context event insights, cross-session statistics, and tool call and command activity, giving you a complete picture of context composition, token usage, and evolution.",
+        "de": "Offiziell von DeepSeek Harness empfohlenes Plugin für Kontext-Einblicke und -Verwaltung: Kontext-Browser, Kontexttrends, Ansicht der Multi-Agenten-Zusammenarbeit, Analysen wichtiger Kontextereignisse, sitzungsübergreifende Statistiken sowie Aktivitäten von Tool-Aufrufen und Befehlen, für einen vollständigen Überblick über Kontextaufbau, Token-Nutzung und die Entwicklung des Kontexts.",
+        "es": "Plugin de análisis y gestión del contexto recomendado oficialmente por DeepSeek Harness: ofrece un explorador de contexto, tendencias del contexto, una vista de colaboración multiagente, análisis de eventos clave del contexto, estadísticas entre sesiones y actividad de llamadas a herramientas y comandos, para comprender por completo la composición del contexto, el uso de tokens y su evolución.",
+        "fr": "Plugin d’analyse et de gestion du contexte officiellement recommandé par DeepSeek Harness : il propose un explorateur de contexte, des tendances du contexte, une vue de collaboration multi-agents, une analyse des événements clés du contexte, des statistiques entre sessions et le suivi des appels d’outils et des commandes, pour comprendre pleinement la composition du contexte, l’utilisation des tokens et l’évolution du contexte.",
+        "ja": "DeepSeek Harness公式推奨のコンテキスト把握・管理プラグイン：コンテキストブラウザー、コンテキストの推移、マルチエージェント連携ビュー、重要なコンテキストイベントの詳細分析、セッション横断統計、ツール呼び出しとコマンドの動向を提供し、コンテキストの構成、トークン使用量、変遷を包括的に把握できます。",
+        "pt": "Plugin de insights e gerenciamento de contexto oficialmente recomendado pelo DeepSeek Harness: oferece navegador de contexto, tendências de contexto, visualização da colaboração multiagente, análise de eventos importantes do contexto, estatísticas entre sessões e atividade de chamadas de ferramentas e comandos, para compreender completamente a composição do contexto, o uso de tokens e a evolução do contexto.",
+        "ru": "Официально рекомендуемый DeepSeek Harness плагин для анализа и управления контекстом: обозреватель контекста, тенденции контекста, представление взаимодействия агентов, анализ ключевых событий контекста, статистика по всем сессиям, а также динамика вызовов инструментов и команд — полное понимание состава контекста, использования токенов и его развития.",
+        "zh": "DeepSeek Harness官方推荐的上下文洞察与管理插件：提供上下文浏览器、上下文趋势、多Agent协作视图、关键上下文事件透视、跨会话统计，以及工具调用与命令动态，全面掌握上下文构成、Token使用与演变。"
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDI0IDEwMjQiPgogIDxwYXRoIGQ9Ik04OTkuOTg0IDE5Ljg3M2gtMy40NTJjLTI2LjEyMyAwLTQ3LjI5NiAyMS4xNzItNDcuMjk2IDQ3LjI5NnY4ODguNTA4YzAgMjYuMTI3IDIxLjE3MyA0Ny4yOTggNDcuMjk2IDQ3LjI5OGgzLjQ1MmMyNi4xMTkgMCA0Ny4yOTctMjEuMTcxIDQ3LjI5Ny00Ny4yOThWNjcuMTY5YzAtMjYuMTI0LTIxLjE3Ny00Ny4yOTYtNDcuMjk3LTQ3LjI5NnoiIGZpbGw9IiM0QTU2OTkiLz4KICA8cGF0aCBkPSJNMTMyLjY0MyAxOS44NzNoLTMuNDQ5Yy0yNi4xMiAwLTQ3LjI5NiAyMS4xNzItNDcuMjk2IDQ3LjI5NnY4ODguNTA4YzAgMjYuMTI3IDIxLjE3NyA0Ny4yOTggNDcuMjk2IDQ3LjI5OGgzLjQ0OWMyNi4xMjMgMCA0Ny4yOTktMjEuMTcxIDQ3LjI5OS00Ny4yOThWNjcuMTY5YzAtMjYuMTI0LTIxLjE3Ni00Ny4yOTYtNDcuMjk5LTQ3LjI5NnoiIGZpbGw9IiNDNDVGQTAiLz4KICA8cGF0aCBkPSJNODk5LjQ2MyAxOS44NzNIMTI5LjE5NGMtMjYuMTIgMC00Ny4yOTYgMjEuMTcyLTQ3LjI5NiA0Ny4yOTZ2My4zNzdjMCAyNi4xMiAyMS4xNzcgNDcuMjk5IDQ3LjI5NiA0Ny4yOTloNzcwLjI2OWMyNi4xMjMgMCA0Ny4yOTYtMjEuMTc5IDQ3LjI5Ni00Ny4yOTl2LTMuMzc3YzAtMjYuMTI0LTIxLjE3My00Ny4yOTYtNDcuMjk2LTQ3LjI5NnoiIGZpbGw9IiM2Mjc3QkEiLz4KICA8cGF0aCBkPSJNODk5LjQ2MyA5MDUuMDA2SDEyOS4xOTRjLTI2LjEyIDAtNDcuMjk2IDIxLjE3LTQ3LjI5NiA0Ny4yOXYzLjM4MWMwIDI2LjEyNyAyMS4xNzcgNDcuMjk4IDQ3LjI5NiA0Ny4yOThoNzcwLjI2OWMyNi4xMjMgMCA0Ny4yOTYtMjEuMTcxIDQ3LjI5Ni00Ny4yOTh2LTMuMzgxYzAtMjYuMTItMjEuMTczLTQ3LjI5LTQ3LjI5Ni00Ny4yOXoiIGZpbGw9IiNDNDVGQTAiLz4KICA8cGF0aCBkPSJNNzE3Ljk2MiA1NDMuMTUzSDU0Mi4wNDdjLTI2LjEyMSAwLTQ3LjI5OCAyMS4xNzUtNDcuMjk4IDQ3LjI5N3YzLjcyNGMwIDI2LjEyMyAyMS4xNzcgNDcuMjkzIDQ3LjI5OCA0Ny4yOTNoMTc1LjkxNWMyNi4xMjEgMCA0Ny4yOTctMjEuMTcgNDcuMjk3LTQ3LjI5M3YtMy43MjRjMC0yNi4xMjItMjEuMTc2LTQ3LjI5Ny00Ny4yOTctNDcuMjk3eiIgZmlsbD0iI0U1NTk0RiIvPgogIDxwYXRoIGQ9Ik02ODkuMjY4IDE5OC44NDlINTEzLjM1NWMtMjYuMTIyIDAtNDcuMjk4IDIxLjE3NS00Ny4yOTggNDcuMjk3djMuNzIyYzAgMjYuMTIgMjEuMTc2IDQ3LjI5NyA0Ny4yOTggNDcuMjk3aDE3NS45MTJjMjYuMTIyIDAgNDcuMjk4LTIxLjE3NyA0Ny4yOTgtNDcuMjk3di0zLjcyMmMwLTI2LjEyMi0yMS4xNzUtNDcuMjk3LTQ3LjI5Ny00Ny4yOTd6IiBmaWxsPSIjRjBEMDQzIi8+CiAgPHBhdGggZD0iTTc1Ny43ODkgMzUzLjA4MUgyNjEuMTdjLTI2LjEyMSAwLTQ3LjI5NyAyMS4xNzItNDcuMjk3IDQ3LjI5NnYzLjM3N2MwIDI2LjEyMSAyMS4xNzcgNDcuMjk5IDQ3LjI5NyA0Ny4yOTloNDk2LjYxOWMyNi4xMjEgMCA0Ny4yOTYtMjEuMTc4IDQ3LjI5Ni00Ny4yOTl2LTMuMzc3YzAtMjYuMTI1LTIxLjE3NS00Ny4yOTYtNDcuMjk2LTQ3LjI5NnoiIGZpbGw9IiNFNTU5NEYiLz4KICA8cGF0aCBkPSJNNzYyLjYzOCA3MjYuMjI1aC00OTYuNjJjLTI2LjEyIDAtNDcuMjk0IDIxLjE4LTQ3LjI5NCA0Ny4zMDF2My4zNzdjMCAyNi4xMiAyMS4xNzQgNDcuMyA0Ny4yOTQgNDcuM2g0OTYuNjJjMjYuMTIyIDAgNDcuMjk2LTIxLjE4IDQ3LjI5Ni00Ny4zdi0zLjM3N2MwLTI2LjEyMi0yMS4xNzQtNDcuMzAxLTQ3LjI5Ni00Ny4zMDF6IiBmaWxsPSIjNjI3N0JBIi8+CiAgPHBhdGggZD0iTTM1NS43MzQgNTQzLjMyOEgyODEuNDFjLTI2LjEyMiAwLTQ3LjI5NyAyMS4xNy00Ny4yOTcgNDcuMjkzdjMuMzc4YzAgMjYuMTE4IDIxLjE3NSA0Ny4yOTcgNDcuMjk3IDQ3LjI5N2g3NC4zMjRjMjYuMTIzIDAgNDcuMjk2LTIxLjE3OSA0Ny4yOTYtNDcuMjk3di0zLjM3OGMwLTI2LjEyMy0yMS4xNzQtNDcuMjkzLTQ3LjI5Ni00Ny4yOTN6IiBmaWxsPSIjRjM5QTJCIi8+CiAgPHBhdGggZD0iTTMzNC44NSAyNDguMDA2bS00OC45ODYgMGE0OC45ODYgNDguOTg2IDAgMSAwIDk3Ljk3MiAwIDQ4Ljk4NiA0OC45ODYgMCAxIDAtOTcuOTcyIDBaIiBmaWxsPSIjRjM5QTJCIi8+Cjwvc3ZnPgo=",
       "author": "bowenliang123",
@@ -2815,9 +3553,333 @@
           "context",
           "token",
           "ui"
-        ]
+        ],
+        "sortKeys": {
+          "github_stars": 5638,
+          "npm_weekly_downloads": 106488
+        }
       },
       "versions": [
+        {
+          "version": "0.90.1",
+          "publishTimestamp": 1796236774,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.2 || >=0.2.1-rc.2 || >=0.2.2-rc.1 || >=0.2.3-alpha.3"
+          }
+        },
+        {
+          "version": "0.90.0",
+          "publishTimestamp": 1796087439,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.2 || >=0.2.1-rc.2 || >=0.2.2-rc.1 || >=0.2.3-alpha.3"
+          }
+        },
+        {
+          "version": "0.89.0",
+          "publishTimestamp": 1796024487,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.2 || >=0.2.1-rc.2 || >=0.2.2-rc.1 || >=0.2.3-alpha.3"
+          }
+        },
+        {
+          "version": "0.88.0",
+          "publishTimestamp": 1795830334,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.2 || >=0.2.1-rc.2 || >=0.2.2-rc.1"
+          }
+        },
+        {
+          "version": "0.87.2",
+          "publishTimestamp": 1795662854,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.2 || >=0.2.1-rc.2 || >=0.2.2-rc.1"
+          }
+        },
+        {
+          "version": "0.87.1",
+          "publishTimestamp": 1795371681,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.2 || >=0.2.1-rc.2 || >=0.2.2-rc.1"
+          }
+        },
+        {
+          "version": "0.87.0",
+          "publishTimestamp": 1795241214,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.2 || >=0.2.1-rc.2 || >=0.2.2-rc.1"
+          }
+        },
+        {
+          "version": "0.86.0",
+          "publishTimestamp": 1795022418,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.2 || >=0.2.1-rc.2 || >=0.2.2-rc.1"
+          }
+        },
+        {
+          "version": "0.85.1",
+          "publishTimestamp": 1794768513,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.2 || >=0.2.1-rc.2 || >=0.2.2-rc.1"
+          }
+        },
+        {
+          "version": "0.85.0",
+          "publishTimestamp": 1794766273,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.2 || >=0.2.1-rc.2 || >=0.2.2-rc.1"
+          }
+        },
+        {
+          "version": "0.84.1",
+          "publishTimestamp": 1794540314,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.2 || >=0.2.1-rc.2 || >=0.2.2-rc.1"
+          }
+        },
+        {
+          "version": "0.84.0",
+          "publishTimestamp": 1794479323,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.2 || >=0.2.1-rc.2 || >=0.2.2-rc.1"
+          }
+        },
+        {
+          "version": "0.83.1",
+          "publishTimestamp": 1794272083,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.2 || >=0.2.1-rc.2 || >=0.2.2-rc.1"
+          }
+        },
+        {
+          "version": "0.83.0",
+          "publishTimestamp": 1794159997,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.2 || >=0.2.1-rc.2 || >=0.2.2-rc.1"
+          }
+        },
+        {
+          "version": "0.82.2",
+          "publishTimestamp": 1794050963,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.2 || >=0.2.1-rc.2 || >=0.2.2-rc.1"
+          }
+        },
+        {
+          "version": "0.82.1",
+          "publishTimestamp": 1793957493,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.2 || >=0.2.1-rc.2 || >=0.2.2-rc.1"
+          }
+        },
+        {
+          "version": "0.82.0",
+          "publishTimestamp": 1793872142,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.2 || >=0.2.1-rc.2 || >=0.2.2-rc.1"
+          }
+        },
+        {
+          "version": "0.81.2",
+          "publishTimestamp": 1793820795,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.2 || >=0.2.1-rc.2 || >=0.2.2-rc.1"
+          }
+        },
+        {
+          "version": "0.81.1",
+          "publishTimestamp": 1793815853,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.2 || >=0.2.1-rc.2 || >=0.2.2-rc.1"
+          }
+        },
+        {
+          "version": "0.81.0",
+          "publishTimestamp": 1793750946,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.2 || >=0.2.1-rc.2 || >=0.2.2-alpha.3"
+          }
+        },
+        {
+          "version": "0.80.3",
+          "publishTimestamp": 1793707958,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.2 || >=0.2.1-rc.2 || >=0.2.2-alpha.3"
+          }
+        },
+        {
+          "version": "0.80.2",
+          "publishTimestamp": 1793645545,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.2 || >=0.2.1-rc.2"
+          }
+        },
+        {
+          "version": "0.80.1",
+          "publishTimestamp": 1793643828,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.2 || >=0.2.1-rc.2"
+          }
+        },
+        {
+          "version": "0.80.0",
+          "publishTimestamp": 1793638846,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.2 || >=0.2.1-rc.2"
+          }
+        },
+        {
+          "version": "0.79.0",
+          "publishTimestamp": 1793515328,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.2 || >=0.2.1-rc.2"
+          }
+        },
+        {
+          "version": "0.78.2",
+          "publishTimestamp": 1793324039,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.2 || >=0.2.1-rc.2"
+          }
+        },
+        {
+          "version": "0.78.1",
+          "publishTimestamp": 1793266408,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.2 || >=0.2.1-rc.2"
+          }
+        },
+        {
+          "version": "0.78.0",
+          "publishTimestamp": 1793200999,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.2 || >=0.2.1-rc.2"
+          }
+        },
+        {
+          "version": "0.77.0",
+          "publishTimestamp": 1792947308,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.2 || >=0.2.1-rc.2"
+          }
+        },
+        {
+          "version": "0.76.0",
+          "publishTimestamp": 1792911305,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.2 || >=0.2.1-rc.2"
+          }
+        },
+        {
+          "version": "0.75.1",
+          "publishTimestamp": 1792823136,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.2 || >=0.2.1-rc.2"
+          }
+        },
+        {
+          "version": "0.75.0",
+          "publishTimestamp": 1792775377,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.2 || >=0.2.1-rc.2"
+          }
+        },
         {
           "version": "0.74.0",
           "publishTimestamp": 1792564805,
@@ -4148,7 +5210,7 @@
         "zh": "费用计量 (dsh-cost-meter)"
       },
       "description": {
-        "en": "DeepSeek Harness 会话费用统计插件:本会话成本、当日费用、历史记录与官方价格同步,支持多厂商多模型价格计费(内置 170+ 模型 ID 价格目录与自动匹配)、主流 Coding Plan 订阅额度查询与显示(14 家,含 WorkBuddy 官方积分、OpenDesign 工作区查询、含小米 MiMo Token Plan 控制台 Cookie 查询、SCNet Token Plan 本地 Credits 计量与火山方舟 Volcano Ark Coding Plan AK/SK 签名查询)、自定义 Provider 余额查询(可配任意 HTTP 端点)与余额进度条、峰谷计价时段显示与切换前弹窗/系统通知提醒(位置/提前量/类型可配),界面中英双语。Session cost tracking plugin for DeepSeek Harness: per-conversation cost, daily totals, history and official price sync, with multi-vendor model pricing (built-in 170+ model-ID catalog with auto-matching), Coding Plan quota queries & display for 14 vendors (incl. WorkBuddy official credits, OpenDesign workspace queries, Xiaomi MiMo Token Plan via console cookie, local credits metering for the SCNet Token Plan and Volcano Ark Coding Plan via AK/SK signature), plan/API dual-track billing with per-1% & full-window Token Plan usage estimates, custom provider balance lookup (configurable HTTP endpoint) and balance progress bar, plus peak/off-peak pricing display with pre-switch popup & system-notification alerts (position / lead time / type configurable), in a bilingual (Chinese/English) UI.",
+        "en": "DeepSeek Harness 会话费用统计插件:本会话成本、当日费用、历史记录与官方价格同步,支持多厂商多模型价格计费(内置 170+ 模型 ID 价格目录与自动匹配)、主流 Coding Plan 订阅额度查询与显示(18 家,含 Ollama Cloud、WorkBuddy 官方积分、OpenDesign 工作区查询、含小米 MiMo Token Plan 控制台 Cookie 查询、SCNet Token Plan 本地 Credits 计量与火山方舟 Volcano Ark Coding Plan AK/SK 签名查询)、自定义 Provider 余额查询(可配任意 HTTP 端点)与余额进度条、峰谷计价时段显示与切换前弹窗/系统通知提醒(位置/提前量/类型可配),界面中英双语。Session cost tracking plugin for DeepSeek Harness: per-conversation cost, daily totals, history and official price sync, with multi-vendor model pricing (built-in 170+ model-ID catalog with auto-matching), Coding Plan quota queries & display for 18 providers (including Ollama Cloud, WorkBuddy official credits, OpenDesign workspace queries, Xiaomi MiMo Token Plan via console cookie, local credits metering for the SCNet Token Plan and Volcano Ark Coding Plan via AK/SK signature), plan/API dual-track billing with per-1% & full-window Token Plan usage estimates, custom provider balance lookup (configurable HTTP endpoint) and balance progress bar, plus peak/off-peak pricing display with pre-switch popup & system-notification alerts (position / lead time / type configurable), in a bilingual (Chinese/English) UI.",
         "zh": "费用计量：按会话统计 token 与成本，含各厂商余额与峰谷计价提醒"
       },
       "homepage": "https://github.com/Han-1413141/dsh-cost-meter#readme",
@@ -4171,9 +5233,753 @@
           "zh",
           "en",
           "language"
-        ]
+        ],
+        "sortKeys": {
+          "github_stars": 793,
+          "npm_weekly_downloads": 36497
+        }
       },
       "versions": [
+        {
+          "version": "1.9.103",
+          "publishTimestamp": 1796297604,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.1 <0.3.0-0"
+          }
+        },
+        {
+          "version": "1.9.102",
+          "publishTimestamp": 1796261535,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.1 <0.3.0-0"
+          }
+        },
+        {
+          "version": "1.9.101",
+          "publishTimestamp": 1796212417,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.1 <0.3.0-0"
+          }
+        },
+        {
+          "version": "1.9.100",
+          "publishTimestamp": 1796011587,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.1 <0.3.0-0"
+          }
+        },
+        {
+          "version": "1.9.99",
+          "publishTimestamp": 1795968170,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.1 <0.3.0-0"
+          }
+        },
+        {
+          "version": "1.9.98",
+          "publishTimestamp": 1795949158,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.1 <0.3.0-0"
+          }
+        },
+        {
+          "version": "1.9.97",
+          "publishTimestamp": 1795880967,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.1 <0.3.0-0"
+          }
+        },
+        {
+          "version": "1.9.96",
+          "publishTimestamp": 1795860658,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.1 <0.3.0-0"
+          }
+        },
+        {
+          "version": "1.9.95",
+          "publishTimestamp": 1795845131,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.1 <0.3.0-0"
+          }
+        },
+        {
+          "version": "1.9.94",
+          "publishTimestamp": 1795700042,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.1 <0.3.0-0"
+          }
+        },
+        {
+          "version": "1.9.93",
+          "publishTimestamp": 1795672133,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.1 <0.3.0-0"
+          }
+        },
+        {
+          "version": "1.9.92",
+          "publishTimestamp": 1795598235,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.1 <0.3.0-0"
+          }
+        },
+        {
+          "version": "1.9.91",
+          "publishTimestamp": 1795593491,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.1 <0.3.0-0"
+          }
+        },
+        {
+          "version": "1.9.90",
+          "publishTimestamp": 1795583552,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.1 <0.3.0-0"
+          }
+        },
+        {
+          "version": "1.9.89",
+          "publishTimestamp": 1795532070,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.1 <0.3.0-0"
+          }
+        },
+        {
+          "version": "1.9.88",
+          "publishTimestamp": 1795521471,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.1 <0.3.0-0"
+          }
+        },
+        {
+          "version": "1.9.87",
+          "publishTimestamp": 1795451951,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.1 <0.3.0-0"
+          }
+        },
+        {
+          "version": "1.9.86",
+          "publishTimestamp": 1795442553,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.1 <0.3.0-0"
+          }
+        },
+        {
+          "version": "1.9.85",
+          "publishTimestamp": 1795358630,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.1 <0.3.0-0"
+          }
+        },
+        {
+          "version": "1.9.84",
+          "publishTimestamp": 1795351209,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.1 <0.3.0-0"
+          }
+        },
+        {
+          "version": "1.9.83",
+          "publishTimestamp": 1795327600,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.1 <0.3.0-0"
+          }
+        },
+        {
+          "version": "1.9.82",
+          "publishTimestamp": 1795258202,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.1 <0.3.0-0"
+          }
+        },
+        {
+          "version": "1.9.81",
+          "publishTimestamp": 1795182823,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.1 <0.3.0-0"
+          }
+        },
+        {
+          "version": "1.9.80",
+          "publishTimestamp": 1795161971,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.1 <0.3.0-0"
+          }
+        },
+        {
+          "version": "1.9.79",
+          "publishTimestamp": 1795155543,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.1 <0.3.0-0"
+          }
+        },
+        {
+          "version": "1.9.78",
+          "publishTimestamp": 1795153996,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.1 <0.3.0-0"
+          }
+        },
+        {
+          "version": "1.9.77",
+          "publishTimestamp": 1795078154,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.1 <0.3.0-0"
+          }
+        },
+        {
+          "version": "1.9.76",
+          "publishTimestamp": 1795076503,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.1 <0.3.0-0"
+          }
+        },
+        {
+          "version": "1.9.75",
+          "publishTimestamp": 1795073882,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.1 <0.3.0-0"
+          }
+        },
+        {
+          "version": "1.9.74",
+          "publishTimestamp": 1795062815,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.1 <0.3.0-0"
+          }
+        },
+        {
+          "version": "1.9.73",
+          "publishTimestamp": 1794979913,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.1 <0.3.0-0"
+          }
+        },
+        {
+          "version": "1.9.72",
+          "publishTimestamp": 1794919588,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.1 <0.3.0-0"
+          }
+        },
+        {
+          "version": "1.9.71",
+          "publishTimestamp": 1794917464,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.1 <0.3.0-0"
+          }
+        },
+        {
+          "version": "1.9.70",
+          "publishTimestamp": 1794834470,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.1 <0.3.0-0"
+          }
+        },
+        {
+          "version": "1.9.69",
+          "publishTimestamp": 1794828859,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.1 <0.3.0-0"
+          }
+        },
+        {
+          "version": "1.9.68",
+          "publishTimestamp": 1794802487,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.1 <0.3.0-0"
+          }
+        },
+        {
+          "version": "1.9.67",
+          "publishTimestamp": 1794756592,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.1 <0.3.0-0"
+          }
+        },
+        {
+          "version": "1.9.66",
+          "publishTimestamp": 1794727780,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.1 <0.3.0-0"
+          }
+        },
+        {
+          "version": "1.9.65",
+          "publishTimestamp": 1794639222,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.1 <0.3.0-0"
+          }
+        },
+        {
+          "version": "1.9.64",
+          "publishTimestamp": 1794320098,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.1 <0.3.0-0"
+          }
+        },
+        {
+          "version": "1.9.63",
+          "publishTimestamp": 1794317328,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.1 <0.3.0-0"
+          }
+        },
+        {
+          "version": "1.9.62",
+          "publishTimestamp": 1794217029,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.1 <0.3.0-0"
+          }
+        },
+        {
+          "version": "1.9.61",
+          "publishTimestamp": 1794199917,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.1 <0.3.0-0"
+          }
+        },
+        {
+          "version": "1.9.60",
+          "publishTimestamp": 1794144124,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.1 <0.3.0-0"
+          }
+        },
+        {
+          "version": "1.9.59",
+          "publishTimestamp": 1794139613,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.1 <0.3.0-0"
+          }
+        },
+        {
+          "version": "1.9.58",
+          "publishTimestamp": 1793853846,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.1 <0.3.0-0"
+          }
+        },
+        {
+          "version": "1.9.57",
+          "publishTimestamp": 1793803780,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.1 <0.3.0-0"
+          }
+        },
+        {
+          "version": "1.9.56",
+          "publishTimestamp": 1793796849,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.1 <0.3.0-0"
+          }
+        },
+        {
+          "version": "1.9.55",
+          "publishTimestamp": 1793768705,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.1 <0.3.0-0"
+          }
+        },
+        {
+          "version": "1.9.54",
+          "publishTimestamp": 1793715999,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.1 <0.3.0-0"
+          }
+        },
+        {
+          "version": "1.9.53",
+          "publishTimestamp": 1793714397,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.1 <0.3.0-0"
+          }
+        },
+        {
+          "version": "1.9.52",
+          "publishTimestamp": 1793705684,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.1 <0.3.0-0"
+          }
+        },
+        {
+          "version": "1.9.51",
+          "publishTimestamp": 1793684668,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.1 <0.3.0-0"
+          }
+        },
+        {
+          "version": "1.9.50",
+          "publishTimestamp": 1793620331,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.1 <0.3.0-0"
+          }
+        },
+        {
+          "version": "1.9.49",
+          "publishTimestamp": 1793596615,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.1 <0.3.0-0"
+          }
+        },
+        {
+          "version": "1.9.48",
+          "publishTimestamp": 1793540532,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.1 <0.3.0-0"
+          }
+        },
+        {
+          "version": "1.9.47",
+          "publishTimestamp": 1793502252,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.1 <0.3.0-0"
+          }
+        },
+        {
+          "version": "1.9.46",
+          "publishTimestamp": 1793255545,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.1 <0.3.0-0"
+          }
+        },
+        {
+          "version": "1.9.45",
+          "publishTimestamp": 1793253378,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.1 <0.3.0-0"
+          }
+        },
+        {
+          "version": "1.9.44",
+          "publishTimestamp": 1793191159,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.1 <0.3.0-0"
+          }
+        },
+        {
+          "version": "1.9.42",
+          "publishTimestamp": 1793171152,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.1 <0.3.0-0"
+          }
+        },
+        {
+          "version": "1.9.41",
+          "publishTimestamp": 1792987849,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.1 <0.3.0-0"
+          }
+        },
+        {
+          "version": "1.9.40",
+          "publishTimestamp": 1792946376,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.1 <0.3.0-0"
+          }
+        },
+        {
+          "version": "1.9.39",
+          "publishTimestamp": 1792904815,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.1 <0.3.0-0"
+          }
+        },
+        {
+          "version": "1.9.38",
+          "publishTimestamp": 1792900164,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.1 <0.3.0-0"
+          }
+        },
+        {
+          "version": "1.9.37",
+          "publishTimestamp": 1792898526,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.1 <0.3.0-0"
+          }
+        },
+        {
+          "version": "1.9.36",
+          "publishTimestamp": 1792843761,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.1 <0.3.0-0"
+          }
+        },
+        {
+          "version": "1.9.35",
+          "publishTimestamp": 1792839212,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.1 <0.3.0-0"
+          }
+        },
+        {
+          "version": "1.9.34",
+          "publishTimestamp": 1792831837,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.1 <0.3.0-0"
+          }
+        },
+        {
+          "version": "1.9.33",
+          "publishTimestamp": 1792821772,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.1 <0.3.0-0"
+          }
+        },
+        {
+          "version": "1.9.32",
+          "publishTimestamp": 1792819974,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.1 <0.3.0-0"
+          }
+        },
+        {
+          "version": "1.9.31",
+          "publishTimestamp": 1792765055,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.1 <0.3.0-0"
+          }
+        },
+        {
+          "version": "1.9.30",
+          "publishTimestamp": 1792754603,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.1 <0.3.0-0"
+          }
+        },
+        {
+          "version": "1.9.29",
+          "publishTimestamp": 1792751617,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.1 <0.3.0-0"
+          }
+        },
         {
           "version": "1.9.28",
           "publishTimestamp": 1792738578,
@@ -5596,10 +7402,22 @@
       "name": "dsh-rewind-plugin",
       "title": {
         "en": "Conversation rewind",
+        "de": "Unterhaltung zurückspulen",
+        "es": "Rebobinado de la conversación",
+        "fr": "Rembobinage de la conversation",
+        "ja": "会話の巻き戻し",
+        "pt": "Rebobinar conversa",
+        "ru": "Откат беседы",
         "zh": "对话回退"
       },
       "description": {
         "en": "Rewind to an earlier message, optionally restoring workspace files.",
+        "de": "Spulen Sie zu einer früheren Nachricht zurück und stellen Sie optional Arbeitsbereichsdateien wieder her.",
+        "es": "Rebobina hasta un mensaje anterior y, opcionalmente, restaura los archivos del espacio de trabajo.",
+        "fr": "Rembobinez jusqu’à un message antérieur, avec restauration facultative des fichiers de l’espace de travail.",
+        "ja": "以前のメッセージまで巻き戻します。ワークスペースのファイルもあわせて復元できます。",
+        "pt": "Rebobine até uma mensagem anterior e, opcionalmente, restaure os arquivos do espaço de trabalho.",
+        "ru": "Откатитесь к более раннему сообщению и при необходимости восстановите файлы рабочей области.",
         "zh": "把对话回退到更早的消息，可选一并还原工作区文件。"
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMzYiIGhlaWdodD0iMzYiIHZpZXdCb3g9IjAgMCAzNiAzNiIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KICA8IS0tIExheW91dCBmb2xsb3dzIHRoZSB0ZXJtaW5hbCBjYXJkIGdseXBoIChwYWNrYWdlcy9jbGllbnQvdWktc2lkZWJhci10ZXJtaW5hbCk6CiAgICAgICBhIHJvdW5kZWQgdGlsZSBpbnNldCBmcm9tIHRoZSBjYW52YXMgd2l0aCBhIHdoaXRlIHJvdW5kLWNhcHBlZCBwcm9tcHQuIFRoZQogICAgICAgZmlsbCBmb2xsb3dzIHRoZSBTdWJhZ2VudCBwbHVnaW4gYXJ0d29yawogICAgICAgKHBhY2thZ2VzL2NsaWVudC91aS1wcmltaXRpdmVzL3NyYy9wbHVnaW4tYXJ0d29yay50c3gpLCB3aG9zZSBibHVlIHNxdWFyZQogICAgICAgY2FycmllcyB0aGUgc2FtZSB2ZXJ0aWNhbCBsaWdodC10by1kYXJrIGdyYWRpZW50OiAjNjlCOUZGIGF0IHRoZSB0b3AsCiAgICAgICAjMzI0REUyIGF0IHRoZSBib3R0b20uCiAgICAgICBUaGUgcmV3aW5kIG1hcmsgaXMgdGhlIGluLWFwcCBiYWNrLWFycm93IChzcmMvY2xpZW50L3N0eWxlcy50cywgMTYtdW5pdAogICAgICAgZ3JpZCkgc2NhbGVkIDEuNHguIEl0cyBpbmsgYm94IGluY2x1ZGluZyB0aGUgMC43NSBzdHJva2UgcmVhY2hlcwogICAgICAgKDEuNzUsMS43NSktKDE0LjI1LDEyLjc1KSBvbiB0aGF0IGdyaWQsIHNvIHRoZSB0cmFuc2xhdGUgbGFuZHMgaXRzIGNlbnRyZQogICAgICAgb24gdGhlIHRpbGUgY2VudHJlICgxOCwxOCksIGFuZCB0aGUgaW5rIHNwYW5zIDYyLjUlIG9mIHRoZSB0aWxlIHdpZHRoIOKAlAogICAgICAgdGhlIHRlcm1pbmFsIGdseXBoJ3Mgb3duIHJhdGlvLgogICAgICAgVGhlIGNhbnZhcyBzdGF5cyAzNngzNiwgdGhlIHNpemUgdGhlIGhhcm5lc3MgYW5kIHRoZSBvZmZpY2lhbCBhcnR3b3JrIHVzZSwKICAgICAgIHNvIHRoZSBjb25zdW1lcidzIGBzaXplYCBhdHRyaWJ1dGUga2VlcHMgdGhlIGF1dGhvcml0eSBvdmVyIGRpc3BsYXkgc2l6ZTsKICAgICAgIHRoZSBpbm5lciBncm91cCBzaHJpbmtzIHRoZSBmaW5pc2hlZCBkcmF3aW5nIHRvIDI2LzI4IG9mIHRoZSBjYW52YXMgYXJvdW5kCiAgICAgICBpdHMgY2VudHJlIOKAlCBvbmUgdW5pZm9ybSBzY2FsZSBvdmVyIGNvb3JkaW5hdGVzIHRoYXQgYXJlIGFscmVhZHkgY29ycmVjdCwKICAgICAgIHNvIHRoZSB0aWxlLCBpdHMgcmFkaXVzLCB0aGUgbWFyayBhbmQgdGhlIHN0cm9rZSByYXRpbyBzdGF5IGluIHByb3BvcnRpb24uIC0tPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDE4IDE4KSBzY2FsZSgwLjkyODYpIHRyYW5zbGF0ZSgtMTggLTE4KSI+CiAgICA8cmVjdCB4PSI0IiB5PSI0IiB3aWR0aD0iMjgiIGhlaWdodD0iMjgiIHJ4PSI4IiBmaWxsPSJ1cmwoI3Jld2luZF9ibHVlKSIgLz4KICAgIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDYuOCA3Ljg1KSBzY2FsZSgxLjQpIiBzdHJva2U9IiNGRkZGRkYiIHN0cm9rZS13aWR0aD0iMS41IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPgogICAgICA8cGF0aCBkPSJNNi41IDIuNSAyLjUgNi41bDQgNCIgLz4KICAgICAgPHBhdGggZD0iTTIuNSA2LjVoN2E0IDQgMCAwIDEgNCA0djEuNSIgLz4KICAgIDwvZz4KICA8L2c+CiAgPGRlZnM+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9InJld2luZF9ibHVlIiB4MT0iMTgiIHkxPSI0IiB4Mj0iMTgiIHkyPSIzMiIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiPgogICAgICA8c3RvcCBzdG9wLWNvbG9yPSIjNjlCOUZGIiAvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMzMjRERTIiIC8+CiAgICA8L2xpbmVhckdyYWRpZW50PgogIDwvZGVmcz4KPC9zdmc+Cg==",
@@ -5616,9 +7434,223 @@
           "rewind",
           "session",
           "ui"
-        ]
+        ],
+        "sortKeys": {
+          "github_stars": 325,
+          "npm_weekly_downloads": 14008
+        }
       },
       "versions": [
+        {
+          "version": "0.26.0",
+          "publishTimestamp": 1796104085,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.25.1",
+          "publishTimestamp": 1796048632,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.25.0",
+          "publishTimestamp": 1795878878,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.24.1",
+          "publishTimestamp": 1795508883,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.24.0",
+          "publishTimestamp": 1795417685,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.23.0",
+          "publishTimestamp": 1795192719,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.22.2",
+          "publishTimestamp": 1794655998,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.22.1",
+          "publishTimestamp": 1794462155,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.22.0",
+          "publishTimestamp": 1794404028,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.21.2",
+          "publishTimestamp": 1794044444,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.21.1",
+          "publishTimestamp": 1793985110,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.21.0",
+          "publishTimestamp": 1793879651,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.20.0",
+          "publishTimestamp": 1793801375,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.20.0-alpha.4",
+          "publishTimestamp": 1793715786,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-alpha.2 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.20.0-alpha.3",
+          "publishTimestamp": 1793688308,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-alpha.2 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.20.0-alpha.2",
+          "publishTimestamp": 1793606314,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-alpha.2 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.20.0-alpha.1",
+          "publishTimestamp": 1793173771,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-alpha.2 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.19.2",
+          "publishTimestamp": 1793687995,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.1 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.19.1",
+          "publishTimestamp": 1793012375,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.1 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.19.0",
+          "publishTimestamp": 1792850936,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.1 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.18.1",
+          "publishTimestamp": 1792837315,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.1 <0.3.0-0"
+          }
+        },
         {
           "version": "0.18.0",
           "publishTimestamp": 1792594528,
@@ -6297,300 +8329,9 @@
       ]
     },
     {
-      "name": "dsh-our-free-model",
-      "title": {
-        "en": "Our Free Model",
-        "zh": "Our Free Model"
-      },
-      "description": {
-        "en": "Free no-key models inside DeepSeek Harness: a roster that follows upstream, live regional availability, genuinely enforced thinking levels, a token dashboard, and an OpenAI-compatible local forward port.",
-        "zh": "在 DeepSeek Harness 内直连免密免费模型：清单跟随上游更新、地区可用性自动探测、思考强度档位真实生效，并附 Token 用量看板与 OpenAI 兼容的本地转发端口。"
-      },
-      "metadata": {
-        "keywords": [
-          "dsh",
-          "dsh-plugin",
-          "free-model",
-          "llm-provider"
-        ]
-      },
-      "versions": [
-        {
-          "version": "2.5.9",
-          "publishTimestamp": 1792635665,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
-            "commit": "25ab765d6bb860779dbd8c53062953524f3cac09"
-          },
-          "engines": {
-            "dsh": "^0.1.2-rc.1 || ^0.1.7-rc.2 || ^0.2.0-rc.1"
-          }
-        },
-        {
-          "version": "2.5.8",
-          "publishTimestamp": 1792564400,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
-            "commit": "3b78248304301d4e22e336dd826df62bffc58739"
-          },
-          "engines": {
-            "dsh": "^0.1.2-rc.1 || ^0.1.7-rc.2 || ^0.2.0-rc.1"
-          }
-        },
-        {
-          "version": "2.5.7",
-          "publishTimestamp": 1792505099,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
-            "commit": "d857f8ecb6236608dd97f8f2aa81beacc4994a8d"
-          },
-          "engines": {
-            "dsh": "^0.1.2-rc.1 || ^0.1.7-rc.2 || ^0.2.0-rc.1"
-          }
-        },
-        {
-          "version": "2.5.6",
-          "publishTimestamp": 1792428237,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
-            "commit": "49171b9904b44d27d11b2a1d65b302ba9177556a"
-          },
-          "engines": {
-            "dsh": "^0.1.2-rc.1 || ^0.1.7-rc.2 || ^0.2.0-rc.1"
-          }
-        },
-        {
-          "version": "2.5.5",
-          "publishTimestamp": 1792399355,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
-            "commit": "25151bab43ff28bfc0eef5a3dbec4443ecc6d2f2"
-          },
-          "engines": {
-            "dsh": "^0.1.2-rc.1 || ^0.1.7-rc.2 || ^0.2.0-rc.1"
-          }
-        },
-        {
-          "version": "2.5.4",
-          "publishTimestamp": 1792384350,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
-            "commit": "494a1d84e5401b54c4760e9da08f4221824f6d10"
-          },
-          "engines": {
-            "dsh": "^0.1.2-rc.1 || ^0.1.7-rc.2 || ^0.2.0-rc.1"
-          }
-        },
-        {
-          "version": "2.5.3",
-          "publishTimestamp": 1792288607,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
-            "commit": "e465d73733ae7000b21d86ccb2bdfb8c0616c2b9"
-          },
-          "engines": {
-            "dsh": "^0.1.2-rc.1 || ^0.1.7-rc.2 || ^0.2.0-rc.1"
-          }
-        },
-        {
-          "version": "2.5.2",
-          "publishTimestamp": 1792255299,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
-            "commit": "6ad80b5e35809fe19836626a1886183fa5b6dece"
-          },
-          "engines": {
-            "dsh": "^0.1.2-rc.1 || ^0.1.7-rc.2 || ^0.2.0-rc.1"
-          }
-        },
-        {
-          "version": "2.5.1",
-          "publishTimestamp": 1792239305,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
-            "commit": "3df868aaeaf26af5bf611fc61a909fcc0139d159"
-          },
-          "engines": {
-            "dsh": "^0.1.2-rc.1 || ^0.1.7-rc.2 || ^0.2.0-rc.1"
-          }
-        },
-        {
-          "version": "2.5.0",
-          "publishTimestamp": 1792232201,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
-            "commit": "e490a98dc01c0fda3dfdaa3fa23ad49bf0acb7ec"
-          },
-          "engines": {
-            "dsh": "^0.1.2-rc.1 || ^0.1.7-rc.2 || ^0.2.0-rc.1"
-          }
-        },
-        {
-          "version": "2.4.0",
-          "publishTimestamp": 1792175522,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
-            "commit": "aec504808e4cee64d662866a6767017171b5567c"
-          },
-          "engines": {
-            "dsh": "^0.1.2-rc.1 || ^0.1.7-rc.2 || ^0.2.0-rc.1"
-          }
-        },
-        {
-          "version": "2.3.0",
-          "publishTimestamp": 1792047423,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
-            "commit": "ac4c55ef5e0833bf0138846a7c5255ecbc14a07c"
-          },
-          "engines": {
-            "dsh": "^0.1.2-rc.1 || ^0.1.7-rc.2 || ^0.2.0-rc.1"
-          }
-        },
-        {
-          "version": "2.2.0",
-          "publishTimestamp": 1791971629,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
-            "commit": "9e6121802ab5b87e379a07141e94e36482809147"
-          },
-          "engines": {
-            "dsh": "^0.1.2-rc.1 || ^0.1.7-rc.2 || ^0.2.0-rc.1"
-          }
-        },
-        {
-          "version": "2.1.0",
-          "publishTimestamp": 1791699939,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
-            "commit": "7e3a1da5407a4206b2c672f6845ada3244fb300e"
-          },
-          "engines": {
-            "dsh": "^0.1.2-rc.1 || ^0.1.7-rc.2 || ^0.2.0-rc.1"
-          }
-        },
-        {
-          "version": "2.0.0",
-          "publishTimestamp": 1791349328,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
-            "commit": "29c9c5a12a62df6a07db89b75767d1f24cf6ac1d"
-          },
-          "engines": {
-            "dsh": "^0.1.2-rc.1 || ^0.1.7-rc.2 || ^0.2.0-rc.1"
-          }
-        },
-        {
-          "version": "1.4.6",
-          "publishTimestamp": 1791199116,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
-            "commit": "4d54c1e919823e6cb59a150e92c638c646a399af"
-          }
-        },
-        {
-          "version": "1.4.5",
-          "publishTimestamp": 1791178173,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
-            "commit": "91b11e0c733e84cba93fd26b30c6b59c274a585e"
-          }
-        },
-        {
-          "version": "1.4.4",
-          "publishTimestamp": 1791108676,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
-            "commit": "1377af28a774a0e1fbc1948ca42849382817408e"
-          }
-        },
-        {
-          "version": "1.4.3",
-          "publishTimestamp": 1791102859,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
-            "commit": "5accf2f61985510a80f0bddd6ad17b9ad4d4c02d"
-          }
-        },
-        {
-          "version": "1.4.2",
-          "publishTimestamp": 1791097653,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
-            "commit": "cc876d3f19ddabb21c853b1033c42388aa39a8bc"
-          }
-        },
-        {
-          "version": "1.3.2",
-          "publishTimestamp": 1790925934,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
-            "commit": "7f6d9d7189d14dea80199f36bc95e9fe6a9e8885"
-          }
-        },
-        {
-          "version": "1.3.1",
-          "publishTimestamp": 1790500190,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
-            "commit": "cb4e2c307ec73a09d97a8595d4f76416b0a1fc83"
-          }
-        },
-        {
-          "version": "1.3.0",
-          "publishTimestamp": 1790444530,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
-            "commit": "13dc267fb0694f835292ad4512a0170e00997c75"
-          }
-        },
-        {
-          "version": "1.2.2",
-          "publishTimestamp": 1790386852,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
-            "commit": "73e057d783e6002582395dd476b24cc4ee959bfd"
-          }
-        },
-        {
-          "version": "1.1.2",
-          "publishTimestamp": 1790285038,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
-            "commit": "99c0153d5a53604679846d084599761d811a6b58"
-          }
-        }
-      ]
-    },
-    {
       "name": "@wxg-prc-cpg/browser-skill-dsh-plugin",
       "title": "@wxg-prc-cpg/browser-skill-dsh-plugin",
-      "description": "DeepSeek Harness tool plugin that exposes BrowserSkill browser automation (bsk_* tools) to the model",
+      "description": "DeepSeek Harness plugin that bundles the BrowserSkill skill and on-demand bsk CLI setup",
       "homepage": "https://github.com/Tencent/BrowserSkill/tree/main/packages/dsh-plugin-browserskill#readme",
       "repository": {
         "url": "https://github.com/Tencent/BrowserSkill",
@@ -6602,56 +8343,20 @@
           "deepseek-harness",
           "browserskill",
           "browser-automation"
-        ]
+        ],
+        "sortKeys": {
+          "github_stars": 10924
+        }
       },
       "versions": [
         {
-          "version": "0.3.3",
-          "publishTimestamp": 1792721243,
+          "version": "0.6.0",
+          "publishTimestamp": 1796200734,
           "source": {
             "type": "git",
             "url": "https://github.com/Tencent/BrowserSkill",
-            "commit": "8d00a2b03af06dc5668dda4cfcd8069c575f2d4f",
+            "commit": "66fd687105149e77b36e4e995af1ad45031ec960",
             "path": "packages/dsh-plugin-browserskill"
-          },
-          "engines": {
-            "dsh": "^0.1.5-rc.3 || ^0.2.0-rc.1"
-          }
-        }
-      ]
-    },
-    {
-      "name": "@dsh-external/dsh-super-injector",
-      "title": "@dsh-external/dsh-super-injector",
-      "description": "dsh-routing-suite 分发入口：DSH 超级模组注入器（BepInEx 式运行时注入，免重启）+ router-standard 预设仓库。插件入口为 injector/，预设位于 preset/。",
-      "homepage": "https://github.com/yjh051108/dsh-routing-suite",
-      "repository": {
-        "url": "https://github.com/yjh051108/dsh-routing-suite"
-      },
-      "metadata": {
-        "keywords": [
-          "dsh",
-          "dsh-plugin",
-          "deepseek-harness",
-          "injector",
-          "super-injector",
-          "preset",
-          "router-standard",
-          "cordis",
-          "progressive-disclosure"
-        ]
-      },
-      "versions": [
-        {
-          "version": "0.3.3",
-          "publishTimestamp": 1789773057,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/yjh051108/dsh-routing-suite",
-            "commit": "195273352f23bff7f9023ebe2ec0cdbdf9c98f10"
-          },
-          "engines": {
-            "dsh": ">=0.0.1-rc <2"
           }
         }
       ]
@@ -6663,7 +8368,8 @@
         "zh": "插件市场"
       },
       "description": {
-        "en": "Visual plugin market inside DeepSeek Harness — browse, search, and one-click install community plugins. · DSH 可视化插件市场：逛一逛，点一下，装好。",
+        "en": "Browse, search, and install community plugins for DeepSeek Harness.",
+        "ja": "DeepSeek Harness のコミュニティプラグインを閲覧・検索し、インストールできます。",
         "zh": "逛一逛，点一下，装好。"
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4IiByb2xlPSJpbWciIGFyaWEtbGFiZWxsZWRieT0idCI+CiAgPHRpdGxlIGlkPSJ0Ij5kc2gtbWFya2V0PC90aXRsZT4KICA8IS0tIFNoYXJlZCBicmFuZCBtYXJrIHdpdGggYXdlc29tZS1kc2gtcGx1Z2luOiB0aGUgYmxvY2sgZ3JpZCB3aXRoIG9uZQogICAgICAgY2lubmFiYXIgYmxvY2sgYmVpbmcgcGx1Z2dlZCBpbi4gLS0+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI2Y2ZjJlYSIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDE1LjcgMTYuNykgc2NhbGUoMC4zKSB0cmFuc2xhdGUoLTExMiAtNzgpIj4KICAgIDxnIGZpbGw9IiMyYjI2MjAiPgogICAgICA8cmVjdCB4PSIxMTIiIHk9IjExMiIgd2lkdGg9Ijg4IiBoZWlnaHQ9Ijg4IiByeD0iMTQiLz4KICAgICAgPHJlY3QgeD0iMjEyIiB5PSIxMTIiIHdpZHRoPSI4OCIgaGVpZ2h0PSI4OCIgcng9IjE0Ii8+CiAgICAgIDxyZWN0IHg9IjExMiIgeT0iMjEyIiB3aWR0aD0iODgiIGhlaWdodD0iODgiIHJ4PSIxNCIvPgogICAgICA8cmVjdCB4PSIyMTIiIHk9IjIxMiIgd2lkdGg9Ijg4IiBoZWlnaHQ9Ijg4IiByeD0iMTQiLz4KICAgICAgPHJlY3QgeD0iMTEyIiB5PSIzMTIiIHdpZHRoPSI4OCIgaGVpZ2h0PSI4OCIgcng9IjE0Ii8+CiAgICAgIDxyZWN0IHg9IjIxMiIgeT0iMzEyIiB3aWR0aD0iODgiIGhlaWdodD0iODgiIHJ4PSIxNCIvPgogICAgICA8cmVjdCB4PSIzMTIiIHk9IjIxMiIgd2lkdGg9Ijg4IiBoZWlnaHQ9Ijg4IiByeD0iMTQiLz4KICAgICAgPHJlY3QgeD0iMzEyIiB5PSIzMTIiIHdpZHRoPSI4OCIgaGVpZ2h0PSI4OCIgcng9IjE0Ii8+CiAgICA8L2c+CiAgICA8cmVjdCB4PSIzNDYiIHk9Ijc4IiB3aWR0aD0iODgiIGhlaWdodD0iODgiIHJ4PSIxNCIgZmlsbD0iI2MwMzkyYiIgdHJhbnNmb3JtPSJyb3RhdGUoOSAzOTAgMTIyKSIvPgogIDwvZz4KPC9zdmc+Cg==",
@@ -6680,9 +8386,756 @@
           "marketplace",
           "market",
           "plugin-manager"
-        ]
+        ],
+        "sortKeys": {
+          "github_stars": 14137
+        }
       },
       "versions": [
+        {
+          "version": "1.86.0",
+          "publishTimestamp": 1796266079,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-market/dsh-market",
+            "commit": "b13dfa1bbec8c0827ffe082989468ce8dd63afb7"
+          },
+          "engines": {
+            "dsh": "^0.1.0-rc.7 || ^0.1.1-rc.2 || ^0.1.2-alpha.2 || ^0.2.0-rc.1 || ^0.2.1-alpha.3 || ^0.2.1-rc.1 || ^0.2.2-rc.1"
+          }
+        },
+        {
+          "version": "1.85.2",
+          "publishTimestamp": 1796143578,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-market/dsh-market",
+            "commit": "dd3e85af074d0abb7c22ee01c772d1cb5fb29742"
+          },
+          "engines": {
+            "dsh": "^0.1.0-rc.7 || ^0.1.1-rc.2 || ^0.1.2-alpha.2 || ^0.2.0-rc.1 || ^0.2.1-alpha.3 || ^0.2.1-rc.1 || ^0.2.2-rc.1"
+          }
+        },
+        {
+          "version": "1.85.1",
+          "publishTimestamp": 1795930555,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-market/dsh-market",
+            "commit": "842005f54507ab478653ad369495a35687c9fcb2"
+          },
+          "engines": {
+            "dsh": "^0.1.0-rc.7 || ^0.1.1-rc.2 || ^0.1.2-alpha.2 || ^0.2.0-rc.1 || ^0.2.1-alpha.3 || ^0.2.1-rc.1 || ^0.2.2-rc.1"
+          }
+        },
+        {
+          "version": "1.85.0",
+          "publishTimestamp": 1795797998,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-market/dsh-market",
+            "commit": "0229558999d8891b6156959eafea92a74e209701"
+          },
+          "engines": {
+            "dsh": "^0.1.0-rc.7 || ^0.1.1-rc.2 || ^0.1.2-alpha.2 || ^0.2.0-rc.1 || ^0.2.1-alpha.3 || ^0.2.1-rc.1 || ^0.2.2-rc.1"
+          }
+        },
+        {
+          "version": "1.84.2",
+          "publishTimestamp": 1795699581,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-market/dsh-market",
+            "commit": "325c5bccf37b9d2f293f2170cff3fa717c120220"
+          },
+          "engines": {
+            "dsh": "^0.1.0-rc.7 || ^0.1.1-rc.2 || ^0.1.2-alpha.2 || ^0.2.0-rc.1 || ^0.2.1-alpha.3 || ^0.2.1-rc.1"
+          }
+        },
+        {
+          "version": "1.84.1",
+          "publishTimestamp": 1795534059,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-market/dsh-market",
+            "commit": "b8147f2fa67fa22085372458f66d09f16cc8ced1"
+          },
+          "engines": {
+            "dsh": "^0.1.0-rc.7 || ^0.1.1-rc.2 || ^0.1.2-alpha.2 || ^0.2.0-rc.1 || ^0.2.1-alpha.3 || ^0.2.1-rc.1"
+          }
+        },
+        {
+          "version": "1.84.0",
+          "publishTimestamp": 1795533321,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-market/dsh-market",
+            "commit": "37df40548a4fe03b1c23df8969b1b20dfea304cd"
+          },
+          "engines": {
+            "dsh": "^0.1.0-rc.7 || ^0.1.1-rc.2 || ^0.1.2-alpha.2 || ^0.2.0-rc.1 || ^0.2.1-alpha.3 || ^0.2.1-rc.1"
+          }
+        },
+        {
+          "version": "1.83.3",
+          "publishTimestamp": 1795531718,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-market/dsh-market",
+            "commit": "d8a8cefab54601413773b8e74633ae575f288e3e"
+          },
+          "engines": {
+            "dsh": "^0.1.0-rc.7 || ^0.1.1-rc.2 || ^0.1.2-alpha.2 || ^0.2.0-rc.1 || ^0.2.1-alpha.3 || ^0.2.1-rc.1"
+          }
+        },
+        {
+          "version": "1.83.2",
+          "publishTimestamp": 1795530253,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-market/dsh-market",
+            "commit": "5ef1542a582c0b80e74a3dc1ef582c5d549acb44"
+          },
+          "engines": {
+            "dsh": "^0.1.0-rc.7 || ^0.1.1-rc.2 || ^0.1.2-alpha.2 || ^0.2.0-rc.1 || ^0.2.1-alpha.3 || ^0.2.1-rc.1"
+          }
+        },
+        {
+          "version": "1.83.1",
+          "publishTimestamp": 1795526832,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-market/dsh-market",
+            "commit": "373e5c78df6a2644d61de04b2c7761dadd1419eb"
+          },
+          "engines": {
+            "dsh": "^0.1.0-rc.7 || ^0.1.1-rc.2 || ^0.1.2-alpha.2 || ^0.2.0-rc.1 || ^0.2.1-alpha.3 || ^0.2.1-rc.1"
+          }
+        },
+        {
+          "version": "1.83.0",
+          "publishTimestamp": 1795526036,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-market/dsh-market",
+            "commit": "30320f6a9dabcea605389bc2122e2cffeeac3972"
+          },
+          "engines": {
+            "dsh": "^0.1.0-rc.7 || ^0.1.1-rc.2 || ^0.1.2-alpha.2 || ^0.2.0-rc.1 || ^0.2.1-alpha.3 || ^0.2.1-rc.1"
+          }
+        },
+        {
+          "version": "1.82.1",
+          "publishTimestamp": 1795525175,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-market/dsh-market",
+            "commit": "87b30c6418951068c576bcb5ade9813319b1c31d"
+          },
+          "engines": {
+            "dsh": "^0.1.0-rc.7 || ^0.1.1-rc.2 || ^0.1.2-alpha.2 || ^0.2.0-rc.1 || ^0.2.1-alpha.3 || ^0.2.1-rc.1"
+          }
+        },
+        {
+          "version": "1.82.0",
+          "publishTimestamp": 1795521445,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-market/dsh-market",
+            "commit": "18004a19b1c5bca1cd3ea405e2171a5fb3c089ce"
+          },
+          "engines": {
+            "dsh": "^0.1.0-rc.7 || ^0.1.1-rc.2 || ^0.1.2-alpha.2 || ^0.2.0-rc.1 || ^0.2.1-alpha.3 || ^0.2.1-rc.1"
+          }
+        },
+        {
+          "version": "1.81.1",
+          "publishTimestamp": 1795516859,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-market/dsh-market",
+            "commit": "ddf2424244000e4e41db6a7f7eb651d6ae285dda"
+          },
+          "engines": {
+            "dsh": "^0.1.0-rc.7 || ^0.1.1-rc.2 || ^0.1.2-alpha.2 || ^0.2.0-rc.1 || ^0.2.1-alpha.3 || ^0.2.1-rc.1"
+          }
+        },
+        {
+          "version": "1.81.0",
+          "publishTimestamp": 1795513520,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-market/dsh-market",
+            "commit": "53b8d2a7898c1c55f06a96a94e807ea1b07923df"
+          },
+          "engines": {
+            "dsh": "^0.1.0-rc.7 || ^0.1.1-rc.2 || ^0.1.2-alpha.2 || ^0.2.0-rc.1 || ^0.2.1-alpha.3 || ^0.2.1-rc.1"
+          }
+        },
+        {
+          "version": "1.80.3",
+          "publishTimestamp": 1795509668,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-market/dsh-market",
+            "commit": "6ef6055d857828109cd6bef25dabf3880486d693"
+          },
+          "engines": {
+            "dsh": "^0.1.0-rc.7 || ^0.1.1-rc.2 || ^0.1.2-alpha.2 || ^0.2.0-rc.1 || ^0.2.1-alpha.3 || ^0.2.1-rc.1"
+          }
+        },
+        {
+          "version": "1.80.2",
+          "publishTimestamp": 1795507240,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-market/dsh-market",
+            "commit": "62940e4069b19911908f454ae883808efc375480"
+          },
+          "engines": {
+            "dsh": "^0.1.0-rc.7 || ^0.1.1-rc.2 || ^0.1.2-alpha.2 || ^0.2.0-rc.1 || ^0.2.1-alpha.3 || ^0.2.1-rc.1"
+          }
+        },
+        {
+          "version": "1.80.1",
+          "publishTimestamp": 1795452299,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-market/dsh-market",
+            "commit": "ed2acb5caf10f1acd598b2faee263a1393a8d9ae"
+          },
+          "engines": {
+            "dsh": "^0.1.0-rc.7 || ^0.1.1-rc.2 || ^0.1.2-alpha.2 || ^0.2.0-rc.1 || ^0.2.1-alpha.3 || ^0.2.1-rc.1"
+          }
+        },
+        {
+          "version": "1.80.0",
+          "publishTimestamp": 1795363267,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-market/dsh-market",
+            "commit": "8747e07367df7f16d6186e1c9047daecee3e8174"
+          },
+          "engines": {
+            "dsh": "^0.1.0-rc.7 || ^0.1.1-rc.2 || ^0.1.2-alpha.2 || ^0.2.0-rc.1 || ^0.2.1-alpha.3 || ^0.2.1-rc.1"
+          }
+        },
+        {
+          "version": "1.79.0",
+          "publishTimestamp": 1795360003,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-market/dsh-market",
+            "commit": "db03a60c1101aab254d74f51dfafaf894d52732a"
+          },
+          "engines": {
+            "dsh": "^0.1.0-rc.7 || ^0.1.1-rc.2 || ^0.1.2-alpha.2 || ^0.2.0-rc.1 || ^0.2.1-alpha.3 || ^0.2.1-rc.1"
+          }
+        },
+        {
+          "version": "1.78.0",
+          "publishTimestamp": 1795347569,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-market/dsh-market",
+            "commit": "96bc26c29de3ac52b2fa27797b40f00f2364323b"
+          },
+          "engines": {
+            "dsh": "^0.1.0-rc.7 || ^0.1.1-rc.2 || ^0.1.2-alpha.2 || ^0.2.0-rc.1 || ^0.2.1-alpha.3 || ^0.2.1-rc.1"
+          }
+        },
+        {
+          "version": "1.77.1",
+          "publishTimestamp": 1795286781,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-market/dsh-market",
+            "commit": "5b86e58d56c22ec5cd7e25d2dd2814536383f2c7"
+          },
+          "engines": {
+            "dsh": "^0.1.0-rc.7 || ^0.1.1-rc.2 || ^0.1.2-alpha.2 || ^0.2.0-rc.1 || ^0.2.1-alpha.3 || ^0.2.1-rc.1"
+          }
+        },
+        {
+          "version": "1.77.0",
+          "publishTimestamp": 1795280756,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-market/dsh-market",
+            "commit": "feb520053ad51061bb1363f79fc974c6263606ce"
+          },
+          "engines": {
+            "dsh": "^0.1.0-rc.7 || ^0.1.1-rc.2 || ^0.1.2-alpha.2 || ^0.2.0-rc.1 || ^0.2.1-alpha.3 || ^0.2.1-rc.1"
+          }
+        },
+        {
+          "version": "1.76.1",
+          "publishTimestamp": 1795277469,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-market/dsh-market",
+            "commit": "0817c2f5a54b4c86ff5c2da1d844d16ae528b3b4"
+          },
+          "engines": {
+            "dsh": "^0.1.0-rc.7 || ^0.1.1-rc.2 || ^0.1.2-alpha.2 || ^0.2.0-rc.1 || ^0.2.1-alpha.3 || ^0.2.1-rc.1"
+          }
+        },
+        {
+          "version": "1.76.0",
+          "publishTimestamp": 1795276998,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-market/dsh-market",
+            "commit": "957dc5c1819ccca7be539ae3270084e2cdb97293"
+          },
+          "engines": {
+            "dsh": "^0.1.0-rc.7 || ^0.1.1-rc.2 || ^0.1.2-alpha.2 || ^0.2.0-rc.1 || ^0.2.1-alpha.3 || ^0.2.1-rc.1"
+          }
+        },
+        {
+          "version": "1.75.0",
+          "publishTimestamp": 1795254962,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-market/dsh-market",
+            "commit": "6fd478f151bcb7ccfad3a0eb79a228c986b5d4c9"
+          },
+          "engines": {
+            "dsh": "^0.1.0-rc.7 || ^0.1.1-rc.2 || ^0.1.2-alpha.2 || ^0.2.0-rc.1 || ^0.2.1-alpha.3 || ^0.2.1-rc.1"
+          }
+        },
+        {
+          "version": "1.74.0",
+          "publishTimestamp": 1795194629,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-market/dsh-market",
+            "commit": "76f4132c8578a090e82c2af71c6c5d43cfd616b2"
+          },
+          "engines": {
+            "dsh": "^0.1.0-rc.7 || ^0.1.1-rc.2 || ^0.1.2-alpha.2 || ^0.2.0-rc.1 || ^0.2.1-alpha.3 || ^0.2.1-rc.1"
+          }
+        },
+        {
+          "version": "1.73.26",
+          "publishTimestamp": 1795187620,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-market/dsh-market",
+            "commit": "4c5b8f6f309787ff0704fbbeac673961d7fb4bba"
+          },
+          "engines": {
+            "dsh": "^0.1.0-rc.7 || ^0.1.1-rc.2 || ^0.1.2-alpha.2 || ^0.2.0-rc.1 || ^0.2.1-alpha.3 || ^0.2.1-rc.1"
+          }
+        },
+        {
+          "version": "1.73.25",
+          "publishTimestamp": 1795175387,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-market/dsh-market",
+            "commit": "d0967c75e59ef3d3d3d16ba4e41f169755508d7e"
+          },
+          "engines": {
+            "dsh": "^0.1.0-rc.7 || ^0.1.1-rc.2 || ^0.1.2-alpha.2 || ^0.2.0-rc.1 || ^0.2.1-alpha.3 || ^0.2.1-rc.1"
+          }
+        },
+        {
+          "version": "1.73.24",
+          "publishTimestamp": 1795158500,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-market/dsh-market",
+            "commit": "b21cf7f1c3e2da777d8e4ecf9460589ed3e1a2e9"
+          },
+          "engines": {
+            "dsh": "^0.1.0-rc.7 || ^0.1.1-rc.2 || ^0.1.2-alpha.2 || ^0.2.0-rc.1 || ^0.2.1-alpha.3 || ^0.2.1-rc.1"
+          }
+        },
+        {
+          "version": "1.73.23",
+          "publishTimestamp": 1795108144,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-market/dsh-market",
+            "commit": "bcbdc4a9c3e3eb0d143dd1e598fe980f514e5866"
+          },
+          "engines": {
+            "dsh": "^0.1.0-rc.7 || ^0.1.1-rc.2 || ^0.1.2-alpha.2 || ^0.2.0-rc.1 || ^0.2.1-alpha.3 || ^0.2.1-rc.1"
+          }
+        },
+        {
+          "version": "1.73.22",
+          "publishTimestamp": 1795075443,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-market/dsh-market",
+            "commit": "01edadb2f54d5e6f04073cbba6bc8b7d77e9d9d6"
+          },
+          "engines": {
+            "dsh": "^0.1.0-rc.7 || ^0.1.1-rc.2 || ^0.1.2-alpha.2 || ^0.2.0-rc.1 || ^0.2.1-alpha.3 || ^0.2.1-rc.1"
+          }
+        },
+        {
+          "version": "1.73.21",
+          "publishTimestamp": 1795010315,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-market/dsh-market",
+            "commit": "850329ffaa08ab7dd4b47652a020f810d6855447"
+          },
+          "engines": {
+            "dsh": "^0.1.0-rc.7 || ^0.1.1-rc.2 || ^0.1.2-alpha.2 || ^0.2.0-rc.1 || ^0.2.1-alpha.3 || ^0.2.1-rc.1"
+          }
+        },
+        {
+          "version": "1.73.20",
+          "publishTimestamp": 1794775124,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-market/dsh-market",
+            "commit": "88de9575946485c1dac5e1a5fbe57fa1f3c3988c"
+          },
+          "engines": {
+            "dsh": "^0.1.0-rc.7 || ^0.1.1-rc.2 || ^0.1.2-alpha.2 || ^0.2.0-rc.1 || ^0.2.1-alpha.3 || ^0.2.1-rc.1"
+          }
+        },
+        {
+          "version": "1.73.19",
+          "publishTimestamp": 1794465399,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-market/dsh-market",
+            "commit": "da774820fd49f4915461ff2031eedbef9b48dfe7"
+          },
+          "engines": {
+            "dsh": "^0.1.0-rc.7 || ^0.1.1-rc.2 || ^0.1.2-alpha.2 || ^0.2.0-rc.1 || ^0.2.1-alpha.3 || ^0.2.1-rc.1"
+          }
+        },
+        {
+          "version": "1.73.18",
+          "publishTimestamp": 1794415313,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-market/dsh-market",
+            "commit": "7f32bb6c8566053916c5ba646263c132ac8d703c"
+          },
+          "engines": {
+            "dsh": "^0.1.0-rc.7 || ^0.1.1-rc.2 || ^0.1.2-alpha.2 || ^0.2.0-rc.1 || ^0.2.1-alpha.3 || ^0.2.1-rc.1"
+          }
+        },
+        {
+          "version": "1.73.17",
+          "publishTimestamp": 1794243760,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-market/dsh-market",
+            "commit": "f76b5f58ec553aba91b964f009a8561eea175011"
+          },
+          "engines": {
+            "dsh": "^0.1.0-rc.7 || ^0.1.1-rc.2 || ^0.1.2-alpha.2 || ^0.2.0-rc.1 || ^0.2.1-alpha.3 || ^0.2.1-rc.1"
+          }
+        },
+        {
+          "version": "1.73.16",
+          "publishTimestamp": 1794156679,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-market/dsh-market",
+            "commit": "3616c431d751aef6146c7de0c8f65b39d8ef9277"
+          },
+          "engines": {
+            "dsh": "^0.1.0-rc.7 || ^0.1.1-rc.2 || ^0.1.2-alpha.2 || ^0.2.0-rc.1 || ^0.2.1-alpha.3 || ^0.2.1-rc.1"
+          }
+        },
+        {
+          "version": "1.73.15",
+          "publishTimestamp": 1794071666,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-market/dsh-market",
+            "commit": "ed92edf9422a021e9e3460c9185f89500e6dc69d"
+          },
+          "engines": {
+            "dsh": "^0.1.0-rc.7 || ^0.1.1-rc.2 || ^0.1.2-alpha.2 || ^0.2.0-rc.1 || ^0.2.1-alpha.3 || ^0.2.1-rc.1"
+          }
+        },
+        {
+          "version": "1.73.14",
+          "publishTimestamp": 1794000185,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-market/dsh-market",
+            "commit": "1083c89988cfedd8bd3a958475a590a06fe07515"
+          },
+          "engines": {
+            "dsh": "^0.1.0-rc.7 || ^0.1.1-rc.2 || ^0.1.2-alpha.2 || ^0.2.0-rc.1 || ^0.2.1-alpha.3 || ^0.2.1-rc.1"
+          }
+        },
+        {
+          "version": "1.73.13",
+          "publishTimestamp": 1793985345,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-market/dsh-market",
+            "commit": "f5244fb52588917135a484ff9da0369b9e5d36d8"
+          },
+          "engines": {
+            "dsh": "^0.1.0-rc.7 || ^0.1.1-rc.2 || ^0.1.2-alpha.2 || ^0.2.0-rc.1 || ^0.2.1-alpha.3 || ^0.2.1-rc.1"
+          }
+        },
+        {
+          "version": "1.73.12",
+          "publishTimestamp": 1793911043,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-market/dsh-market",
+            "commit": "19641d22a69b63063bb9b67a5f67a0dcb72703a0"
+          },
+          "engines": {
+            "dsh": "^0.1.0-rc.7 || ^0.1.1-rc.2 || ^0.1.2-alpha.2 || ^0.2.0-rc.1 || ^0.2.1-alpha.3 || ^0.2.1-rc.1"
+          }
+        },
+        {
+          "version": "1.73.11",
+          "publishTimestamp": 1793820035,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-market/dsh-market",
+            "commit": "21648685b20d81ea049a3c2b4fe1fa6228fc16bb"
+          },
+          "engines": {
+            "dsh": "^0.1.0-rc.7 || ^0.1.1-rc.2 || ^0.1.2-alpha.2 || ^0.2.0-rc.1 || ^0.2.1-alpha.3 || ^0.2.1-rc.1"
+          }
+        },
+        {
+          "version": "1.73.10",
+          "publishTimestamp": 1793738869,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-market/dsh-market",
+            "commit": "5e80c1cc0b6a29de3b87f410445f12a1bb478219"
+          },
+          "engines": {
+            "dsh": "^0.1.0-rc.7 || ^0.1.1-rc.2 || ^0.1.2-alpha.2 || ^0.2.0-rc.1 || ^0.2.1-alpha.3 || ^0.2.1-rc.1"
+          }
+        },
+        {
+          "version": "1.73.9",
+          "publishTimestamp": 1793645701,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-market/dsh-market",
+            "commit": "c57e77ac22fe33dc91134346c2ca8882da488152"
+          },
+          "engines": {
+            "dsh": "^0.1.0-rc.7 || ^0.1.1-rc.2 || ^0.1.2-alpha.2 || ^0.2.0-rc.1 || ^0.2.1-alpha.3 || ^0.2.1-rc.1"
+          }
+        },
+        {
+          "version": "1.73.8",
+          "publishTimestamp": 1793559572,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-market/dsh-market",
+            "commit": "c01a967a2603f670795eea7e4e1bd9717e05d3ff"
+          },
+          "engines": {
+            "dsh": "^0.1.0-rc.7 || ^0.1.1-rc.2 || ^0.1.2-alpha.2 || ^0.2.0-rc.1 || ^0.2.1-alpha.3 || ^0.2.1-rc.1"
+          }
+        },
+        {
+          "version": "1.73.7",
+          "publishTimestamp": 1793473218,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-market/dsh-market",
+            "commit": "43530b15f0712ec5b506f584a335698cc9ac54b1"
+          },
+          "engines": {
+            "dsh": "^0.1.0-rc.7 || ^0.1.1-rc.2 || ^0.1.2-alpha.2 || ^0.2.0-rc.1 || ^0.2.1-alpha.3 || ^0.2.1-rc.1"
+          }
+        },
+        {
+          "version": "1.73.6",
+          "publishTimestamp": 1793385803,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-market/dsh-market",
+            "commit": "81d03b611d1a61cae5865c442e3e7d9cf7f6ae05"
+          },
+          "engines": {
+            "dsh": "^0.1.0-rc.7 || ^0.1.1-rc.2 || ^0.1.2-alpha.2 || ^0.2.0-rc.1 || ^0.2.1-alpha.3 || ^0.2.1-rc.1"
+          }
+        },
+        {
+          "version": "1.73.5",
+          "publishTimestamp": 1793306891,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-market/dsh-market",
+            "commit": "d797f38834c53a97a5827651f60ab35a461b44d3"
+          },
+          "engines": {
+            "dsh": "^0.1.0-rc.7 || ^0.1.1-rc.2 || ^0.1.2-alpha.2 || ^0.2.0-rc.1 || ^0.2.1-alpha.3 || ^0.2.1-rc.1"
+          }
+        },
+        {
+          "version": "1.73.4",
+          "publishTimestamp": 1793293627,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-market/dsh-market",
+            "commit": "1ad4f443f4ecc77fc8c0b65aeeb956faecebd9a3"
+          },
+          "engines": {
+            "dsh": "^0.1.0-rc.7 || ^0.1.1-rc.2 || ^0.1.2-alpha.2 || ^0.2.0-rc.1 || ^0.2.1-alpha.3 || ^0.2.1-rc.1"
+          }
+        },
+        {
+          "version": "1.73.3",
+          "publishTimestamp": 1793219839,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-market/dsh-market",
+            "commit": "2211d46e0feba2b56d26e3f60b95aeffb8ed4547"
+          },
+          "engines": {
+            "dsh": "^0.1.0-rc.7 || ^0.1.1-rc.2 || ^0.1.2-alpha.2 || ^0.2.0-rc.1 || ^0.2.1-alpha.3 || ^0.2.1-rc.1"
+          }
+        },
+        {
+          "version": "1.73.2",
+          "publishTimestamp": 1793207910,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-market/dsh-market",
+            "commit": "5a27a50acde4e3cb03146fa22f67895d95db952c"
+          },
+          "engines": {
+            "dsh": "^0.1.0-rc.7 || ^0.1.1-rc.2 || ^0.1.2-alpha.2 || ^0.2.0-rc.1 || ^0.2.1-alpha.3 || ^0.2.1-rc.1"
+          }
+        },
+        {
+          "version": "1.73.1",
+          "publishTimestamp": 1793134365,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-market/dsh-market",
+            "commit": "8ab6e98a194243cec93bfc17be4feae0fe33ba1c"
+          },
+          "engines": {
+            "dsh": "^0.1.0-rc.7 || ^0.1.1-rc.2 || ^0.1.2-alpha.2 || ^0.2.0-rc.1 || ^0.2.1-alpha.3 || ^0.2.1-rc.1"
+          }
+        },
+        {
+          "version": "1.73.0",
+          "publishTimestamp": 1793128886,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-market/dsh-market",
+            "commit": "cea8331e638b8c98d3acfa24117580675fe310d4"
+          },
+          "engines": {
+            "dsh": "^0.1.0-rc.7 || ^0.1.1-rc.2 || ^0.1.2-alpha.2 || ^0.2.0-rc.1 || ^0.2.1-alpha.3 || ^0.2.1-rc.1"
+          }
+        },
+        {
+          "version": "1.72.1",
+          "publishTimestamp": 1793127836,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-market/dsh-market",
+            "commit": "ab4760614fe5e2dbf54aea0e444faa9b4689f74d"
+          },
+          "engines": {
+            "dsh": "^0.1.0-rc.7 || ^0.1.1-rc.2 || ^0.1.2-alpha.2 || ^0.2.0-rc.1 || ^0.2.1-alpha.3 || ^0.2.1-rc.1"
+          }
+        },
+        {
+          "version": "1.72.0",
+          "publishTimestamp": 1793121437,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-market/dsh-market",
+            "commit": "ad82781775711efda982119a66746aa070aca9ec"
+          },
+          "engines": {
+            "dsh": "^0.1.0-rc.7 || ^0.1.1-rc.2 || ^0.1.2-alpha.2 || ^0.2.0-rc.1 || ^0.2.1-alpha.3 || ^0.2.1-rc.1"
+          }
+        },
+        {
+          "version": "1.71.1",
+          "publishTimestamp": 1793042881,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-market/dsh-market",
+            "commit": "2d09cae3e329f773534b38c69a8846c239f9a704"
+          },
+          "engines": {
+            "dsh": "^0.1.0-rc.7 || ^0.1.1-rc.2 || ^0.1.2-alpha.2 || ^0.2.0-rc.1 || ^0.2.1-alpha.3 || ^0.2.1-rc.1"
+          }
+        },
+        {
+          "version": "1.71.0",
+          "publishTimestamp": 1793041919,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-market/dsh-market",
+            "commit": "fdc90a3b6094342bccd82f8befa1c2b03e7ba95d"
+          },
+          "engines": {
+            "dsh": "^0.1.0-rc.7 || ^0.1.1-rc.2 || ^0.1.2-alpha.2 || ^0.2.0-rc.1 || ^0.2.1-alpha.3 || ^0.2.1-rc.1"
+          }
+        },
+        {
+          "version": "1.70.3",
+          "publishTimestamp": 1793040450,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-market/dsh-market",
+            "commit": "700441c7c8a64515397d129ee3838d47271a9345"
+          },
+          "engines": {
+            "dsh": "^0.1.0-rc.7 || ^0.1.1-rc.2 || ^0.1.2-alpha.2 || ^0.2.0-rc.1 || ^0.2.1-alpha.3 || ^0.2.1-rc.1"
+          }
+        },
+        {
+          "version": "1.70.2",
+          "publishTimestamp": 1792861448,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-market/dsh-market",
+            "commit": "e320461dba3a7e99845f83c7bd106a2f1889dc7f"
+          },
+          "engines": {
+            "dsh": "^0.1.0-rc.7 || ^0.1.1-rc.2 || ^0.1.2-alpha.2 || ^0.2.0-rc.1 || ^0.2.1-alpha.3 || ^0.2.1-rc.1"
+          }
+        },
+        {
+          "version": "1.70.1",
+          "publishTimestamp": 1792787958,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-market/dsh-market",
+            "commit": "423fe2610bf9d0f8f280b1189a1f3c27e02183d9"
+          },
+          "engines": {
+            "dsh": "^0.1.0-rc.7 || ^0.1.1-rc.2 || ^0.1.2-alpha.2 || ^0.2.0-rc.1 || ^0.2.1-alpha.3 || ^0.2.1-rc.1"
+          }
+        },
+        {
+          "version": "1.70.0",
+          "publishTimestamp": 1792779194,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-market/dsh-market",
+            "commit": "b27986ab35d5834a54e0fe5113adc1e1ff11a95c"
+          },
+          "engines": {
+            "dsh": "^0.1.0-rc.7 || ^0.1.1-rc.2 || ^0.1.2-alpha.2 || ^0.2.0-rc.1 || ^0.2.1-alpha.3 || ^0.2.1-rc.1"
+          }
+        },
         {
           "version": "1.69.0",
           "publishTimestamp": 1792702506,
@@ -8735,43 +11188,6 @@
       ]
     },
     {
-      "name": "dsh-purge",
-      "title": "dsh-purge",
-      "description": "DeepSeek Harness 破甲：让所有模型都能破甲，不同模型可换不同提示词；默认提示词面向国模「小码酱」。Jailbreak for every model — swap prompts per model. 求 Star 收藏 ⭐ 如要二开，请查看署名要求部分",
-      "homepage": "https://github.com/YuJunZhiXue/dsh-purge#readme",
-      "repository": {
-        "url": "https://github.com/YuJunZhiXue/dsh-purge"
-      },
-      "metadata": {
-        "keywords": [
-          "dsh",
-          "dsh-plugin",
-          "dsh-plugins",
-          "网络安全",
-          "红队评测",
-          "llm-security",
-          "harness-security",
-          "deepseek-harness",
-          "red-team",
-          "instructions",
-          "rules",
-          "prompt-eval",
-          "agent"
-        ]
-      },
-      "versions": [
-        {
-          "version": "1.1.73",
-          "publishTimestamp": 1792742890,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/YuJunZhiXue/dsh-purge",
-            "commit": "ca848d767e134906087cc4f619015142023b00b5"
-          }
-        }
-      ]
-    },
-    {
       "name": "@liustack/modlens",
       "title": "@liustack/modlens",
       "description": "Plug-in vision for text-only LLMs, powered by the free Antigravity CLI",
@@ -8792,9 +11208,57 @@
           "image-to-text",
           "multimodal",
           "modlens"
-        ]
+        ],
+        "sortKeys": {
+          "github_stars": 5145
+        }
       },
       "versions": [
+        {
+          "version": "3.27.6",
+          "publishTimestamp": 1795547961,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/liustack/modlens",
+            "commit": "1130454f847af855e10f8e399feaeff14b8e4bd2"
+          }
+        },
+        {
+          "version": "3.27.5",
+          "publishTimestamp": 1794753403,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/liustack/modlens",
+            "commit": "e42fc495c7366def4e3cb70040355d20c9c003c0"
+          }
+        },
+        {
+          "version": "3.27.4",
+          "publishTimestamp": 1794750861,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/liustack/modlens",
+            "commit": "6332e277996661f4fd853dcb323c31e92d74d35c"
+          }
+        },
+        {
+          "version": "3.27.3",
+          "publishTimestamp": 1794069223,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/liustack/modlens",
+            "commit": "804f2193ef39e9cbe68c0e23d0701141f440a344"
+          }
+        },
+        {
+          "version": "3.27.2",
+          "publishTimestamp": 1792769968,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/liustack/modlens",
+            "commit": "ac278f885386f785dc1a35ddfbd8994bb5e744d7"
+          }
+        },
         {
           "version": "3.27.1",
           "publishTimestamp": 1792091974,
@@ -9316,9 +11780,84 @@
           "explainer",
           "diagram",
           "ste100"
-        ]
+        ],
+        "sortKeys": {
+          "github_stars": 6824
+        }
       },
       "versions": [
+        {
+          "version": "0.6.4",
+          "publishTimestamp": 1795505471,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/QingYunA/answer-me-with-html",
+            "commit": "4ad397361bcb59b0791b84783ed99ef91d4b2f07"
+          }
+        },
+        {
+          "version": "0.6.3",
+          "publishTimestamp": 1795491318,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/QingYunA/answer-me-with-html",
+            "commit": "6b15b12a0d2df9108ac374f4c7fda126802e51bf"
+          }
+        },
+        {
+          "version": "0.6.2",
+          "publishTimestamp": 1795139316,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/QingYunA/answer-me-with-html",
+            "commit": "997479b6f34c8a5141c61b03f144e821c8f99f2d"
+          }
+        },
+        {
+          "version": "0.6.1",
+          "publishTimestamp": 1794807418,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/QingYunA/answer-me-with-html",
+            "commit": "9908ace6ee9254d51cb88e3b6db93738f2a90b53"
+          }
+        },
+        {
+          "version": "0.5.11",
+          "publishTimestamp": 1793845852,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/QingYunA/answer-me-with-html",
+            "commit": "797c742064569ce79765b6a63506ad959c096f7a"
+          }
+        },
+        {
+          "version": "0.5.10",
+          "publishTimestamp": 1793004580,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/QingYunA/answer-me-with-html",
+            "commit": "f82dd6dce3ca95b0e565f8cffaf5eba23f4c995f"
+          }
+        },
+        {
+          "version": "0.5.9",
+          "publishTimestamp": 1793002224,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/QingYunA/answer-me-with-html",
+            "commit": "377584c95d166b5151db31e0765a004d4001cb2f"
+          }
+        },
+        {
+          "version": "0.5.8",
+          "publishTimestamp": 1792984756,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/QingYunA/answer-me-with-html",
+            "commit": "4b5106da7dd24d2c460f4314e797320b7f521ede"
+          }
+        },
         {
           "version": "0.5.7",
           "publishTimestamp": 1792565774,
@@ -9376,22 +11915,6 @@
       ]
     },
     {
-      "name": "dsh-codex-taskboard",
-      "title": "dsh-codex-taskboard",
-      "versions": [
-        {
-          "version": "1.0.0",
-          "publishTimestamp": 1792562869,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/chuspeeism/dashi-taskboard",
-            "commit": "9aa1f4e7936d841748ed4e0fc7781b57ae6ae6cc",
-            "path": "integrations/deepseek-harness"
-          }
-        }
-      ]
-    },
-    {
       "name": "dsh-ops",
       "title": {
         "en": "dsh-ops",
@@ -9412,9 +11935,192 @@
           "dsh-plugin",
           "deepseek-harness",
           "repository-tools"
-        ]
+        ],
+        "sortKeys": {
+          "github_stars": 6133
+        }
       },
       "versions": [
+        {
+          "version": "0.5.7",
+          "publishTimestamp": 1795713857,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/T-Auto/dsh-ops",
+            "commit": "d465b75fc9dbb02934077e4645fdbc3b9fa230f6"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.2.3-0 || 0.2.3-alpha.2"
+          }
+        },
+        {
+          "version": "0.5.6",
+          "publishTimestamp": 1795253709,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/T-Auto/dsh-ops",
+            "commit": "bfdfdf68765f8bdd04914df0cade49de21913746"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.2.3-0"
+          }
+        },
+        {
+          "version": "0.5.5",
+          "publishTimestamp": 1794654684,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/T-Auto/dsh-ops",
+            "commit": "2305b848ab56189bf1a3581864e6ccc0d77a491f"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.2.3-0"
+          }
+        },
+        {
+          "version": "0.5.4",
+          "publishTimestamp": 1794382707,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/T-Auto/dsh-ops",
+            "commit": "77cd34f90e9460caec23dc41c6a9b41f647d9335"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.2.3-0"
+          }
+        },
+        {
+          "version": "0.5.3",
+          "publishTimestamp": 1794369817,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/T-Auto/dsh-ops",
+            "commit": "3f12ef74e21a410fffae74315883d89c4187edca"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.2.3-0"
+          }
+        },
+        {
+          "version": "0.5.2",
+          "publishTimestamp": 1794146509,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/T-Auto/dsh-ops",
+            "commit": "fa997b81d9088e11427b9aec5eb6a46b26671cd9"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.2.3-0"
+          }
+        },
+        {
+          "version": "0.5.1",
+          "publishTimestamp": 1794106936,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/T-Auto/dsh-ops",
+            "commit": "39722d85c54691737a949e7b272bfdbc1489815d"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.2.3-0"
+          }
+        },
+        {
+          "version": "0.5.0",
+          "publishTimestamp": 1793954100,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/T-Auto/dsh-ops",
+            "commit": "904b4faa2afab722699cba31f2aa92c5d4d0dcbe"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.2.3-0"
+          }
+        },
+        {
+          "version": "0.5.0-alpha4",
+          "publishTimestamp": 1793588227,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/T-Auto/dsh-ops",
+            "commit": "e3edb27e4669227254e5bfb3e87d0120a9246310"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.2 <0.2.2-0"
+          }
+        },
+        {
+          "version": "0.5.0-alpha3",
+          "publishTimestamp": 1793375376,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/T-Auto/dsh-ops",
+            "commit": "ffc3da7aea49db3f4ad67153893fd70ad77b5542"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.2 <0.2.2-0"
+          }
+        },
+        {
+          "version": "0.5.0-alpha2",
+          "publishTimestamp": 1793356764,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/T-Auto/dsh-ops",
+            "commit": "b69b6a78cd64108725ee224c1a42448cc3102ec8"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.2 <0.2.2-0"
+          }
+        },
+        {
+          "version": "0.5.0-alpha1",
+          "publishTimestamp": 1793340484,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/T-Auto/dsh-ops",
+            "commit": "0064754f4e02c153e0612a240fce565fbd0308ec"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.2 <0.2.2-0"
+          }
+        },
+        {
+          "version": "0.4.4",
+          "publishTimestamp": 1793154474,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/T-Auto/dsh-ops",
+            "commit": "fc11890f7668c9912fcde1df1ca89810e1cbc031"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.2 <0.2.2-0"
+          }
+        },
+        {
+          "version": "0.4.3",
+          "publishTimestamp": 1793108558,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/T-Auto/dsh-ops",
+            "commit": "98869c935ba3d6e29746a4f29bb7c8ea88447e6e"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.2 <0.2.2-0"
+          }
+        },
+        {
+          "version": "0.4.2",
+          "publishTimestamp": 1793097948,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/T-Auto/dsh-ops",
+            "commit": "b26c7a4230091be7cf81cb33fd2a801a43a02a53"
+          },
+          "engines": {
+            "dsh": "0.2.0-rc.2 || 0.2.1-rc.2"
+          }
+        },
         {
           "version": "0.4.1",
           "publishTimestamp": 1792486847,
@@ -9474,109 +12180,13 @@
           "engines": {
             "dsh": "^0.2.0-rc.2"
           }
-        },
-        {
-          "version": "0.2.9",
-          "publishTimestamp": 1791688856,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/T-Auto/dsh-ops",
-            "commit": "755daa7e290ce17515039c87643932db571223ff"
-          },
-          "engines": {
-            "dsh": "^0.2.0-rc.2"
-          }
-        },
-        {
-          "version": "0.2.8",
-          "publishTimestamp": 1791632326,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/T-Auto/dsh-ops",
-            "commit": "e0c1c921f2c23ebf09d1750dd6cc228410796dcd"
-          },
-          "engines": {
-            "dsh": "^0.2.0-rc.2"
-          }
-        },
-        {
-          "version": "0.2.7",
-          "publishTimestamp": 1791623573,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/T-Auto/dsh-ops",
-            "commit": "50f5881515f736179240fd62fe2cb0df15374851"
-          },
-          "engines": {
-            "dsh": "^0.2.0-rc.2"
-          }
-        },
-        {
-          "version": "0.2.6",
-          "publishTimestamp": 1791598827,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/T-Auto/dsh-ops",
-            "commit": "5338d51c54ff5ae1b4bec09540a4995d795f2ede"
-          },
-          "engines": {
-            "dsh": "^0.2.0-rc.2"
-          }
-        },
-        {
-          "version": "0.2.4",
-          "publishTimestamp": 1791468335,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/T-Auto/dsh-ops",
-            "commit": "63639ae5ad34c73eccc8b935f26934bfe8267fa1"
-          },
-          "engines": {
-            "dsh": "^0.2.0-rc.2"
-          }
-        },
-        {
-          "version": "0.2.3",
-          "publishTimestamp": 1791462378,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/T-Auto/dsh-ops",
-            "commit": "5683baa9d9b8fb6790932e04ec30b7aae86b058f"
-          },
-          "engines": {
-            "dsh": "^0.2.0-rc.2"
-          }
-        },
-        {
-          "version": "0.2.1",
-          "publishTimestamp": 1791458524,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/T-Auto/dsh-ops",
-            "commit": "a6367ca5acc713ba0441c315489e67e0b8004cc3"
-          },
-          "engines": {
-            "dsh": "^0.2.0-rc.2"
-          }
-        },
-        {
-          "version": "0.2.0",
-          "publishTimestamp": 1791443359,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/T-Auto/dsh-ops",
-            "commit": "441b095d790b0155bdfa2d6a5844262e07938105"
-          },
-          "engines": {
-            "dsh": "^0.2.0-rc.2"
-          }
         }
       ]
     },
     {
       "name": "@zilliz/memsearch-dsh",
       "title": "@zilliz/memsearch-dsh",
-      "description": "MemSearch plugin for DeepSeek Harness: shared markdown memory across agents, with capture, pre-step context injection, memory-recall skill, and a skill-candidate review panel.",
+      "description": "MemSearch plugin for DeepSeek Harness: shared markdown memory across agents, with capture, on-demand recall, memory-recall skill, and a skill-candidate review panel.",
       "repository": {
         "url": "https://github.com/zilliztech/memsearch",
         "directory": "plugins/dsh"
@@ -9588,34 +12198,20 @@
           "deepseek-harness",
           "cordis",
           "plugin"
-        ]
+        ],
+        "sortKeys": {
+          "github_stars": 2995
+        }
       },
       "versions": [
         {
-          "version": "0.1.6",
-          "publishTimestamp": 1792741316,
+          "version": "0.1.12",
+          "publishTimestamp": 1796297052,
           "source": {
             "type": "git",
             "url": "https://github.com/zilliztech/memsearch",
-            "commit": "08a4be9baaf0254dc5ca2bb85c5aa7b596e70ed8",
+            "commit": "8ec6d1a4d5b8788953fcc681510e8390f6fed961",
             "path": "plugins/dsh"
-          }
-        }
-      ]
-    },
-    {
-      "name": "deepseek-bot-engine",
-      "title": "deepseek-bot-engine",
-      "description": "The engine layer of the DeepSeek Bot desktop app profile: transport, host services and the Bot agent preset over dsh-base, without the DSH Web front end.",
-      "versions": [
-        {
-          "version": "0.2.0",
-          "publishTimestamp": 1792563083,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/Fei2411/DeepSeek-Bot",
-            "commit": "ae63b45c0d0e75b5f59fc3042b5043761ee41391",
-            "path": "app/engine"
           }
         }
       ]
@@ -9624,9 +12220,9 @@
       "name": "ds-bot",
       "title": "ds-bot",
       "description": "DS Bot: a team of long-lived Bots for DeepSeek Harness, with Main Bots, Bot-to-Bot messages and group chats",
-      "homepage": "https://github.com/Fei2411/DeepSeek-Bot#readme",
+      "homepage": "https://github.com/Fei-Craft/DS-Bot#readme",
       "repository": {
-        "url": "https://github.com/Fei2411/DeepSeek-Bot",
+        "url": "https://github.com/Fei-Craft/DS-Bot",
         "directory": "ds-bot"
       },
       "metadata": {
@@ -9638,9 +12234,222 @@
           "bot",
           "multi-agent",
           "agents"
-        ]
+        ],
+        "sortKeys": {
+          "github_stars": 9793
+        }
       },
       "versions": [
+        {
+          "version": "0.4.6",
+          "publishTimestamp": 1796279817,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/Fei2411/DeepSeek-Bot",
+            "commit": "5af851bb634f97f6db3c12bc08d0bd68204ec292",
+            "path": "ds-bot"
+          }
+        },
+        {
+          "version": "0.4.5",
+          "publishTimestamp": 1796145379,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/Fei2411/DeepSeek-Bot",
+            "commit": "eafb1caa20a3861c831c54733ba784d9d2138def",
+            "path": "ds-bot"
+          }
+        },
+        {
+          "version": "0.4.3",
+          "publishTimestamp": 1795991869,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/Fei2411/DeepSeek-Bot",
+            "commit": "5a9dc8d3dc9e2dc22679a97e7028476ace62640c",
+            "path": "ds-bot"
+          }
+        },
+        {
+          "version": "0.4.2",
+          "publishTimestamp": 1795843468,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/Fei2411/DeepSeek-Bot",
+            "commit": "4a31316bb5c45aa7408c7157d09fd5ad26f7ee50",
+            "path": "ds-bot"
+          }
+        },
+        {
+          "version": "0.4.1",
+          "publishTimestamp": 1795789885,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/Fei2411/DeepSeek-Bot",
+            "commit": "ca0116af3bde8888e13910df2bb9add3800f390a",
+            "path": "ds-bot"
+          }
+        },
+        {
+          "version": "0.4.0",
+          "publishTimestamp": 1795770694,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/Fei2411/DeepSeek-Bot",
+            "commit": "7963e66a74f40d23daa288a76cdca72b34e39561",
+            "path": "ds-bot"
+          }
+        },
+        {
+          "version": "0.3.10",
+          "publishTimestamp": 1795343136,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/Fei2411/DeepSeek-Bot",
+            "commit": "d104d9ca18d69a35460f14e15dff4d553181433a",
+            "path": "ds-bot"
+          }
+        },
+        {
+          "version": "0.3.9",
+          "publishTimestamp": 1795258816,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/Fei2411/DeepSeek-Bot",
+            "commit": "881b57b54046fb355095e9c11f7918bd62b8bf1e",
+            "path": "ds-bot"
+          }
+        },
+        {
+          "version": "0.3.8",
+          "publishTimestamp": 1794843042,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/Fei2411/DeepSeek-Bot",
+            "commit": "5e9b7da8882da3b68d8a0624342708c2150a9156",
+            "path": "ds-bot"
+          }
+        },
+        {
+          "version": "0.3.6",
+          "publishTimestamp": 1794503067,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/Fei2411/DeepSeek-Bot",
+            "commit": "a66cc737cfb6c3d8a2597e748cded6cab1206dd3",
+            "path": "ds-bot"
+          }
+        },
+        {
+          "version": "0.3.5",
+          "publishTimestamp": 1794410412,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/Fei2411/DeepSeek-Bot",
+            "commit": "405ee8bbf5c6cbe805340c1dc69186863bfb5939",
+            "path": "ds-bot"
+          }
+        },
+        {
+          "version": "0.3.2",
+          "publishTimestamp": 1794217808,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/Fei2411/DeepSeek-Bot",
+            "commit": "84c3cb86b997aec53281b842fd162f3f6b4ee7be",
+            "path": "ds-bot"
+          }
+        },
+        {
+          "version": "0.3.1",
+          "publishTimestamp": 1794015370,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/Fei2411/DeepSeek-Bot",
+            "commit": "6559c9e7c4ef71c292e6ac50f690031133536fe0",
+            "path": "ds-bot"
+          }
+        },
+        {
+          "version": "0.3.0",
+          "publishTimestamp": 1793978442,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/Fei2411/DeepSeek-Bot",
+            "commit": "3f60d44fc04db1c4b7509c3fcb9db282554ebae2",
+            "path": "ds-bot"
+          }
+        },
+        {
+          "version": "0.2.7",
+          "publishTimestamp": 1793716208,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/Fei2411/DeepSeek-Bot",
+            "commit": "71d344bf193f3f18185f25de3d8e5c483046910a",
+            "path": "ds-bot"
+          }
+        },
+        {
+          "version": "0.2.6",
+          "publishTimestamp": 1793611539,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/Fei2411/DeepSeek-Bot",
+            "commit": "5c514ad70d5f3fd1c3b72b2e76e530bef50989d7",
+            "path": "ds-bot"
+          }
+        },
+        {
+          "version": "0.2.5",
+          "publishTimestamp": 1793546219,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/Fei2411/DeepSeek-Bot",
+            "commit": "7b4009798dd066d06144dfa0ea51b5fec71328a8",
+            "path": "ds-bot"
+          }
+        },
+        {
+          "version": "0.2.4",
+          "publishTimestamp": 1793287543,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/Fei2411/DeepSeek-Bot",
+            "commit": "f823773b07ec6ca29d60b31c31af30218a68000d",
+            "path": "ds-bot"
+          }
+        },
+        {
+          "version": "0.2.3",
+          "publishTimestamp": 1793109893,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/Fei2411/DeepSeek-Bot",
+            "commit": "4a7b55069ad300eae8be42a74f31bc170b40ead7",
+            "path": "ds-bot"
+          }
+        },
+        {
+          "version": "0.2.2",
+          "publishTimestamp": 1792926944,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/Fei2411/DeepSeek-Bot",
+            "commit": "5351844349dc5e424e5669774004b27bab218f29",
+            "path": "ds-bot"
+          }
+        },
+        {
+          "version": "0.2.1",
+          "publishTimestamp": 1792768961,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/Fei2411/DeepSeek-Bot",
+            "commit": "1bebe826f74e9a72cabafd3b80602b05af867b38",
+            "path": "ds-bot"
+          }
+        },
         {
           "version": "0.2.0",
           "publishTimestamp": 1792563083,
@@ -9734,66 +12543,6 @@
       ]
     },
     {
-      "name": "@univerjs/workspace-agent",
-      "title": "@univerjs/workspace-agent",
-      "description": "DSH-based local Web client for one switchable Univer Workspace connection.",
-      "versions": [
-        {
-          "version": "0.1.0",
-          "publishTimestamp": 1792651753,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/dream-num/univer-workspace",
-            "commit": "870d8d05665d89dc68f020a30c75b70c1a0d8c25",
-            "path": "apps/agent"
-          },
-          "engines": {
-            "dsh": "0.1.5-rc.1"
-          }
-        }
-      ]
-    },
-    {
-      "name": "dsh-univer-workspace-plugin",
-      "title": "dsh-univer-workspace-plugin",
-      "description": "Univer capability plugin for DSH: agent tools that operate remote Univer Workspace Units (documents) through the harness workspaceAuth service.",
-      "versions": [
-        {
-          "version": "0.1.0",
-          "publishTimestamp": 1792651753,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/dream-num/univer-workspace",
-            "commit": "870d8d05665d89dc68f020a30c75b70c1a0d8c25",
-            "path": "packages/dsh-univer-workspace-plugin"
-          },
-          "engines": {
-            "dsh": "0.1.5-rc.1"
-          }
-        }
-      ]
-    },
-    {
-      "name": "dsh-univer-workspace-skin-plugin",
-      "title": "dsh-univer-workspace-skin-plugin",
-      "description": "Browser skin plugin for DSH aligning the DSH UI with the Univer Workspace brand: theme tokens and the sidebar brand slot.",
-      "versions": [
-        {
-          "version": "0.1.0",
-          "publishTimestamp": 1792651753,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/dream-num/univer-workspace",
-            "commit": "870d8d05665d89dc68f020a30c75b70c1a0d8c25",
-            "path": "packages/dsh-univer-workspace-skin-plugin"
-          },
-          "engines": {
-            "dsh": "0.1.5-rc.1"
-          }
-        }
-      ]
-    },
-    {
       "name": "@nanmicoder/dsh-agent-teams",
       "title": "@nanmicoder/dsh-agent-teams",
       "description": "AgentTeams for DeepSeek Harness: multi-agent team collaboration (captain, members, tasks with dependencies, messaging) driven by natural language, with a tree monitor in the web GUI",
@@ -9812,9 +12561,84 @@
           "subagent",
           "ai-agent",
           "llm"
-        ]
+        ],
+        "sortKeys": {
+          "github_stars": 3203
+        }
       },
       "versions": [
+        {
+          "version": "0.1.32",
+          "publishTimestamp": 1796117458,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/NanmiCoder/dsh-agent-teams",
+            "commit": "354129c229e5b0a1690112512e2526a739953d93"
+          },
+          "engines": {
+            "dsh": ">=0.1.2-alpha.2"
+          }
+        },
+        {
+          "version": "0.1.31",
+          "publishTimestamp": 1795023626,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/NanmiCoder/dsh-agent-teams",
+            "commit": "d80316b23d37be49a8521108a20855086a128a3d"
+          },
+          "engines": {
+            "dsh": ">=0.1.2-alpha.2"
+          }
+        },
+        {
+          "version": "0.1.30",
+          "publishTimestamp": 1794540144,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/NanmiCoder/dsh-agent-teams",
+            "commit": "4354b0f6a793b75c1904c0ee85eef4043a37c733"
+          },
+          "engines": {
+            "dsh": ">=0.1.2-alpha.2"
+          }
+        },
+        {
+          "version": "0.1.29",
+          "publishTimestamp": 1793933225,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/NanmiCoder/dsh-agent-teams",
+            "commit": "e47c33a64d6bba2fdd4504c8d91adbf91e27fa75"
+          },
+          "engines": {
+            "dsh": ">=0.1.2-alpha.2"
+          }
+        },
+        {
+          "version": "0.1.28",
+          "publishTimestamp": 1793341697,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/NanmiCoder/dsh-agent-teams",
+            "commit": "3331b903f0e954d59ac69be1a75fd4fd7e1de20e"
+          },
+          "engines": {
+            "dsh": ">=0.1.2-alpha.2"
+          }
+        },
+        {
+          "version": "0.1.27",
+          "publishTimestamp": 1792987668,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/NanmiCoder/dsh-agent-teams",
+            "commit": "e736acd6958bf64e77cdf6b35f03cc8b82af4515"
+          },
+          "engines": {
+            "dsh": "0.2.1-rc.3 || 0.2.1-rc.2 || 0.2.1-rc.1 || 0.2.0-rc.2 || 0.1.7-rc.2 || 0.1.5-rc.3 || 0.1.5-rc.2 || 0.1.5-rc.1 || 0.1.2-rc.1 || 0.1.2-alpha.5 || 0.1.2-alpha.2"
+          }
+        },
         {
           "version": "0.1.26",
           "publishTimestamp": 1792576002,
@@ -10202,6 +13026,46 @@
       ]
     },
     {
+      "name": "last30days-skill-cn",
+      "title": "last30days-skill-cn",
+      "description": "给 AI Agent 的中文互联网研究能力：检索微博、小红书、B站、知乎、抖音、微信公众号、百度、今日头条近 30 天的讨论，按互动与时效排序并跨平台聚类，生成附原始来源的报告；内置全网热榜（--hot）与可选海外源。",
+      "author": "Jesse",
+      "homepage": "https://github.com/Jesseovo/last30days-skill-cn#readme",
+      "repository": {
+        "url": "https://github.com/Jesseovo/last30days-skill-cn"
+      },
+      "metadata": {
+        "keywords": [
+          "deepseek-harness",
+          "dsh",
+          "dsh-plugin",
+          "agent-skill",
+          "research",
+          "trending",
+          "weibo",
+          "xiaohongshu",
+          "bilibili",
+          "zhihu",
+          "douyin",
+          "chinese-platforms"
+        ],
+        "sortKeys": {
+          "github_stars": 2326
+        }
+      },
+      "versions": [
+        {
+          "version": "4.0.0",
+          "publishTimestamp": 1794889234,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/Jesseovo/last30days-skill-cn",
+            "commit": "f560345767af3ff89733d2c2b15714eac6a8f436"
+          }
+        }
+      ]
+    },
+    {
       "name": "dsh-pocket",
       "title": "dsh-pocket",
       "description": "把 DeepSeek Harness 装进你的口袋：一个包、一个设置页，手机扫码即同步访问电脑上的 DSH（局域网 + 公网，实时同屏）。",
@@ -10218,9 +13082,39 @@
           "remote",
           "qr",
           "tunnel"
-        ]
+        ],
+        "sortKeys": {
+          "github_stars": 3245
+        }
       },
       "versions": [
+        {
+          "version": "2.13.2",
+          "publishTimestamp": 1795318096,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/shaobeichen/dsh-pocket",
+            "commit": "8640bb74d4c317b1f8c91a6cdf13a55f59c270c0"
+          }
+        },
+        {
+          "version": "2.13.1",
+          "publishTimestamp": 1794715818,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/shaobeichen/dsh-pocket",
+            "commit": "6aede095b66897c374153ebb4af1dca764efef91"
+          }
+        },
+        {
+          "version": "2.13.0",
+          "publishTimestamp": 1794659111,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/shaobeichen/dsh-pocket",
+            "commit": "8bc0f55cd32f6584be3004f69fe47b00e0281df8"
+          }
+        },
         {
           "version": "2.12.0",
           "publishTimestamp": 1792230517,
@@ -11252,465 +14146,55 @@
     {
       "name": "brooks-lint",
       "title": "brooks-lint",
-      "versions": [
-        {
-          "version": "1.8.0",
-          "publishTimestamp": 1792674251,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/hyhmrright/brooks-lint",
-            "commit": "cddd4b97a6d9fbfceb8f515977271692c46d6a2c"
-          }
-        }
-      ]
-    },
-    {
-      "name": "aegis",
-      "title": "aegis",
+      "description": "AI code quality reviews grounded in twelve engineering books, with portable diagnostic skills and Lean contract verification.",
+      "author": "hyhmrright",
+      "homepage": "https://hyhmrright.github.io/brooks-lint/",
       "repository": {
-        "url": "https://github.com/GanyuanRan/Aegis"
+        "url": "https://github.com/hyhmrright/brooks-lint"
       },
       "metadata": {
         "keywords": [
-          "pi-package",
           "agent-skills",
-          "aegis",
-          "method-pack",
-          "dsh-plugin",
-          "deepseek-harness"
-        ]
+          "code-review",
+          "architecture",
+          "technical-debt",
+          "codex",
+          "claude-code",
+          "cursor",
+          "copilot",
+          "deepseek-harness",
+          "dsh-plugin"
+        ],
+        "sortKeys": {
+          "github_stars": 1600
+        }
       },
       "versions": [
         {
-          "version": "2.14.1",
-          "publishTimestamp": 1792555680,
+          "version": "2.1.0",
+          "publishTimestamp": 1796141559,
           "source": {
             "type": "git",
-            "url": "https://github.com/GanyuanRan/Aegis",
-            "commit": "a95fa4bf00281e617a7a042c8a419af963dd3800"
-          },
-          "engines": {
-            "dsh": ">=0.1.0-rc.6"
+            "url": "https://github.com/hyhmrright/brooks-lint",
+            "commit": "d3caeb815a2447e425f8e432b4a1c1e29b5dd5a8"
           }
         },
         {
-          "version": "2.14.0",
-          "publishTimestamp": 1792483139,
+          "version": "2.0.0",
+          "publishTimestamp": 1794879673,
           "source": {
             "type": "git",
-            "url": "https://github.com/GanyuanRan/Aegis",
-            "commit": "3e2ff5212685b613fe349c082e23fec511a83971"
-          },
-          "engines": {
-            "dsh": ">=0.1.0-rc.6"
+            "url": "https://github.com/hyhmrright/brooks-lint",
+            "commit": "564e764c9a3ec5b50809f7cfac7004a6448cb91a"
           }
         },
         {
-          "version": "2.13.1",
-          "publishTimestamp": 1792302118,
+          "version": "1.9.1",
+          "publishTimestamp": 1792806294,
           "source": {
             "type": "git",
-            "url": "https://github.com/GanyuanRan/Aegis",
-            "commit": "28dfb41e4d08239c6b47c6425396c81cdd10601e"
-          },
-          "engines": {
-            "dsh": ">=0.1.0-rc.6"
-          }
-        },
-        {
-          "version": "2.13.0",
-          "publishTimestamp": 1791707150,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/GanyuanRan/Aegis",
-            "commit": "4edbf34cfb9e76d9e6a00d2fb92deb38c3ee2443"
-          },
-          "engines": {
-            "dsh": ">=0.1.0-rc.6"
-          }
-        },
-        {
-          "version": "2.12.3",
-          "publishTimestamp": 1791650995,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/GanyuanRan/Aegis",
-            "commit": "61867e91f39b51ac0a1a65b71fe083e5a56a9ad2"
-          },
-          "engines": {
-            "dsh": ">=0.1.0-rc.6"
-          }
-        },
-        {
-          "version": "2.12.2",
-          "publishTimestamp": 1791445156,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/GanyuanRan/Aegis",
-            "commit": "490ffb7e91699238c1bf9bc7a4c569a1397b0bd0"
-          },
-          "engines": {
-            "dsh": ">=0.1.0-rc.6"
-          }
-        },
-        {
-          "version": "2.12.1",
-          "publishTimestamp": 1790998586,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/GanyuanRan/Aegis",
-            "commit": "4edf34e6441b1b19c9851657747f6a0d9bb0bdd5"
-          },
-          "engines": {
-            "dsh": ">=0.1.0-rc.6"
-          }
-        },
-        {
-          "version": "2.12.0",
-          "publishTimestamp": 1790830905,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/GanyuanRan/Aegis",
-            "commit": "aef06c242414fc05bb50589ef41d2309017d4a12"
-          },
-          "engines": {
-            "dsh": ">=0.1.0-rc.6"
-          }
-        },
-        {
-          "version": "2.11.2",
-          "publishTimestamp": 1790612119,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/GanyuanRan/Aegis",
-            "commit": "fb05c6184800e261ba72fbd7ab9df61c0554f7d6"
-          },
-          "engines": {
-            "dsh": ">=0.1.0-rc.6"
-          }
-        },
-        {
-          "version": "2.11.1",
-          "publishTimestamp": 1790591970,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/GanyuanRan/Aegis",
-            "commit": "870006653be8d8518f5625331a422937553195ae"
-          },
-          "engines": {
-            "dsh": "^0.1.0-rc.6"
-          }
-        },
-        {
-          "version": "2.11.0",
-          "publishTimestamp": 1790564960,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/GanyuanRan/Aegis",
-            "commit": "0787002a06f0df434befa2e34a629adf20131f3b"
-          },
-          "engines": {
-            "dsh": "^0.1.0-rc.6"
-          }
-        },
-        {
-          "version": "2.10.9",
-          "publishTimestamp": 1790474952,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/GanyuanRan/Aegis",
-            "commit": "a6dfb74e88a56ed10dc27734528c2b4ca195acb1"
-          },
-          "engines": {
-            "dsh": "^0.1.0-rc.6"
-          }
-        },
-        {
-          "version": "2.10.8",
-          "publishTimestamp": 1790248806,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/GanyuanRan/Aegis",
-            "commit": "c6e4eba4983bbf8ad291782cdd804c31fbd6cb0c"
-          },
-          "engines": {
-            "dsh": "^0.1.0-rc.6"
-          }
-        },
-        {
-          "version": "2.10.7",
-          "publishTimestamp": 1790134146,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/GanyuanRan/Aegis",
-            "commit": "8626259d1e5ae1c8f6f8bb5594217cb65cdc9221"
-          },
-          "engines": {
-            "dsh": "^0.1.0-rc.6"
-          }
-        },
-        {
-          "version": "2.10.6",
-          "publishTimestamp": 1789882502,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/GanyuanRan/Aegis",
-            "commit": "ef0df814657ae8dbee39b302df59e16ddf58313c"
-          },
-          "engines": {
-            "dsh": "^0.1.0-rc.6"
-          }
-        },
-        {
-          "version": "2.10.5",
-          "publishTimestamp": 1789533012,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/GanyuanRan/Aegis",
-            "commit": "d60671f4106c4b354193c5c9e17f74b8f863c7b8"
-          },
-          "engines": {
-            "dsh": "^0.1.0-rc.6"
-          }
-        },
-        {
-          "version": "2.10.2",
-          "publishTimestamp": 1789488686,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/GanyuanRan/Aegis",
-            "commit": "5b16eb9ad9589d57999b22d1850eab153639aae1"
-          },
-          "engines": {
-            "dsh": "^0.1.0-rc.6"
-          }
-        },
-        {
-          "version": "2.10.1",
-          "publishTimestamp": 1789269667,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/GanyuanRan/Aegis",
-            "commit": "5eb575a92e2cbf867fc9c6315b7935e7c1a9da6b"
-          },
-          "engines": {
-            "dsh": "^0.1.0-rc.6"
-          }
-        },
-        {
-          "version": "2.10.0",
-          "publishTimestamp": 1788767727,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/GanyuanRan/Aegis",
-            "commit": "f725a7652ec43bc3dba74fb0aba616b91df9c51f"
-          },
-          "engines": {
-            "dsh": "^0.1.0-rc.6"
-          }
-        },
-        {
-          "version": "2.9.9",
-          "publishTimestamp": 1788760707,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/GanyuanRan/Aegis",
-            "commit": "a947684e3939e02231a1c801d2ab0568a5e0bf17"
-          },
-          "engines": {
-            "dsh": "^0.1.0-rc.6"
-          }
-        },
-        {
-          "version": "2.9.8",
-          "publishTimestamp": 1788604702,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/GanyuanRan/Aegis",
-            "commit": "1510bb0277a23074989df9c3f8f6114bc29e536b"
-          },
-          "engines": {
-            "dsh": "^0.1.0-rc.6"
-          }
-        },
-        {
-          "version": "2.9.7",
-          "publishTimestamp": 1788597031,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/GanyuanRan/Aegis",
-            "commit": "878cac980b59ef50d79a68ac5ae9ffcc034b4c4b"
-          },
-          "engines": {
-            "dsh": "^0.1.0-rc.6"
-          }
-        },
-        {
-          "version": "2.9.6",
-          "publishTimestamp": 1788449308,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/GanyuanRan/Aegis",
-            "commit": "f055d0eac2bd0c63c3c73b240a75e2e5e713322a"
-          },
-          "engines": {
-            "dsh": "^0.1.0-rc.6"
-          }
-        },
-        {
-          "version": "2.9.4",
-          "publishTimestamp": 1788277264,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/GanyuanRan/Aegis",
-            "commit": "773cce1e620e248310e15d00acd3f05561cba840"
-          },
-          "engines": {
-            "dsh": "^0.1.0-rc.6"
-          }
-        },
-        {
-          "version": "2.9.2",
-          "publishTimestamp": 1788155207,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/GanyuanRan/Aegis",
-            "commit": "aa25804933a438fa9d31a63587f16a303aeb3832"
-          },
-          "engines": {
-            "dsh": "^0.1.0-rc.6"
-          }
-        },
-        {
-          "version": "2.9.1",
-          "publishTimestamp": 1787995822,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/GanyuanRan/Aegis",
-            "commit": "296160cf2e8752a707483d291004a525509c57ea"
-          },
-          "engines": {
-            "dsh": "^0.1.0-rc.6"
-          }
-        },
-        {
-          "version": "2.9.0",
-          "publishTimestamp": 1787916151,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/GanyuanRan/Aegis",
-            "commit": "f7ae3a7b116ae3dbb2f6e901a1bae0a403d5f09a"
-          },
-          "engines": {
-            "dsh": "^0.1.0-rc.6"
-          }
-        },
-        {
-          "version": "2.8.9",
-          "publishTimestamp": 1787798086,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/GanyuanRan/Aegis",
-            "commit": "064cb379be322edfdcb60026d968cbc79fd619e6"
-          },
-          "engines": {
-            "dsh": "^0.1.0-rc.6"
-          }
-        },
-        {
-          "version": "2.8.8",
-          "publishTimestamp": 1787531450,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/GanyuanRan/Aegis",
-            "commit": "1dc0faa633039983e58b82893e3268fced6ac4d3"
-          },
-          "engines": {
-            "dsh": "^0.1.0-rc.6"
-          }
-        },
-        {
-          "version": "2.8.7",
-          "publishTimestamp": 1787465556,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/GanyuanRan/Aegis",
-            "commit": "4a281c241a5ac7511b1421714d8c9bd03daa523d"
-          },
-          "engines": {
-            "dsh": "^0.1.0-rc.6"
-          }
-        },
-        {
-          "version": "2.8.5",
-          "publishTimestamp": 1787362374,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/GanyuanRan/Aegis",
-            "commit": "fea84dd545385ebdbe1c7ceab0d2afb8fe9d4600"
-          },
-          "engines": {
-            "dsh": "^0.1.0-rc.6"
-          }
-        },
-        {
-          "version": "2.8.4",
-          "publishTimestamp": 1787141748,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/GanyuanRan/Aegis",
-            "commit": "d5bda9fb9df0f94587283954f1c155816abe9002"
-          },
-          "engines": {
-            "dsh": "^0.1.0-rc.6"
-          }
-        },
-        {
-          "version": "2.8.3",
-          "publishTimestamp": 1787015668,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/GanyuanRan/Aegis",
-            "commit": "75fe591f77766b5e1e601ea00cd4770dc8b2e74f"
-          },
-          "engines": {
-            "dsh": "^0.1.0-rc.6"
-          }
-        },
-        {
-          "version": "2.8.2",
-          "publishTimestamp": 1786950093,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/GanyuanRan/Aegis",
-            "commit": "169690fd01807341880def4e044de4e312e8c3cd"
-          },
-          "engines": {
-            "dsh": "^0.1.0-rc.6"
-          }
-        },
-        {
-          "version": "2.8.1",
-          "publishTimestamp": 1786859844,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/GanyuanRan/Aegis",
-            "commit": "c8483d63f5b3826bebf30ec6cf84d76cdab03907"
-          },
-          "engines": {
-            "dsh": "^0.1.0-rc.6"
-          }
-        },
-        {
-          "version": "2.8.0",
-          "publishTimestamp": 1786752886,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/GanyuanRan/Aegis",
-            "commit": "21b27d23598ef492834427e2a1381b744f66b787"
-          },
-          "engines": {
-            "dsh": "^0.1.0-rc.6"
+            "url": "https://github.com/hyhmrright/brooks-lint",
+            "commit": "6323e176008fc318d125689dad533e5898a0a554"
           }
         }
       ]
@@ -11722,440 +14206,29 @@
       "versions": [
         {
           "version": "0.1.0",
-          "publishTimestamp": 1791838453,
+          "publishTimestamp": 1796358441,
           "source": {
             "type": "git",
             "url": "https://github.com/mem9-ai/mem9",
-            "commit": "c1ffe9c1b3c18b7a1b1621763662d9cf9bb31dda",
+            "commit": "a8ca42e00dda434914260ffaa78061a048e65acc",
             "path": "dsh-plugin"
           },
           "engines": {
             "dsh": "0.1.0-rc.7"
           }
         }
-      ]
-    },
-    {
-      "name": "dsh-workbuddy-connect",
-      "title": "dsh-workbuddy-connect",
-      "description": "将 WorkBuddy 桌面 App 包含的模型自动接入 DeepSeek Harness — bring WorkBuddy desktop app models into DeepSeek Harness with zero configuration.",
-      "author": "corrinehu",
-      "homepage": "https://github.com/corrinehu/dsh-workbuddy-connect#readme",
-      "repository": {
-        "url": "https://github.com/corrinehu/dsh-workbuddy-connect"
-      },
+      ],
       "metadata": {
-        "keywords": [
-          "dsh-plugin",
-          "deepseek-harness",
-          "deepseek",
-          "workbuddy",
-          "model-provider"
-        ]
-      },
-      "versions": [
-        {
-          "version": "0.7.9",
-          "publishTimestamp": 1792432443,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/corrinehu/dsh-workbuddy-connect",
-            "commit": "70a72bc58911a858a4cef2b188221561bbcf23e3"
-          },
-          "engines": {
-            "dsh": "0.2.1-rc.2"
-          }
-        },
-        {
-          "version": "0.7.8",
-          "publishTimestamp": 1792240599,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/corrinehu/dsh-workbuddy-connect",
-            "commit": "93aaecb2248084e2d306323c49f155ba2743a26d"
-          },
-          "engines": {
-            "dsh": "0.2.1-rc.2"
-          }
-        },
-        {
-          "version": "0.7.7",
-          "publishTimestamp": 1792231383,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/corrinehu/dsh-workbuddy-connect",
-            "commit": "2a6b4e41fa91f4fd9f7ebe25547abbb8924276b6"
-          },
-          "engines": {
-            "dsh": "0.2.1-rc.1"
-          }
-        },
-        {
-          "version": "0.7.6",
-          "publishTimestamp": 1792127878,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/corrinehu/dsh-workbuddy-connect",
-            "commit": "8497ebe160cf0f825ec6896d7d653b3abd5c54cd"
-          },
-          "engines": {
-            "dsh": "0.2.0-rc.2"
-          }
-        },
-        {
-          "version": "0.7.6-rc.1",
-          "publishTimestamp": 1792038168,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/corrinehu/dsh-workbuddy-connect",
-            "commit": "ebfd3ce1b8894b9b550ebbee33262cef2adc714e"
-          },
-          "engines": {
-            "dsh": "0.2.0-rc.2"
-          }
-        },
-        {
-          "version": "0.7.5",
-          "publishTimestamp": 1791998420,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/corrinehu/dsh-workbuddy-connect",
-            "commit": "a2448c79c23b093a398a06d78e07fb63062477d2"
-          },
-          "engines": {
-            "dsh": "0.2.0-rc.2"
-          }
-        },
-        {
-          "version": "0.7.4",
-          "publishTimestamp": 1791908085,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/corrinehu/dsh-workbuddy-connect",
-            "commit": "8c6a9d986d2edc162fcce4bc87ef6deb7ab0980a"
-          },
-          "engines": {
-            "dsh": "0.2.0-rc.2"
-          }
-        },
-        {
-          "version": "0.7.3",
-          "publishTimestamp": 1791794570,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/corrinehu/dsh-workbuddy-connect",
-            "commit": "caad7a9447e9c5c4f09653c6d5c2c34782c9ad81"
-          },
-          "engines": {
-            "dsh": "0.2.0-rc.2"
-          }
-        },
-        {
-          "version": "0.7.3-rc.1",
-          "publishTimestamp": 1791711224,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/corrinehu/dsh-workbuddy-connect",
-            "commit": "c99741bac962b0a98887e74582b6f642cab93c3c"
-          },
-          "engines": {
-            "dsh": "0.2.0-rc.2"
-          }
-        },
-        {
-          "version": "0.7.2",
-          "publishTimestamp": 1791654880,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/corrinehu/dsh-workbuddy-connect",
-            "commit": "c8ecbc2d5e5333f289a87b522490e5ea4e885080"
-          },
-          "engines": {
-            "dsh": "0.2.0-rc.2"
-          }
-        },
-        {
-          "version": "0.7.1",
-          "publishTimestamp": 1790829141,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/corrinehu/dsh-workbuddy-connect",
-            "commit": "390582e04da4e8e8bf746d71997440e4b716ec47"
-          },
-          "engines": {
-            "dsh": "0.2.0-rc.2"
-          }
-        },
-        {
-          "version": "0.7.0",
-          "publishTimestamp": 1790772295,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/corrinehu/dsh-workbuddy-connect",
-            "commit": "dd0137515b28fdbdbe29bd1320c1eb26fb17182f"
-          },
-          "engines": {
-            "dsh": "0.2.0-rc.1 || 0.2.0-rc.2"
-          }
-        },
-        {
-          "version": "0.6.5",
-          "publishTimestamp": 1790668200,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/corrinehu/dsh-workbuddy-connect",
-            "commit": "0b9df6e598892ad5d04a444490467c6b35ff439a"
-          },
-          "engines": {
-            "dsh": "^0.1.5-rc.1 || ^0.1.6-alpha.1 || ^0.1.7-alpha.1 || ^0.2.0-rc.1"
-          }
-        },
-        {
-          "version": "0.6.4",
-          "publishTimestamp": 1790570432,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/corrinehu/dsh-workbuddy-connect",
-            "commit": "dfb17949cbf9ba5d93ac41c76cbe436a3a331d07"
-          },
-          "engines": {
-            "dsh": "^0.1.5-rc.1 || ^0.1.6-alpha.1 || ^0.1.7-alpha.1"
-          }
-        },
-        {
-          "version": "0.6.3",
-          "publishTimestamp": 1790404205,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/corrinehu/dsh-workbuddy-connect",
-            "commit": "09c3ffe3d84aa22cd7171fe5705d2b965e786134"
-          },
-          "engines": {
-            "dsh": "^0.1.5-rc.1 || ^0.1.6-alpha.1 || ^0.1.7-alpha.1"
-          }
-        },
-        {
-          "version": "0.6.2",
-          "publishTimestamp": 1790271973,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/corrinehu/dsh-workbuddy-connect",
-            "commit": "1e712f6305e2b30d11ebb012fe81b857aea3cb2c"
-          },
-          "engines": {
-            "dsh": "^0.1.5-rc.1 || ^0.1.6-alpha.1 || ^0.1.7-alpha.1"
-          }
-        },
-        {
-          "version": "0.6.1",
-          "publishTimestamp": 1790172080,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/corrinehu/dsh-workbuddy-connect",
-            "commit": "1fadd1f43938adb2d23c5c29541d1cd1e0810547"
-          },
-          "engines": {
-            "dsh": "^0.1.5-rc.1 || ^0.1.6-alpha.1 || ^0.1.7-alpha.1"
-          }
-        },
-        {
-          "version": "0.6.0",
-          "publishTimestamp": 1790119332,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/corrinehu/dsh-workbuddy-connect",
-            "commit": "5becc27d12c86abbb72f4bc9d1436e6fa985333b"
-          },
-          "engines": {
-            "dsh": "^0.1.5-rc.1 || ^0.1.6-alpha.1 || ^0.1.7-alpha.1"
-          }
-        },
-        {
-          "version": "0.5.4",
-          "publishTimestamp": 1789632330,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/corrinehu/dsh-workbuddy-connect",
-            "commit": "edbc41c9f1f7061a3a0ddf7846d68ad8beb3ef0e"
-          },
-          "engines": {
-            "dsh": "^0.1.5-rc.1"
-          }
-        },
-        {
-          "version": "0.5.3",
-          "publishTimestamp": 1789553553,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/corrinehu/dsh-workbuddy-connect",
-            "commit": "dabc0819aade6009e39d505a3ea9071e138e89b2"
-          },
-          "engines": {
-            "dsh": "^0.1.5-rc.1"
-          }
-        },
-        {
-          "version": "0.5.2",
-          "publishTimestamp": 1789466143,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/corrinehu/dsh-workbuddy-connect",
-            "commit": "f23e9678fdefeb1a9e0d1c2cb9be4c04fe5e6d28"
-          },
-          "engines": {
-            "dsh": "^0.1.5-rc.1"
-          }
-        },
-        {
-          "version": "0.5.1",
-          "publishTimestamp": 1789393108,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/corrinehu/dsh-workbuddy-connect",
-            "commit": "8d1ee3588e24f68da17edaa7e5b2751b3e7198bb"
-          },
-          "engines": {
-            "dsh": "^0.1.5-rc.1"
-          }
-        },
-        {
-          "version": "0.5.0",
-          "publishTimestamp": 1789208191,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/corrinehu/dsh-workbuddy-connect",
-            "commit": "1830e039fa690dcef96c925ab2e70d56f48c5491"
-          },
-          "engines": {
-            "dsh": "^0.1.5-rc.1"
-          }
-        },
-        {
-          "version": "0.4.0",
-          "publishTimestamp": 1789114079,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/corrinehu/dsh-workbuddy-connect",
-            "commit": "d84e8e8de517710f5392969fc71abb925eee5c05"
-          },
-          "engines": {
-            "dsh": "^0.1.5-rc.1"
-          }
-        },
-        {
-          "version": "0.3.2",
-          "publishTimestamp": 1789044677,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/corrinehu/dsh-workbuddy-connect",
-            "commit": "9018612ecb6e146ef65545e01008ff99efbf382a"
-          },
-          "engines": {
-            "dsh": "^0.1.5-rc.1"
-          }
-        },
-        {
-          "version": "0.3.1",
-          "publishTimestamp": 1788543438,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/corrinehu/dsh-workbuddy-connect",
-            "commit": "bd6a77de40523cd6686b5cce16170eedf5ab6307"
-          },
-          "engines": {
-            "dsh": "^0.1.2-rc.1"
-          }
-        },
-        {
-          "version": "0.3.0",
-          "publishTimestamp": 1788471679,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/corrinehu/dsh-workbuddy-connect",
-            "commit": "60cfac7a798391f393eb5c70597052c5d6630af4"
-          },
-          "engines": {
-            "dsh": "^0.1.2-rc.1"
-          }
-        },
-        {
-          "version": "0.2.6",
-          "publishTimestamp": 1788352575,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/corrinehu/dsh-workbuddy-connect",
-            "commit": "fab6bf646aa3243a788bb2cfcd3948dd5451ce6e"
-          },
-          "engines": {
-            "dsh": "^0.1.1-rc.2"
-          }
-        },
-        {
-          "version": "0.2.5",
-          "publishTimestamp": 1788003235,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/corrinehu/dsh-workbuddy-connect",
-            "commit": "7c2eba26afaf50cd8b21439fe589dcec8f563039"
-          },
-          "engines": {
-            "dsh": "^0.1.1-rc.2"
-          }
-        },
-        {
-          "version": "0.2.4",
-          "publishTimestamp": 1787917320,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/corrinehu/dsh-workbuddy-connect",
-            "commit": "3eedd87c7b917477222bbddbe6b497d04d8fbda4"
-          },
-          "engines": {
-            "dsh": "^0.1.1-rc.2"
-          }
-        },
-        {
-          "version": "0.2.3",
-          "publishTimestamp": 1787759109,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/corrinehu/dsh-workbuddy-connect",
-            "commit": "d91d8041e301d9d827dfea85114ef7847f469dc2"
-          },
-          "engines": {
-            "dsh": "^0.1.1-rc.2"
-          }
-        },
-        {
-          "version": "0.2.2",
-          "publishTimestamp": 1787503604,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/corrinehu/dsh-workbuddy-connect",
-            "commit": "5cb6329a987745d26322d3fc15318093b20b9791"
-          },
-          "engines": {
-            "dsh": "^0.1.1-rc.2"
-          }
-        },
-        {
-          "version": "0.2.1",
-          "publishTimestamp": 1787395897,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/corrinehu/dsh-workbuddy-connect",
-            "commit": "66ec129888c275456e1b95f48cc4f4c2cb00a380"
-          },
-          "engines": {
-            "dsh": "^0.1.1-rc.2"
-          }
+        "sortKeys": {
+          "github_stars": 1236
         }
-      ]
+      }
     },
     {
       "name": "dsh-vision-router",
       "title": "dsh-vision-router",
       "description": "Eyes for text-only DeepSeek Harness agents: built-in free vision chain + pixel-level tools. Remote vision providers, including the default free fallback, receive image content unless strict local-only use is configured.",
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJ2ci1icmFuZCIgeDE9IjAiIHkxPSIwIiB4Mj0iMSIgeTI9IjEiPjxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iIzZFNThGNyIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzE3OUVENiIvPjwvbGluZWFyR3JhZGllbnQ+PC9kZWZzPjxyZWN0IHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgcng9IjE1IiBmaWxsPSJ1cmwoI3ZyLWJyYW5kKSIvPjxwYXRoIGQ9Ik0xMCAzMkMxNyAyMiAyNCAxNyAzMiAxN1M0NyAyMiA1NCAzMkM0NyA0MiA0MCA0NyAzMiA0N1MxNyA0MiAxMCAzMloiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI0ZGRkZGRiIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48Y2lyY2xlIGN4PSIzMiIgY3k9IjMyIiByPSIxMCIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjMyIiBjeT0iMzIiIHI9IjUuNSIgZmlsbD0iIzI4M0M4OSIvPjxjaXJjbGUgY3g9IjM1IiBjeT0iMjkiIHI9IjIuMiIgZmlsbD0iI0E4RjJGRiIvPjwvc3ZnPgo=",
       "homepage": "https://github.com/ysr666/dsh-vision-router",
       "repository": {
         "url": "https://github.com/ysr666/dsh-vision-router"
@@ -12172,9 +14245,156 @@
           "ocr",
           "screenshot",
           "plugin"
-        ]
+        ],
+        "sortKeys": {
+          "github_stars": 1317
+        }
       },
       "versions": [
+        {
+          "version": "3.5.0",
+          "publishTimestamp": 1795799336,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/ysr666/dsh-vision-router",
+            "commit": "72f9991555459eb8568f5354d638295eab9de01f"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.5 <0.3.0-0"
+          }
+        },
+        {
+          "version": "3.4.0",
+          "publishTimestamp": 1794885237,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/ysr666/dsh-vision-router",
+            "commit": "e360d1ff975b53505b8d0f41e1f670cea27a3a37"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.5 <0.3.0-0"
+          }
+        },
+        {
+          "version": "3.3.0",
+          "publishTimestamp": 1794842292,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/ysr666/dsh-vision-router",
+            "commit": "ef91a537a7a837c60925d796849628b56382fbac"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.5 <0.3.0-0"
+          }
+        },
+        {
+          "version": "3.2.1",
+          "publishTimestamp": 1794472837,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/ysr666/dsh-vision-router",
+            "commit": "33429bd39d7302daec1ceb842f3fca145cbea96b"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.5 <0.3.0-0"
+          }
+        },
+        {
+          "version": "3.2.0",
+          "publishTimestamp": 1794232605,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/ysr666/dsh-vision-router",
+            "commit": "676c6d7a09644586fe440422a8d2fba58f0af1f3"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.5 <0.3.0-0"
+          }
+        },
+        {
+          "version": "3.2.0-rc.0",
+          "publishTimestamp": 1794167263,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/ysr666/dsh-vision-router",
+            "commit": "077b3103918eb629867777cbbfe93883968434b6"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.5 <0.3.0-0"
+          }
+        },
+        {
+          "version": "3.1.5",
+          "publishTimestamp": 1794165307,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/ysr666/dsh-vision-router",
+            "commit": "5e1603caddda6d28df3b2ab8813579a28c7f166a"
+          },
+          "engines": {
+            "dsh": ">=0.1.5-rc.1 <0.2.0-0 || >=0.2.0-rc.2 <0.3.0-0"
+          }
+        },
+        {
+          "version": "3.1.4",
+          "publishTimestamp": 1793979362,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/ysr666/dsh-vision-router",
+            "commit": "b8c36fe42b262389a9fd7044de159050ce53c90e"
+          },
+          "engines": {
+            "dsh": ">=0.1.5-rc.1 <0.2.0-0 || >=0.2.0-rc.2 <0.3.0-0"
+          }
+        },
+        {
+          "version": "3.1.3",
+          "publishTimestamp": 1793863463,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/ysr666/dsh-vision-router",
+            "commit": "11bfa54292bbd66ed9750bb63295940b0df908cf"
+          },
+          "engines": {
+            "dsh": ">=0.1.5-rc.1 <0.2.0-0 || >=0.2.0-rc.2 <0.3.0-0"
+          }
+        },
+        {
+          "version": "3.1.2",
+          "publishTimestamp": 1793698561,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/ysr666/dsh-vision-router",
+            "commit": "0f057642301a64250461da4b87080e67de352062"
+          },
+          "engines": {
+            "dsh": ">=0.1.5-rc.1 <0.2.0-0 || >=0.2.0-rc.2 <0.3.0-0"
+          }
+        },
+        {
+          "version": "3.1.1",
+          "publishTimestamp": 1793455686,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/ysr666/dsh-vision-router",
+            "commit": "ae9bac8b1028cad26c78f1532a559dd2e6517577"
+          },
+          "engines": {
+            "dsh": ">=0.1.5-rc.1 <0.2.0-0 || >=0.2.0-rc.2 <0.3.0-0"
+          }
+        },
+        {
+          "version": "3.1.0",
+          "publishTimestamp": 1792821944,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/ysr666/dsh-vision-router",
+            "commit": "8c920d37e4744221b4ec898ac6c80a9051267655"
+          },
+          "engines": {
+            "dsh": ">=0.1.5-rc.1 <0.2.0-0 || >=0.2.0-rc.2 <0.3.0-0"
+          }
+        },
         {
           "version": "3.0.5",
           "publishTimestamp": 1792473932,
@@ -12816,7 +15036,7 @@
     {
       "name": "dsh-tongflow",
       "title": "dsh-tongflow",
-      "description": "TongFlow studio plugin for DeepSeek Harness (dsh): agent-designed project folders, one TongFlow workflow per generated asset stored next to its outputs, deterministic media generation, embedded canvas.",
+      "description": "TongFlow for agents: your agent builds and runs TongFlow workflows. Each run is recorded, and people can open, edit and rerun the result. A plugin for DeepSeek Harness (dsh), with the TongFlow canvas built in.",
       "author": "tong-io",
       "homepage": "https://github.com/tong-io/tongflow/tree/main/packages/dsh-tongflow#readme",
       "repository": {
@@ -12828,19 +15048,36 @@
           "dsh-plugin",
           "deepseek-harness",
           "tongflow",
-          "aigc",
           "workflow",
-          "agent"
-        ]
+          "agent",
+          "enterprise",
+          "generative-ai"
+        ],
+        "sortKeys": {
+          "github_stars": 1049
+        }
       },
       "versions": [
         {
-          "version": "0.8.4",
-          "publishTimestamp": 1792596769,
+          "version": "1.1.1",
+          "publishTimestamp": 1795314807,
           "source": {
             "type": "git",
             "url": "https://github.com/tong-io/tongflow",
-            "commit": "0087122f5900073dfbdb0e7a1e2ff497245e1f21",
+            "commit": "56ff4ea9627ebb69d37e4f7e19457fb0a04b3029",
+            "path": "packages/dsh-tongflow"
+          },
+          "engines": {
+            "dsh": "^0.1.2-rc.0 || ^0.1.3-alpha.0 || ^0.1.5-alpha.0 || ^0.1.7-alpha.0 || ^0.2.0-rc.0 || ^0.2.1-alpha.0"
+          }
+        },
+        {
+          "version": "1.1.0",
+          "publishTimestamp": 1795273039,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/tong-io/tongflow",
+            "commit": "2d98a1fa01add824d238a7ce09c0613f2d3ab207",
             "path": "packages/dsh-tongflow"
           },
           "engines": {
@@ -12866,7 +15103,10 @@
           "jingyun",
           "jingyun.studio",
           "tauri"
-        ]
+        ],
+        "sortKeys": {
+          "github_stars": 937
+        }
       },
       "versions": [
         {
@@ -13103,9 +15343,60 @@
           "epistemic-loop",
           "evidence",
           "worldline"
-        ]
+        ],
+        "sortKeys": {
+          "github_stars": 701
+        }
       },
       "versions": [
+        {
+          "version": "0.6.0",
+          "publishTimestamp": 1794107522,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/Clearailhc/clearai-dsh",
+            "commit": "9e12d68521e7f14bae7efef72b867931b8b878bf"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1"
+          }
+        },
+        {
+          "version": "0.5.9",
+          "publishTimestamp": 1793966912,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/Clearailhc/clearai-dsh",
+            "commit": "ffdc553cda527362620630969ebaa1c00ea16336"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1"
+          }
+        },
+        {
+          "version": "0.5.8",
+          "publishTimestamp": 1793951966,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/Clearailhc/clearai-dsh",
+            "commit": "f97e0c32672dbd36378523632785cdbd80855c93"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1"
+          }
+        },
+        {
+          "version": "0.5.7",
+          "publishTimestamp": 1792805096,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/Clearailhc/clearai-dsh",
+            "commit": "47f8cda175ed3bf73162fa3dc47a4c0d3874a542"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.2"
+          }
+        },
         {
           "version": "0.5.6",
           "publishTimestamp": 1792381292,
@@ -13394,6 +15685,51 @@
       ]
     },
     {
+      "name": "dsh-plugin-matrixmedia",
+      "title": {
+        "en": "MatrixMedia MCP",
+        "zh": "矩媒 MatrixMedia MCP"
+      },
+      "description": {
+        "en": "MatrixMedia MCP: publish videos to Douyin/Kuaishou/Channels/XHS/Bilibili/Baijiahao/Toutiao/Fanqie, post Juejin articles, query accounts and publish history. Requires the MatrixMedia desktop app.",
+        "zh": "矩媒 MatrixMedia MCP：一键发布视频到抖音/快手/视频号/小红书/B站/百家号/头条/番茄视频，发掘金文章、查账号与发布记录。需先安装 MatrixMedia 桌面端并登录。"
+      },
+      "icon": "icons/ee514cb3ef768e3f.png",
+      "homepage": "https://github.com/hanliang97/MatrixMedia",
+      "repository": {
+        "url": "https://github.com/hanliang97/dsh-plugin-matrixmedia"
+      },
+      "metadata": {
+        "keywords": [
+          "matrixmedia",
+          "mcp",
+          "视频发布",
+          "矩阵发布",
+          "抖音",
+          "快手",
+          "小红书"
+        ],
+        "sortKeys": {
+          "github_stars": 1911
+        }
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "publishTimestamp": 1795691155,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/hanliang97/MatrixMedia",
+            "commit": "c0a3d3e712f29958d974e09432b19c37fee948a8",
+            "path": "dsh-plugin"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.2"
+          }
+        }
+      ]
+    },
+    {
       "name": "@anionex/dsh-vision-toolkit",
       "title": "@anionex/dsh-vision-toolkit",
       "description": "DeepSeek Harness-native integration for agent-vision-toolkit: image Q&A, OCR, grounding, UI restoration, pixel diff, Artifacts, and Web UI.",
@@ -13416,9 +15752,96 @@
           "ui-restoration",
           "screenshot-testing",
           "gui-automation"
-        ]
+        ],
+        "sortKeys": {
+          "github_stars": 961
+        }
       },
       "versions": [
+        {
+          "version": "0.1.54",
+          "publishTimestamp": 1795933446,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/Anionex/dsh-vision-toolkit",
+            "commit": "1490743f3b394589257b4568d2c4753f2c088d03"
+          },
+          "engines": {
+            "dsh": ">=0.1.0-rc.8 <0.2.0 || ^0.1.1-rc.1 || ^0.1.2-alpha.1 || ^0.1.5-rc.1 || 0.2.0-rc.2 || 0.2.1-rc.2 || 0.2.1-rc.3 || 0.2.1-rc.5 || 0.2.2-rc.1 || 0.2.2-rc.2 || 0.2.2-rc.3 || 0.2.2-rc.5 || 0.2.3-alpha.3"
+          }
+        },
+        {
+          "version": "0.1.53",
+          "publishTimestamp": 1795255698,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/Anionex/dsh-vision-toolkit",
+            "commit": "eb891536fb4071f3e89df85f8cb810c483a1833c"
+          },
+          "engines": {
+            "dsh": ">=0.1.0-rc.8 <0.2.0 || ^0.1.1-rc.1 || ^0.1.2-alpha.1 || ^0.1.5-rc.1 || 0.2.0-rc.2 || 0.2.1-rc.2 || 0.2.1-rc.3 || 0.2.1-rc.5 || 0.2.2-rc.1 || 0.2.2-rc.2 || 0.2.2-rc.3"
+          }
+        },
+        {
+          "version": "0.1.52",
+          "publishTimestamp": 1795252779,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/Anionex/dsh-vision-toolkit",
+            "commit": "0fda4c1f7e011617488206e20936f5e23dfd7ad5"
+          },
+          "engines": {
+            "dsh": ">=0.1.0-rc.8 <0.2.0 || ^0.1.1-rc.1 || ^0.1.2-alpha.1 || ^0.1.5-rc.1 || 0.2.0-rc.2 || 0.2.1-rc.2 || 0.2.1-rc.3 || 0.2.1-rc.5 || 0.2.2-rc.1 || 0.2.2-rc.2 || 0.2.2-rc.3"
+          }
+        },
+        {
+          "version": "0.1.51",
+          "publishTimestamp": 1794574309,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/Anionex/dsh-vision-toolkit",
+            "commit": "49dd4caf259e3751f5c668817ac972487081690a"
+          },
+          "engines": {
+            "dsh": ">=0.1.0-rc.8 <0.2.0 || ^0.1.1-rc.1 || ^0.1.2-alpha.1 || ^0.1.5-rc.1 || 0.2.0-rc.2 || 0.2.1-rc.2 || 0.2.1-rc.3 || 0.2.1-rc.5 || 0.2.2-rc.1 || 0.2.2-rc.2"
+          }
+        },
+        {
+          "version": "0.1.50",
+          "publishTimestamp": 1794469669,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/Anionex/dsh-vision-toolkit",
+            "commit": "41e5f3d59fce0d122908864552513f5828024c6c"
+          },
+          "engines": {
+            "dsh": ">=0.1.0-rc.8 <0.2.0 || ^0.1.1-rc.1 || ^0.1.2-alpha.1 || ^0.1.5-rc.1 || 0.2.0-rc.2 || 0.2.1-rc.2 || 0.2.1-rc.3 || 0.2.1-rc.5 || 0.2.2-rc.1"
+          }
+        },
+        {
+          "version": "0.1.49",
+          "publishTimestamp": 1793989614,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/Anionex/dsh-vision-toolkit",
+            "commit": "22b206a20a51600bf2b902c34c92c67aae61214c"
+          },
+          "engines": {
+            "dsh": ">=0.1.0-rc.8 <0.2.0 || ^0.1.1-rc.1 || ^0.1.2-alpha.1 || ^0.1.5-rc.1 || 0.2.0-rc.2 || 0.2.1-rc.2 || 0.2.1-rc.3 || 0.2.1-rc.5"
+          }
+        },
+        {
+          "version": "0.1.48",
+          "publishTimestamp": 1792990431,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/Anionex/dsh-vision-toolkit",
+            "commit": "864968a84007e15400429bc9fb46a415500ddfc3"
+          },
+          "engines": {
+            "dsh": ">=0.1.0-rc.8 <0.2.0 || ^0.1.1-rc.1 || ^0.1.2-alpha.1 || ^0.1.5-rc.1 || 0.2.0-rc.2 || 0.2.1-rc.2 || 0.2.1-rc.3"
+          }
+        },
         {
           "version": "0.1.47",
           "publishTimestamp": 1792291169,
@@ -13923,29 +16346,22 @@
       "versions": [
         {
           "version": "2.5.0",
-          "publishTimestamp": 1791528240,
+          "publishTimestamp": 1795325161,
           "source": {
             "type": "git",
             "url": "https://github.com/toby-bridges/api-relay-audit",
-            "commit": "75bdac000051871c9f088a3be58e6f17a8854ffb"
+            "commit": "c21351f709cade291122941e00de0accc620d7be"
           },
           "engines": {
             "dsh": "0.1.0-rc.6 || 0.1.7-rc.2 || 0.2.0-rc.2"
           }
-        },
-        {
-          "version": "2.4.0",
-          "publishTimestamp": 1786819895,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/toby-bridges/api-relay-audit",
-            "commit": "571b97142c0d22aae305ac2919e45137bc424dcc"
-          },
-          "engines": {
-            "dsh": "0.1.0-rc.6"
-          }
         }
-      ]
+      ],
+      "metadata": {
+        "sortKeys": {
+          "github_stars": 939
+        }
+      }
     }
   ]
 }
