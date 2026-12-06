@@ -50,6 +50,16 @@
       },
       "versions": [
         {
+          "version": "0.2.3-alpha.4",
+          "publishTimestamp": 1796479945,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": "0.2.3-alpha.4"
+          }
+        },
+        {
           "version": "0.2.3-alpha.3",
           "publishTimestamp": 1795868789,
           "source": {
@@ -472,8 +482,8 @@
       ],
       "metadata": {
         "sortKeys": {
-          "github_stars": 291125,
-          "npm_weekly_downloads": 18846
+          "github_stars": 291431,
+          "npm_weekly_downloads": 20196
         }
       }
     },
@@ -505,6 +515,16 @@
         "directory": "packages/subagent/subagent-codex"
       },
       "versions": [
+        {
+          "version": "0.2.3-alpha.4",
+          "publishTimestamp": 1796480000,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": "0.2.3-alpha.4"
+          }
+        },
         {
           "version": "0.2.3-alpha.3",
           "publishTimestamp": 1795868742,
@@ -928,8 +948,8 @@
       ],
       "metadata": {
         "sortKeys": {
-          "github_stars": 291125,
-          "npm_weekly_downloads": 22035
+          "github_stars": 291431,
+          "npm_weekly_downloads": 23349
         }
       }
     },
@@ -955,8 +975,8 @@
           "knowledge-graph"
         ],
         "sortKeys": {
-          "github_stars": 778,
-          "npm_weekly_downloads": 6418
+          "github_stars": 781,
+          "npm_weekly_downloads": 6887
         }
       },
       "versions": [
@@ -2067,8 +2087,8 @@
       ],
       "metadata": {
         "sortKeys": {
-          "github_stars": 10741,
-          "npm_weekly_downloads": 2826
+          "github_stars": 10749,
+          "npm_weekly_downloads": 2897
         }
       }
     },
@@ -2112,8 +2132,8 @@
           "ai-office"
         ],
         "sortKeys": {
-          "github_stars": 3987,
-          "npm_weekly_downloads": 19057
+          "github_stars": 3997,
+          "npm_weekly_downloads": 21356
         }
       },
       "versions": [
@@ -3518,8 +3538,8 @@
       ],
       "metadata": {
         "sortKeys": {
-          "github_stars": 5430,
-          "npm_weekly_downloads": 56037
+          "github_stars": 5436,
+          "npm_weekly_downloads": 54590
         }
       }
     },
@@ -3562,11 +3582,21 @@
           "ui"
         ],
         "sortKeys": {
-          "github_stars": 5662,
-          "npm_weekly_downloads": 103583
+          "github_stars": 5668,
+          "npm_weekly_downloads": 101243
         }
       },
       "versions": [
+        {
+          "version": "0.91.0",
+          "publishTimestamp": 1796498109,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.2 || >=0.2.1-rc.2 || >=0.2.2-rc.1 || >=0.2.3-alpha.4"
+          }
+        },
         {
           "version": "0.90.1",
           "publishTimestamp": 1796236774,
@@ -5242,8 +5272,8 @@
           "language"
         ],
         "sortKeys": {
-          "github_stars": 798,
-          "npm_weekly_downloads": 35455
+          "github_stars": 799,
+          "npm_weekly_downloads": 34331
         }
       },
       "versions": [
@@ -7453,11 +7483,21 @@
           "ui"
         ],
         "sortKeys": {
-          "github_stars": 326,
-          "npm_weekly_downloads": 14619
+          "github_stars": 327,
+          "npm_weekly_downloads": 15689
         }
       },
       "versions": [
+        {
+          "version": "0.27.0-alpha.1",
+          "publishTimestamp": 1796548750,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.3-alpha.4 <0.3.0-0"
+          }
+        },
         {
           "version": "0.26.0",
           "publishTimestamp": 1796104085,
@@ -8362,7 +8402,7 @@
           "browser-automation"
         ],
         "sortKeys": {
-          "github_stars": 10934
+          "github_stars": 10945
         }
       },
       "versions": [
@@ -8405,7 +8445,7 @@
           "plugin-manager"
         ],
         "sortKeys": {
-          "github_stars": 14196
+          "github_stars": 14249
         }
       },
       "versions": [
@@ -11239,7 +11279,7 @@
           "modlens"
         ],
         "sortKeys": {
-          "github_stars": 5149
+          "github_stars": 5153
         }
       },
       "versions": [
@@ -11811,7 +11851,7 @@
           "ste100"
         ],
         "sortKeys": {
-          "github_stars": 6834
+          "github_stars": 6853
         }
       },
       "versions": [
@@ -11966,7 +12006,7 @@
           "repository-tools"
         ],
         "sortKeys": {
-          "github_stars": 6140
+          "github_stars": 6151
         }
       },
       "versions": [
@@ -12229,7 +12269,7 @@
           "plugin"
         ],
         "sortKeys": {
-          "github_stars": 3002
+          "github_stars": 3005
         }
       },
       "versions": [
@@ -12265,7 +12305,7 @@
           "agents"
         ],
         "sortKeys": {
-          "github_stars": 9838
+          "github_stars": 9894
         }
       },
       "versions": [
@@ -12602,7 +12642,7 @@
           "llm"
         ],
         "sortKeys": {
-          "github_stars": 3212
+          "github_stars": 3227
         }
       },
       "versions": [
@@ -13089,7 +13129,7 @@
           "chinese-platforms"
         ],
         "sortKeys": {
-          "github_stars": 2331
+          "github_stars": 2337
         }
       },
       "versions": [
@@ -13123,7 +13163,7 @@
           "tunnel"
         ],
         "sortKeys": {
-          "github_stars": 3247
+          "github_stars": 3258
         }
       },
       "versions": [
@@ -14205,7 +14245,7 @@
           "dsh-plugin"
         ],
         "sortKeys": {
-          "github_stars": 1603
+          "github_stars": 1605
         }
       },
       "versions": [
@@ -14286,7 +14326,7 @@
           "plugin"
         ],
         "sortKeys": {
-          "github_stars": 1317
+          "github_stars": 1316
         }
       },
       "versions": [
@@ -15144,7 +15184,7 @@
           "tauri"
         ],
         "sortKeys": {
-          "github_stars": 937
+          "github_stars": 938
         }
       },
       "versions": [
@@ -15384,7 +15424,7 @@
           "worldline"
         ],
         "sortKeys": {
-          "github_stars": 700
+          "github_stars": 699
         }
       },
       "versions": [
@@ -15749,7 +15789,7 @@
           "小红书"
         ],
         "sortKeys": {
-          "github_stars": 1925
+          "github_stars": 1931
         }
       },
       "versions": [
