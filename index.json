@@ -482,8 +482,8 @@
       ],
       "metadata": {
         "sortKeys": {
-          "github_stars": 291431,
-          "npm_weekly_downloads": 20196
+          "github_stars": 291824,
+          "npm_weekly_downloads": 21575
         }
       }
     },
@@ -948,8 +948,8 @@
       ],
       "metadata": {
         "sortKeys": {
-          "github_stars": 291431,
-          "npm_weekly_downloads": 23349
+          "github_stars": 291824,
+          "npm_weekly_downloads": 24719
         }
       }
     },
@@ -976,7 +976,7 @@
         ],
         "sortKeys": {
           "github_stars": 781,
-          "npm_weekly_downloads": 6887
+          "npm_weekly_downloads": 6990
         }
       },
       "versions": [
@@ -2087,8 +2087,8 @@
       ],
       "metadata": {
         "sortKeys": {
-          "github_stars": 10749,
-          "npm_weekly_downloads": 2897
+          "github_stars": 10755,
+          "npm_weekly_downloads": 2755
         }
       }
     },
@@ -2132,8 +2132,8 @@
           "ai-office"
         ],
         "sortKeys": {
-          "github_stars": 3997,
-          "npm_weekly_downloads": 21356
+          "github_stars": 4012,
+          "npm_weekly_downloads": 23317
         }
       },
       "versions": [
@@ -3086,6 +3086,16 @@
       },
       "versions": [
         {
+          "version": "0.34.0-alpha.4",
+          "publishTimestamp": 1796644825,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.3-alpha.4 <0.3.0"
+          }
+        },
+        {
           "version": "0.34.0-alpha.3",
           "publishTimestamp": 1796369509,
           "source": {
@@ -3538,8 +3548,8 @@
       ],
       "metadata": {
         "sortKeys": {
-          "github_stars": 5436,
-          "npm_weekly_downloads": 54590
+          "github_stars": 5446,
+          "npm_weekly_downloads": 53611
         }
       }
     },
@@ -3582,8 +3592,8 @@
           "ui"
         ],
         "sortKeys": {
-          "github_stars": 5668,
-          "npm_weekly_downloads": 101243
+          "github_stars": 5693,
+          "npm_weekly_downloads": 103526
         }
       },
       "versions": [
@@ -5247,7 +5257,7 @@
         "zh": "费用计量 (dsh-cost-meter)"
       },
       "description": {
-        "en": "DeepSeek Harness 会话费用统计插件:本会话成本、当日费用、历史记录与官方价格同步,支持多厂商多模型价格计费(内置 170+ 模型 ID 价格目录与自动匹配)、主流 Coding Plan 订阅额度查询与显示(18 家,含 Ollama Cloud、WorkBuddy 官方积分、OpenDesign 工作区查询、含小米 MiMo Token Plan 控制台 Cookie 查询、SCNet Token Plan 本地 Credits 计量与火山方舟 Volcano Ark Coding Plan AK/SK 签名查询)、自定义 Provider 余额查询(可配任意 HTTP 端点)与余额进度条、峰谷计价时段显示与切换前弹窗/系统通知提醒(位置/提前量/类型可配),界面中英双语。Session cost tracking plugin for DeepSeek Harness: per-conversation cost, daily totals, history and official price sync, with multi-vendor model pricing (built-in 170+ model-ID catalog with auto-matching), Coding Plan quota queries & display for 18 providers (including Ollama Cloud, WorkBuddy official credits, OpenDesign workspace queries, Xiaomi MiMo Token Plan via console cookie, local credits metering for the SCNet Token Plan and Volcano Ark Coding Plan via AK/SK signature), plan/API dual-track billing with per-1% & full-window Token Plan usage estimates, custom provider balance lookup (configurable HTTP endpoint) and balance progress bar, plus peak/off-peak pricing display with pre-switch popup & system-notification alerts (position / lead time / type configurable), in a bilingual (Chinese/English) UI.",
+        "en": "DeepSeek Harness 会话费用统计插件:本会话成本、当日费用、历史记录与官方价格同步,支持多厂商多模型价格计费(内置 170+ 模型 ID 价格目录与自动匹配)、主流 Coding Plan 订阅额度查询与显示(19 家,含 OpenKodo、Ollama Cloud、WorkBuddy 官方积分、OpenDesign 工作区查询、含小米 MiMo Token Plan 控制台 Cookie 查询、SCNet Token Plan 本地 Credits 计量与火山方舟 Volcano Ark Coding Plan AK/SK 签名查询)、自定义 Provider 余额查询(可配任意 HTTP 端点)与余额进度条、峰谷计价时段显示与切换前弹窗/系统通知提醒(位置/提前量/类型可配),界面中英双语。Session cost tracking plugin for DeepSeek Harness: per-conversation cost, daily totals, history and official price sync, with multi-vendor model pricing (built-in 170+ model-ID catalog with auto-matching), Coding Plan quota queries & display for 19 providers (including OpenKodo, Ollama Cloud, WorkBuddy official credits, OpenDesign workspace queries, Xiaomi MiMo Token Plan via console cookie, local credits metering for the SCNet Token Plan and Volcano Ark Coding Plan via AK/SK signature), plan/API dual-track billing with per-1% & full-window Token Plan usage estimates, custom provider balance lookup (configurable HTTP endpoint) and balance progress bar, plus peak/off-peak pricing display with pre-switch popup & system-notification alerts (position / lead time / type configurable), in a bilingual (Chinese/English) UI.",
         "zh": "费用计量：按会话统计 token 与成本，含各厂商余额与峰谷计价提醒"
       },
       "homepage": "https://github.com/Han-1413141/dsh-cost-meter#readme",
@@ -5272,11 +5282,31 @@
           "language"
         ],
         "sortKeys": {
-          "github_stars": 799,
-          "npm_weekly_downloads": 34331
+          "github_stars": 803,
+          "npm_weekly_downloads": 32314
         }
       },
       "versions": [
+        {
+          "version": "1.9.106",
+          "publishTimestamp": 1796639823,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.1 <0.3.0-0"
+          }
+        },
+        {
+          "version": "1.9.105",
+          "publishTimestamp": 1796623350,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.1 <0.3.0-0"
+          }
+        },
         {
           "version": "1.9.104",
           "publishTimestamp": 1796382725,
@@ -7484,7 +7514,7 @@
         ],
         "sortKeys": {
           "github_stars": 327,
-          "npm_weekly_downloads": 15689
+          "npm_weekly_downloads": 16541
         }
       },
       "versions": [
@@ -8402,17 +8432,17 @@
           "browser-automation"
         ],
         "sortKeys": {
-          "github_stars": 10945
+          "github_stars": 10965
         }
       },
       "versions": [
         {
           "version": "0.6.0",
-          "publishTimestamp": 1796460610,
+          "publishTimestamp": 1796630878,
           "source": {
             "type": "git",
             "url": "https://github.com/Tencent/BrowserSkill",
-            "commit": "7dece6663da6ec7516ad2af7293d80b413b518ac",
+            "commit": "e870a062cd507a983e371fb21955909e826e86c6",
             "path": "packages/dsh-plugin-browserskill"
           }
         }
@@ -8445,7 +8475,7 @@
           "plugin-manager"
         ],
         "sortKeys": {
-          "github_stars": 14249
+          "github_stars": 14299
         }
       },
       "versions": [
@@ -11279,7 +11309,7 @@
           "modlens"
         ],
         "sortKeys": {
-          "github_stars": 5153
+          "github_stars": 5157
         }
       },
       "versions": [
@@ -11851,7 +11881,7 @@
           "ste100"
         ],
         "sortKeys": {
-          "github_stars": 6853
+          "github_stars": 6871
         }
       },
       "versions": [
@@ -12006,7 +12036,7 @@
           "repository-tools"
         ],
         "sortKeys": {
-          "github_stars": 6151
+          "github_stars": 6159
         }
       },
       "versions": [
@@ -12269,17 +12299,17 @@
           "plugin"
         ],
         "sortKeys": {
-          "github_stars": 3005
+          "github_stars": 3012
         }
       },
       "versions": [
         {
-          "version": "0.1.12",
-          "publishTimestamp": 1796297052,
+          "version": "0.1.13",
+          "publishTimestamp": 1796645826,
           "source": {
             "type": "git",
             "url": "https://github.com/zilliztech/memsearch",
-            "commit": "8ec6d1a4d5b8788953fcc681510e8390f6fed961",
+            "commit": "6ef243fef79ab4c6c750219e9d996e2a7bd9c2c5",
             "path": "plugins/dsh"
           }
         }
@@ -12305,7 +12335,7 @@
           "agents"
         ],
         "sortKeys": {
-          "github_stars": 9894
+          "github_stars": 9981
         }
       },
       "versions": [
@@ -12642,7 +12672,7 @@
           "llm"
         ],
         "sortKeys": {
-          "github_stars": 3227
+          "github_stars": 3241
         }
       },
       "versions": [
@@ -13129,7 +13159,7 @@
           "chinese-platforms"
         ],
         "sortKeys": {
-          "github_stars": 2337
+          "github_stars": 2351
         }
       },
       "versions": [
@@ -13163,10 +13193,19 @@
           "tunnel"
         ],
         "sortKeys": {
-          "github_stars": 3258
+          "github_stars": 3270
         }
       },
       "versions": [
+        {
+          "version": "2.13.3",
+          "publishTimestamp": 1796570133,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/shaobeichen/dsh-pocket",
+            "commit": "8c194da666b1e2497cc6d1b69f7bb5f06fcf4098"
+          }
+        },
         {
           "version": "2.13.2",
           "publishTimestamp": 1795318096,
@@ -14299,7 +14338,7 @@
       ],
       "metadata": {
         "sortKeys": {
-          "github_stars": 1236
+          "github_stars": 1235
         }
       }
     },
@@ -15424,7 +15463,7 @@
           "worldline"
         ],
         "sortKeys": {
-          "github_stars": 699
+          "github_stars": 700
         }
       },
       "versions": [
@@ -15789,7 +15828,7 @@
           "小红书"
         ],
         "sortKeys": {
-          "github_stars": 1931
+          "github_stars": 1944
         }
       },
       "versions": [
@@ -16438,7 +16477,7 @@
       ],
       "metadata": {
         "sortKeys": {
-          "github_stars": 939
+          "github_stars": 940
         }
       }
     }
