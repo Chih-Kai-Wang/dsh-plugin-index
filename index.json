@@ -482,8 +482,8 @@
       ],
       "metadata": {
         "sortKeys": {
-          "github_stars": 291824,
-          "npm_weekly_downloads": 21575
+          "github_stars": 292245,
+          "npm_weekly_downloads": 22653
         }
       }
     },
@@ -948,8 +948,8 @@
       ],
       "metadata": {
         "sortKeys": {
-          "github_stars": 291824,
-          "npm_weekly_downloads": 24719
+          "github_stars": 292245,
+          "npm_weekly_downloads": 25564
         }
       }
     },
@@ -975,11 +975,21 @@
           "knowledge-graph"
         ],
         "sortKeys": {
-          "github_stars": 781,
-          "npm_weekly_downloads": 6990
+          "github_stars": 784,
+          "npm_weekly_downloads": 6780
         }
       },
       "versions": [
+        {
+          "version": "0.12.0",
+          "publishTimestamp": 1796659609,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.1.0-rc.6"
+          }
+        },
         {
           "version": "0.11.4",
           "publishTimestamp": 1796303708,
@@ -2087,8 +2097,8 @@
       ],
       "metadata": {
         "sortKeys": {
-          "github_stars": 10755,
-          "npm_weekly_downloads": 2755
+          "github_stars": 10762,
+          "npm_weekly_downloads": 2584
         }
       }
     },
@@ -2132,8 +2142,8 @@
           "ai-office"
         ],
         "sortKeys": {
-          "github_stars": 4012,
-          "npm_weekly_downloads": 23317
+          "github_stars": 4020,
+          "npm_weekly_downloads": 25578
         }
       },
       "versions": [
@@ -3548,8 +3558,8 @@
       ],
       "metadata": {
         "sortKeys": {
-          "github_stars": 5446,
-          "npm_weekly_downloads": 53611
+          "github_stars": 5449,
+          "npm_weekly_downloads": 53238
         }
       }
     },
@@ -3592,11 +3602,21 @@
           "ui"
         ],
         "sortKeys": {
-          "github_stars": 5693,
-          "npm_weekly_downloads": 103526
+          "github_stars": 5710,
+          "npm_weekly_downloads": 102334
         }
       },
       "versions": [
+        {
+          "version": "0.91.1",
+          "publishTimestamp": 1796692498,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.2 || >=0.2.1-rc.2 || >=0.2.2-rc.1 || >=0.2.3-alpha.4"
+          }
+        },
         {
           "version": "0.91.0",
           "publishTimestamp": 1796498109,
@@ -5282,8 +5302,8 @@
           "language"
         ],
         "sortKeys": {
-          "github_stars": 803,
-          "npm_weekly_downloads": 32314
+          "github_stars": 809,
+          "npm_weekly_downloads": 31772
         }
       },
       "versions": [
@@ -7514,7 +7534,7 @@
         ],
         "sortKeys": {
           "github_stars": 327,
-          "npm_weekly_downloads": 16541
+          "npm_weekly_downloads": 17732
         }
       },
       "versions": [
@@ -8432,7 +8452,7 @@
           "browser-automation"
         ],
         "sortKeys": {
-          "github_stars": 10965
+          "github_stars": 10991
         }
       },
       "versions": [
@@ -8475,7 +8495,7 @@
           "plugin-manager"
         ],
         "sortKeys": {
-          "github_stars": 14299
+          "github_stars": 14362
         }
       },
       "versions": [
@@ -11309,10 +11329,28 @@
           "modlens"
         ],
         "sortKeys": {
-          "github_stars": 5157
+          "github_stars": 5159
         }
       },
       "versions": [
+        {
+          "version": "3.28.1",
+          "publishTimestamp": 1796723999,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/liustack/modlens",
+            "commit": "1eb7a85cc7c38980a0619301e2519062baa8d4b9"
+          }
+        },
+        {
+          "version": "3.28.0",
+          "publishTimestamp": 1796723101,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/liustack/modlens",
+            "commit": "c4e4189d3db3e4269cea4bdc9240b469795b46f0"
+          }
+        },
         {
           "version": "3.27.6",
           "publishTimestamp": 1795547961,
@@ -11881,7 +11919,7 @@
           "ste100"
         ],
         "sortKeys": {
-          "github_stars": 6871
+          "github_stars": 6882
         }
       },
       "versions": [
@@ -12036,7 +12074,7 @@
           "repository-tools"
         ],
         "sortKeys": {
-          "github_stars": 6159
+          "github_stars": 6170
         }
       },
       "versions": [
@@ -12299,7 +12337,7 @@
           "plugin"
         ],
         "sortKeys": {
-          "github_stars": 3012
+          "github_stars": 3016
         }
       },
       "versions": [
@@ -12335,7 +12373,7 @@
           "agents"
         ],
         "sortKeys": {
-          "github_stars": 9981
+          "github_stars": 10069
         }
       },
       "versions": [
@@ -12672,7 +12710,7 @@
           "llm"
         ],
         "sortKeys": {
-          "github_stars": 3241
+          "github_stars": 3250
         }
       },
       "versions": [
@@ -13159,7 +13197,7 @@
           "chinese-platforms"
         ],
         "sortKeys": {
-          "github_stars": 2351
+          "github_stars": 2360
         }
       },
       "versions": [
@@ -13193,7 +13231,7 @@
           "tunnel"
         ],
         "sortKeys": {
-          "github_stars": 3270
+          "github_stars": 3280
         }
       },
       "versions": [
@@ -14284,7 +14322,7 @@
           "dsh-plugin"
         ],
         "sortKeys": {
-          "github_stars": 1605
+          "github_stars": 1607
         }
       },
       "versions": [
@@ -14338,7 +14376,7 @@
       ],
       "metadata": {
         "sortKeys": {
-          "github_stars": 1235
+          "github_stars": 1236
         }
       }
     },
@@ -14365,10 +14403,22 @@
           "plugin"
         ],
         "sortKeys": {
-          "github_stars": 1316
+          "github_stars": 1317
         }
       },
       "versions": [
+        {
+          "version": "3.6.0",
+          "publishTimestamp": 1796736324,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/ysr666/dsh-vision-router",
+            "commit": "dc9d690647426d506ee22bfc63b7a2a1934d8659"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.5 <0.3.0-0"
+          }
+        },
         {
           "version": "3.5.0",
           "publishTimestamp": 1795799336,
@@ -15463,7 +15513,7 @@
           "worldline"
         ],
         "sortKeys": {
-          "github_stars": 700
+          "github_stars": 699
         }
       },
       "versions": [
@@ -15828,17 +15878,17 @@
           "小红书"
         ],
         "sortKeys": {
-          "github_stars": 1944
+          "github_stars": 1959
         }
       },
       "versions": [
         {
           "version": "1.0.0",
-          "publishTimestamp": 1796455635,
+          "publishTimestamp": 1796723317,
           "source": {
             "type": "git",
             "url": "https://github.com/hanliang97/MatrixMedia",
-            "commit": "4ff1b9bd02513d4dded529620154d63a4947fbb0",
+            "commit": "ec8cd9c8b0e208d583c192f7d7ea3b9d3014b036",
             "path": "dsh-plugin"
           },
           "engines": {
