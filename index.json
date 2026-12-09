@@ -482,8 +482,8 @@
       ],
       "metadata": {
         "sortKeys": {
-          "github_stars": 292245,
-          "npm_weekly_downloads": 22653
+          "github_stars": 292683,
+          "npm_weekly_downloads": 23237
         }
       }
     },
@@ -948,8 +948,8 @@
       ],
       "metadata": {
         "sortKeys": {
-          "github_stars": 292245,
-          "npm_weekly_downloads": 25564
+          "github_stars": 292683,
+          "npm_weekly_downloads": 25989
         }
       }
     },
@@ -975,8 +975,8 @@
           "knowledge-graph"
         ],
         "sortKeys": {
-          "github_stars": 784,
-          "npm_weekly_downloads": 6780
+          "github_stars": 785,
+          "npm_weekly_downloads": 6754
         }
       },
       "versions": [
@@ -2097,8 +2097,8 @@
       ],
       "metadata": {
         "sortKeys": {
-          "github_stars": 10762,
-          "npm_weekly_downloads": 2584
+          "github_stars": 10780,
+          "npm_weekly_downloads": 2499
         }
       }
     },
@@ -2142,8 +2142,8 @@
           "ai-office"
         ],
         "sortKeys": {
-          "github_stars": 4020,
-          "npm_weekly_downloads": 25578
+          "github_stars": 4038,
+          "npm_weekly_downloads": 26109
         }
       },
       "versions": [
@@ -3558,8 +3558,8 @@
       ],
       "metadata": {
         "sortKeys": {
-          "github_stars": 5449,
-          "npm_weekly_downloads": 53238
+          "github_stars": 5453,
+          "npm_weekly_downloads": 51554
         }
       }
     },
@@ -3602,11 +3602,21 @@
           "ui"
         ],
         "sortKeys": {
-          "github_stars": 5710,
-          "npm_weekly_downloads": 102334
+          "github_stars": 5731,
+          "npm_weekly_downloads": 101497
         }
       },
       "versions": [
+        {
+          "version": "0.92.0",
+          "publishTimestamp": 1796793415,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.2 || >=0.2.1-rc.2 || >=0.2.2-rc.1 || >=0.2.3-alpha.4"
+          }
+        },
         {
           "version": "0.91.1",
           "publishTimestamp": 1796692498,
@@ -5302,11 +5312,21 @@
           "language"
         ],
         "sortKeys": {
-          "github_stars": 809,
-          "npm_weekly_downloads": 31772
+          "github_stars": 811,
+          "npm_weekly_downloads": 31249
         }
       },
       "versions": [
+        {
+          "version": "1.9.107",
+          "publishTimestamp": 1796778507,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.1 <0.3.0-0"
+          }
+        },
         {
           "version": "1.9.106",
           "publishTimestamp": 1796639823,
@@ -7533,8 +7553,8 @@
           "ui"
         ],
         "sortKeys": {
-          "github_stars": 327,
-          "npm_weekly_downloads": 17732
+          "github_stars": 329,
+          "npm_weekly_downloads": 17978
         }
       },
       "versions": [
@@ -8452,7 +8472,7 @@
           "browser-automation"
         ],
         "sortKeys": {
-          "github_stars": 10991
+          "github_stars": 11013
         }
       },
       "versions": [
@@ -8495,10 +8515,34 @@
           "plugin-manager"
         ],
         "sortKeys": {
-          "github_stars": 14362
+          "github_stars": 14426
         }
       },
       "versions": [
+        {
+          "version": "1.87.1",
+          "publishTimestamp": 1796746212,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-market/dsh-market",
+            "commit": "116d506175afee4349324da3bc0edf8cb62e58ef"
+          },
+          "engines": {
+            "dsh": "^0.1.0-rc.7 || ^0.1.1-rc.2 || ^0.1.2-alpha.2 || ^0.2.0-rc.1 || ^0.2.1-alpha.3 || ^0.2.1-rc.1 || ^0.2.2-rc.1 || ^0.2.3-alpha.1"
+          }
+        },
+        {
+          "version": "1.87.0",
+          "publishTimestamp": 1796742956,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-market/dsh-market",
+            "commit": "4d267723ef6a4cbae9128f022437272b848aea69"
+          },
+          "engines": {
+            "dsh": "^0.1.0-rc.7 || ^0.1.1-rc.2 || ^0.1.2-alpha.2 || ^0.2.0-rc.1 || ^0.2.1-alpha.3 || ^0.2.1-rc.1 || ^0.2.2-rc.1 || ^0.2.3-alpha.1"
+          }
+        },
         {
           "version": "1.86.1",
           "publishTimestamp": 1796408050,
@@ -11329,7 +11373,7 @@
           "modlens"
         ],
         "sortKeys": {
-          "github_stars": 5159
+          "github_stars": 5161
         }
       },
       "versions": [
@@ -11919,7 +11963,7 @@
           "ste100"
         ],
         "sortKeys": {
-          "github_stars": 6882
+          "github_stars": 6896
         }
       },
       "versions": [
@@ -12074,7 +12118,7 @@
           "repository-tools"
         ],
         "sortKeys": {
-          "github_stars": 6170
+          "github_stars": 6185
         }
       },
       "versions": [
@@ -12337,7 +12381,7 @@
           "plugin"
         ],
         "sortKeys": {
-          "github_stars": 3016
+          "github_stars": 3023
         }
       },
       "versions": [
@@ -12373,10 +12417,49 @@
           "agents"
         ],
         "sortKeys": {
-          "github_stars": 10069
+          "github_stars": 10166
         }
       },
       "versions": [
+        {
+          "version": "0.4.10-alpha.1",
+          "publishTimestamp": 1796829904,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/Fei2411/DeepSeek-Bot",
+            "commit": "0af47b5517ccd466ed6fcaeb8c8df0323e0267ae",
+            "path": "ds-bot"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.5"
+          }
+        },
+        {
+          "version": "0.4.9",
+          "publishTimestamp": 1796786141,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/Fei2411/DeepSeek-Bot",
+            "commit": "26ea17e6f12b216b5e9c3ddc1e78042bd3cc3a70",
+            "path": "ds-bot"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.5"
+          }
+        },
+        {
+          "version": "0.4.8",
+          "publishTimestamp": 1796757557,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/Fei2411/DeepSeek-Bot",
+            "commit": "910097d5dd79a6fc3e0f7b8cdc599bf54115d2b3",
+            "path": "ds-bot"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.5"
+          }
+        },
         {
           "version": "0.4.7",
           "publishTimestamp": 1796400348,
@@ -12691,8 +12774,15 @@
     },
     {
       "name": "@nanmicoder/dsh-agent-teams",
-      "title": "@nanmicoder/dsh-agent-teams",
-      "description": "AgentTeams for DeepSeek Harness: multi-agent team collaboration (captain, members, tasks with dependencies, messaging) driven by natural language, with a tree monitor in the web GUI",
+      "title": {
+        "en": "AgentTeams",
+        "zh": "智能体团队 (AgentTeams)"
+      },
+      "description": {
+        "en": "Multi-agent team collaboration: turn one session into a captain-led team with dependent tasks, direct messaging, mid-flight pause/resume, model switching, and a native workspace monitor.",
+        "zh": "多智能体团队协作插件：将当前会话变为队长，自动拆解依赖任务、成员直连协作，支持中途暂停/换模型/恢复与原生「团队协作」实时监控面板。"
+      },
+      "icon": "icons/db9cd0bb69315857.png",
       "author": "程序员阿江",
       "homepage": "https://github.com/NanmiCoder/dsh-agent-teams#readme",
       "repository": {
@@ -12710,10 +12800,22 @@
           "llm"
         ],
         "sortKeys": {
-          "github_stars": 3250
+          "github_stars": 3264
         }
       },
       "versions": [
+        {
+          "version": "0.1.33",
+          "publishTimestamp": 1796810063,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/NanmiCoder/dsh-agent-teams",
+            "commit": "651a892ac89d5f14957e7fb21465230f4fe3ca22"
+          },
+          "engines": {
+            "dsh": ">=0.1.2-alpha.2"
+          }
+        },
         {
           "version": "0.1.32",
           "publishTimestamp": 1796117458,
@@ -13197,7 +13299,7 @@
           "chinese-platforms"
         ],
         "sortKeys": {
-          "github_stars": 2360
+          "github_stars": 2369
         }
       },
       "versions": [
@@ -13231,7 +13333,7 @@
           "tunnel"
         ],
         "sortKeys": {
-          "github_stars": 3280
+          "github_stars": 3294
         }
       },
       "versions": [
@@ -14322,7 +14424,7 @@
           "dsh-plugin"
         ],
         "sortKeys": {
-          "github_stars": 1607
+          "github_stars": 1611
         }
       },
       "versions": [
@@ -14376,7 +14478,7 @@
       ],
       "metadata": {
         "sortKeys": {
-          "github_stars": 1236
+          "github_stars": 1237
         }
       }
     },
@@ -14409,11 +14511,11 @@
       "versions": [
         {
           "version": "3.6.0",
-          "publishTimestamp": 1796736324,
+          "publishTimestamp": 1796780079,
           "source": {
             "type": "git",
             "url": "https://github.com/ysr666/dsh-vision-router",
-            "commit": "dc9d690647426d506ee22bfc63b7a2a1934d8659"
+            "commit": "92abeaf2394e87c81f49ea8942bb1e2e1c3a571a"
           },
           "engines": {
             "dsh": ">=0.2.1-rc.5 <0.3.0-0"
@@ -15222,7 +15324,7 @@
           "generative-ai"
         ],
         "sortKeys": {
-          "github_stars": 1049
+          "github_stars": 1050
         }
       },
       "versions": [
@@ -15273,7 +15375,7 @@
           "tauri"
         ],
         "sortKeys": {
-          "github_stars": 938
+          "github_stars": 939
         }
       },
       "versions": [
@@ -15513,7 +15615,7 @@
           "worldline"
         ],
         "sortKeys": {
-          "github_stars": 699
+          "github_stars": 700
         }
       },
       "versions": [
@@ -15878,7 +15980,7 @@
           "小红书"
         ],
         "sortKeys": {
-          "github_stars": 1959
+          "github_stars": 1971
         }
       },
       "versions": [
@@ -16527,7 +16629,7 @@
       ],
       "metadata": {
         "sortKeys": {
-          "github_stars": 940
+          "github_stars": 941
         }
       }
     }
