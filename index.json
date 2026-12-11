@@ -50,6 +50,16 @@
       },
       "versions": [
         {
+          "version": "0.3.0-alpha.1",
+          "publishTimestamp": 1796997591,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": "0.3.0-alpha.1"
+          }
+        },
+        {
           "version": "0.2.3-alpha.4",
           "publishTimestamp": 1796479945,
           "source": {
@@ -482,8 +492,8 @@
       ],
       "metadata": {
         "sortKeys": {
-          "github_stars": 293051,
-          "npm_weekly_downloads": 23576
+          "github_stars": 293532,
+          "npm_weekly_downloads": 24213
         }
       }
     },
@@ -515,6 +525,16 @@
         "directory": "packages/subagent/subagent-codex"
       },
       "versions": [
+        {
+          "version": "0.3.0-alpha.1",
+          "publishTimestamp": 1796997545,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": "0.3.0-alpha.1"
+          }
+        },
         {
           "version": "0.2.3-alpha.4",
           "publishTimestamp": 1796480000,
@@ -948,8 +968,8 @@
       ],
       "metadata": {
         "sortKeys": {
-          "github_stars": 293051,
-          "npm_weekly_downloads": 26060
+          "github_stars": 293532,
+          "npm_weekly_downloads": 26499
         }
       }
     },
@@ -975,8 +995,8 @@
           "knowledge-graph"
         ],
         "sortKeys": {
-          "github_stars": 790,
-          "npm_weekly_downloads": 6356
+          "github_stars": 791,
+          "npm_weekly_downloads": 5786
         }
       },
       "versions": [
@@ -2097,8 +2117,8 @@
       ],
       "metadata": {
         "sortKeys": {
-          "github_stars": 10789,
-          "npm_weekly_downloads": 2392
+          "github_stars": 10791,
+          "npm_weekly_downloads": 2345
         }
       }
     },
@@ -2142,8 +2162,8 @@
           "ai-office"
         ],
         "sortKeys": {
-          "github_stars": 4047,
-          "npm_weekly_downloads": 26130
+          "github_stars": 4058,
+          "npm_weekly_downloads": 25883
         }
       },
       "versions": [
@@ -3558,8 +3578,8 @@
       ],
       "metadata": {
         "sortKeys": {
-          "github_stars": 5460,
-          "npm_weekly_downloads": 49264
+          "github_stars": 5465,
+          "npm_weekly_downloads": 48840
         }
       }
     },
@@ -3602,11 +3622,21 @@
           "ui"
         ],
         "sortKeys": {
-          "github_stars": 5748,
-          "npm_weekly_downloads": 102629
+          "github_stars": 5761,
+          "npm_weekly_downloads": 100492
         }
       },
       "versions": [
+        {
+          "version": "0.93.0",
+          "publishTimestamp": 1796965278,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.2 || >=0.2.1-rc.2 || >=0.2.2-rc.1 || >=0.2.3-alpha.4"
+          }
+        },
         {
           "version": "0.92.0",
           "publishTimestamp": 1796793415,
@@ -5287,7 +5317,7 @@
         "zh": "费用计量 (dsh-cost-meter)"
       },
       "description": {
-        "en": "DeepSeek Harness 会话费用统计插件:本会话成本、当日费用、历史记录与官方价格同步,支持多厂商多模型价格计费(内置 170+ 模型 ID 价格目录与自动匹配)、主流 Coding Plan 订阅额度查询与显示(19 家,含 OpenKodo、Ollama Cloud、WorkBuddy 官方积分、OpenDesign 工作区查询、含小米 MiMo Token Plan 控制台 Cookie 查询、SCNet Token Plan 本地 Credits 计量与火山方舟 Volcano Ark Coding Plan AK/SK 签名查询)、自定义 Provider 余额查询(可配任意 HTTP 端点)与余额进度条、峰谷计价时段显示与切换前弹窗/系统通知提醒(位置/提前量/类型可配),界面中英双语。Session cost tracking plugin for DeepSeek Harness: per-conversation cost, daily totals, history and official price sync, with multi-vendor model pricing (built-in 170+ model-ID catalog with auto-matching), Coding Plan quota queries & display for 19 providers (including OpenKodo, Ollama Cloud, WorkBuddy official credits, OpenDesign workspace queries, Xiaomi MiMo Token Plan via console cookie, local credits metering for the SCNet Token Plan and Volcano Ark Coding Plan via AK/SK signature), plan/API dual-track billing with per-1% & full-window Token Plan usage estimates, custom provider balance lookup (configurable HTTP endpoint) and balance progress bar, plus peak/off-peak pricing display with pre-switch popup & system-notification alerts (position / lead time / type configurable), in a bilingual (Chinese/English) UI.",
+        "en": "DeepSeek Harness 会话费用统计插件:本会话成本、当日费用、历史记录与官方价格同步,支持多厂商多模型价格计费(内置 170+ 模型 ID 价格目录与自动匹配)、主流 Coding Plan 订阅额度查询与显示(19 家,含 OpenKodo、Ollama Cloud、WorkBuddy 官方积分、OpenDesign 工作区查询、含小米 MiMo Token Plan 控制台 Cookie 查询、SCNet Token Plan 本地 Credits 计量与火山方舟 Coding Plan 与 Agent Plan 独立额度、千问 Token Plan 阿里云 AccessKey 查询)、自定义 Provider 余额查询(可配任意 HTTP 端点)与余额进度条、峰谷计价时段显示与切换前弹窗/系统通知提醒(位置/提前量/类型可配),界面中英双语。Session cost tracking plugin for DeepSeek Harness: per-conversation cost, daily totals, history and official price sync, with multi-vendor model pricing (built-in 170+ model-ID catalog with auto-matching), Coding Plan quota queries & display for 19 providers (including OpenKodo, Ollama Cloud, WorkBuddy official credits, OpenDesign workspace queries, Xiaomi MiMo Token Plan via console cookie, local credits metering for the SCNet Token Plan and separate Volcano Ark Coding Plan and Agent Plan quotas, plus Qwen Token Plan via Alibaba Cloud AccessKey), plan/API dual-track billing with per-1% & full-window Token Plan usage estimates, custom provider balance lookup (configurable HTTP endpoint) and balance progress bar, plus peak/off-peak pricing display with pre-switch popup & system-notification alerts (position / lead time / type configurable), in a bilingual (Chinese/English) UI.",
         "zh": "费用计量：按会话统计 token 与成本，含各厂商余额与峰谷计价提醒"
       },
       "homepage": "https://github.com/Han-1413141/dsh-cost-meter#readme",
@@ -5312,11 +5342,41 @@
           "language"
         ],
         "sortKeys": {
-          "github_stars": 811,
-          "npm_weekly_downloads": 31397
+          "github_stars": 813,
+          "npm_weekly_downloads": 29247
         }
       },
       "versions": [
+        {
+          "version": "1.9.110",
+          "publishTimestamp": 1797004383,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.1 <0.3.0-0 || 0.3.0-alpha.1"
+          }
+        },
+        {
+          "version": "1.9.109",
+          "publishTimestamp": 1797000156,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.1 <0.3.0-0 || 0.3.0-alpha.1"
+          }
+        },
+        {
+          "version": "1.9.108",
+          "publishTimestamp": 1796967012,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.1 <0.3.0-0"
+          }
+        },
         {
           "version": "1.9.107",
           "publishTimestamp": 1796778507,
@@ -7553,8 +7613,8 @@
           "ui"
         ],
         "sortKeys": {
-          "github_stars": 331,
-          "npm_weekly_downloads": 18066
+          "github_stars": 333,
+          "npm_weekly_downloads": 18268
         }
       },
       "versions": [
@@ -8472,17 +8532,17 @@
           "browser-automation"
         ],
         "sortKeys": {
-          "github_stars": 11035
+          "github_stars": 11052
         }
       },
       "versions": [
         {
           "version": "0.6.0",
-          "publishTimestamp": 1796893764,
+          "publishTimestamp": 1796992735,
           "source": {
             "type": "git",
             "url": "https://github.com/Tencent/BrowserSkill",
-            "commit": "0eb463af6b25df0505fe0a341cf2a85179a027d8",
+            "commit": "c551f6886187b074334894baff2b5f800078a9a9",
             "path": "packages/dsh-plugin-browserskill"
           }
         }
@@ -8515,10 +8575,22 @@
           "plugin-manager"
         ],
         "sortKeys": {
-          "github_stars": 14478
+          "github_stars": 14533
         }
       },
       "versions": [
+        {
+          "version": "1.88.0",
+          "publishTimestamp": 1796971508,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-market/dsh-market",
+            "commit": "fe64adaac52d733e570fa17dda3439b8dbf725d0"
+          },
+          "engines": {
+            "dsh": "^0.1.0-rc.7 || ^0.1.1-rc.2 || ^0.1.2-alpha.2 || ^0.2.0-rc.1 || ^0.2.1-alpha.3 || ^0.2.1-rc.1 || ^0.2.2-rc.1 || ^0.2.3-alpha.1"
+          }
+        },
         {
           "version": "1.87.1",
           "publishTimestamp": 1796746212,
@@ -11373,7 +11445,7 @@
           "modlens"
         ],
         "sortKeys": {
-          "github_stars": 5165
+          "github_stars": 5166
         }
       },
       "versions": [
@@ -11963,7 +12035,7 @@
           "ste100"
         ],
         "sortKeys": {
-          "github_stars": 6917
+          "github_stars": 6931
         }
       },
       "versions": [
@@ -12118,7 +12190,7 @@
           "repository-tools"
         ],
         "sortKeys": {
-          "github_stars": 6198
+          "github_stars": 6213
         }
       },
       "versions": [
@@ -12381,17 +12453,17 @@
           "plugin"
         ],
         "sortKeys": {
-          "github_stars": 3030
+          "github_stars": 3042
         }
       },
       "versions": [
         {
-          "version": "0.1.13",
-          "publishTimestamp": 1796897476,
+          "version": "0.1.14",
+          "publishTimestamp": 1796987253,
           "source": {
             "type": "git",
             "url": "https://github.com/zilliztech/memsearch",
-            "commit": "9cc2d70ad467692cc32102b240724ada4e969969",
+            "commit": "e40301d10f668249a1a3c8b350d94c46a10348bd",
             "path": "plugins/dsh"
           }
         }
@@ -12417,10 +12489,75 @@
           "agents"
         ],
         "sortKeys": {
-          "github_stars": 10237
+          "github_stars": 10311
         }
       },
       "versions": [
+        {
+          "version": "0.4.11",
+          "publishTimestamp": 1797013124,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/Fei2411/DeepSeek-Bot",
+            "commit": "e91c9f1643ae0c48e9bf531034e23c7e5bdf3f20",
+            "path": "ds-bot"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.5"
+          }
+        },
+        {
+          "version": "0.4.10",
+          "publishTimestamp": 1796985902,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/Fei2411/DeepSeek-Bot",
+            "commit": "2853625ed3422ea7741f77aa5498e7ff1849694b",
+            "path": "ds-bot"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.5"
+          }
+        },
+        {
+          "version": "0.4.10-alpha.6",
+          "publishTimestamp": 1796986469,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/Fei2411/DeepSeek-Bot",
+            "commit": "5c2f6d9b57a3e3b936f7961d149b9e76e7304b9c",
+            "path": "ds-bot"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.5"
+          }
+        },
+        {
+          "version": "0.4.10-alpha.5",
+          "publishTimestamp": 1796974801,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/Fei2411/DeepSeek-Bot",
+            "commit": "944e9b64c491726cc2281fc06d4b88b5f0e78906",
+            "path": "ds-bot"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.5"
+          }
+        },
+        {
+          "version": "0.4.10-alpha.4",
+          "publishTimestamp": 1796936185,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/Fei2411/DeepSeek-Bot",
+            "commit": "be30c24f7a719212ecd565261d34e3c9d4b19005",
+            "path": "ds-bot"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.5"
+          }
+        },
         {
           "version": "0.4.10-alpha.3",
           "publishTimestamp": 1796899720,
@@ -12826,7 +12963,7 @@
           "llm"
         ],
         "sortKeys": {
-          "github_stars": 3287
+          "github_stars": 3296
         }
       },
       "versions": [
@@ -13325,7 +13462,7 @@
           "chinese-platforms"
         ],
         "sortKeys": {
-          "github_stars": 2375
+          "github_stars": 2381
         }
       },
       "versions": [
@@ -13359,7 +13496,7 @@
           "tunnel"
         ],
         "sortKeys": {
-          "github_stars": 3304
+          "github_stars": 3310
         }
       },
       "versions": [
@@ -14450,7 +14587,7 @@
           "dsh-plugin"
         ],
         "sortKeys": {
-          "github_stars": 1613
+          "github_stars": 1616
         }
       },
       "versions": [
@@ -14504,7 +14641,7 @@
       ],
       "metadata": {
         "sortKeys": {
-          "github_stars": 1236
+          "github_stars": 1237
         }
       }
     },
@@ -14531,10 +14668,22 @@
           "plugin"
         ],
         "sortKeys": {
-          "github_stars": 1317
+          "github_stars": 1316
         }
       },
       "versions": [
+        {
+          "version": "3.6.1",
+          "publishTimestamp": 1797013466,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/ysr666/dsh-vision-router",
+            "commit": "8f09660bff72e71a1dfda64b389ee845cdd0ac65"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.5 <0.3.1-0"
+          }
+        },
         {
           "version": "3.6.0",
           "publishTimestamp": 1796780079,
@@ -15350,7 +15499,7 @@
           "generative-ai"
         ],
         "sortKeys": {
-          "github_stars": 1050
+          "github_stars": 1051
         }
       },
       "versions": [
@@ -16006,17 +16155,17 @@
           "小红书"
         ],
         "sortKeys": {
-          "github_stars": 1975
+          "github_stars": 1981
         }
       },
       "versions": [
         {
           "version": "1.0.0",
-          "publishTimestamp": 1796904293,
+          "publishTimestamp": 1796980467,
           "source": {
             "type": "git",
             "url": "https://github.com/hanliang97/MatrixMedia",
-            "commit": "bae502ab8bef78488fd477c137ef4096b5e2c222",
+            "commit": "bb31e8f08882247b356f0908cd0bfb33b3c04538",
             "path": "dsh-plugin"
           },
           "engines": {
@@ -16655,7 +16804,7 @@
       ],
       "metadata": {
         "sortKeys": {
-          "github_stars": 941
+          "github_stars": 942
         }
       }
     }
