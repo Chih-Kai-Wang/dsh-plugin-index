@@ -502,8 +502,8 @@
       ],
       "metadata": {
         "sortKeys": {
-          "github_stars": 293942,
-          "npm_weekly_downloads": 23764
+          "github_stars": 294399,
+          "npm_weekly_downloads": 22460
         }
       }
     },
@@ -988,8 +988,8 @@
       ],
       "metadata": {
         "sortKeys": {
-          "github_stars": 293942,
-          "npm_weekly_downloads": 26026
+          "github_stars": 294399,
+          "npm_weekly_downloads": 24815
         }
       }
     },
@@ -1015,8 +1015,8 @@
           "knowledge-graph"
         ],
         "sortKeys": {
-          "github_stars": 793,
-          "npm_weekly_downloads": 5384
+          "github_stars": 797,
+          "npm_weekly_downloads": 5058
         }
       },
       "versions": [
@@ -2137,8 +2137,8 @@
       ],
       "metadata": {
         "sortKeys": {
-          "github_stars": 10792,
-          "npm_weekly_downloads": 2318
+          "github_stars": 10799,
+          "npm_weekly_downloads": 2292
         }
       }
     },
@@ -2182,11 +2182,25 @@
           "ai-office"
         ],
         "sortKeys": {
-          "github_stars": 4063,
-          "npm_weekly_downloads": 25077
+          "github_stars": 4072,
+          "npm_weekly_downloads": 24742
         }
       },
       "versions": [
+        {
+          "version": "5.14.0",
+          "publishTimestamp": 1797140757,
+          "source": {
+            "type": "npm"
+          }
+        },
+        {
+          "version": "5.13.1",
+          "publishTimestamp": 1797099844,
+          "source": {
+            "type": "npm"
+          }
+        },
         {
           "version": "5.13.0",
           "publishTimestamp": 1797074296,
@@ -3134,14 +3148,44 @@
         "zh": "Better Sidebar"
       },
       "description": {
-        "en": "A better right sidebar — file tree, editor, changes, tasks and side chat in one column, separate for every conversation. Configure it in Settings → Side card (bottom-left).",
-        "zh": "更好用的右侧边栏——文件树、编辑器、文件变动、任务和侧边对话都收在这一栏里，每个会话互不干扰。侧边栏配置在左下角「设置 → 侧边卡片」中。"
+        "en": "A genuinely better sidebar & bottom workbench — an out-of-the-box dev workbench, deeply customizable in Settings → Side card with one-click fallback to official tabs.",
+        "zh": "真正更好用的侧边栏与底部工作台——开箱即用的全能开发工作台，可在「设置 → 侧边卡片」高度自定义，任意标签页随时退回官方版。"
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMzYiIGhlaWdodD0iMzYiIHZpZXdCb3g9IjAgMCAzNiAzNiIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KICA8cmVjdCB4PSI2LjUiIHk9IjkiIHdpZHRoPSIyMyIgaGVpZ2h0PSIxOCIgcng9IjIuNSIgZmlsbD0idXJsKCNhKSIgLz4KICA8cmVjdCB4PSIyMS41IiB5PSI5IiB3aWR0aD0iOCIgaGVpZ2h0PSIxOCIgcng9IjIuNSIgZmlsbD0idXJsKCNiKSIgLz4KICA8ZGVmcz4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0iYSIgeDE9IjYuNSIgeTE9IjkiIHgyPSIyOS41IiB5Mj0iMjciIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj4KICAgICAgPHN0b3Agc3RvcC1jb2xvcj0iIzY5QjlGRiIgLz4KICAgICAgPHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMzI0REUyIiAvPgogICAgPC9saW5lYXJHcmFkaWVudD4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0iYiIgeDE9IjI1LjUiIHkxPSI5IiB4Mj0iMjUuNSIgeTI9IjI3IiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+CiAgICAgIDxzdG9wIHN0b3AtY29sb3I9IiM0NUU3QTQiIC8+CiAgICAgIDxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzA1OTA5RCIgLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgPC9kZWZzPgo8L3N2Zz4K",
       "repository": {
         "url": "https://github.com/omdsh-dev/DSH-better-sidebar"
       },
       "versions": [
+        {
+          "version": "0.35.1",
+          "publishTimestamp": 1797153598,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.1 <0.4.0"
+          }
+        },
+        {
+          "version": "0.35.0",
+          "publishTimestamp": 1797151617,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.1 <0.4.0"
+          }
+        },
+        {
+          "version": "0.34.1",
+          "publishTimestamp": 1797144004,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.1 <0.4.0"
+          }
+        },
         {
           "version": "0.34.0",
           "publishTimestamp": 1797098346,
@@ -3615,8 +3659,8 @@
       ],
       "metadata": {
         "sortKeys": {
-          "github_stars": 5468,
-          "npm_weekly_downloads": 48685
+          "github_stars": 5479,
+          "npm_weekly_downloads": 50055
         }
       }
     },
@@ -3659,11 +3703,31 @@
           "ui"
         ],
         "sortKeys": {
-          "github_stars": 5772,
-          "npm_weekly_downloads": 102552
+          "github_stars": 5787,
+          "npm_weekly_downloads": 106737
         }
       },
       "versions": [
+        {
+          "version": "0.95.0",
+          "publishTimestamp": 1797180478,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.2 || >=0.2.1-rc.2 || >=0.2.2-rc.1 || >=0.3.0-rc.1"
+          }
+        },
+        {
+          "version": "0.94.1",
+          "publishTimestamp": 1797099445,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.2 || >=0.2.1-rc.2 || >=0.2.2-rc.1 || >=0.3.0-rc.1"
+          }
+        },
         {
           "version": "0.94.0",
           "publishTimestamp": 1797034061,
@@ -5389,11 +5453,21 @@
           "language"
         ],
         "sortKeys": {
-          "github_stars": 819,
-          "npm_weekly_downloads": 29796
+          "github_stars": 824,
+          "npm_weekly_downloads": 32259
         }
       },
       "versions": [
+        {
+          "version": "1.9.112",
+          "publishTimestamp": 1797142224,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.1 <0.3.0-0 || 0.3.0-alpha.1 || 0.3.0-rc.1"
+          }
+        },
         {
           "version": "1.9.111",
           "publishTimestamp": 1797084344,
@@ -7670,8 +7744,8 @@
           "ui"
         ],
         "sortKeys": {
-          "github_stars": 335,
-          "npm_weekly_downloads": 18628
+          "github_stars": 337,
+          "npm_weekly_downloads": 18610
         }
       },
       "versions": [
@@ -8609,17 +8683,17 @@
           "browser-automation"
         ],
         "sortKeys": {
-          "github_stars": 11059
+          "github_stars": 11069
         }
       },
       "versions": [
         {
           "version": "0.6.0",
-          "publishTimestamp": 1796992735,
+          "publishTimestamp": 1797167899,
           "source": {
             "type": "git",
             "url": "https://github.com/Tencent/BrowserSkill",
-            "commit": "c551f6886187b074334894baff2b5f800078a9a9",
+            "commit": "3dc1e61e14ae81c1bc40cc2afd260d3b7a199f30",
             "path": "packages/dsh-plugin-browserskill"
           }
         }
@@ -8652,7 +8726,7 @@
           "plugin-manager"
         ],
         "sortKeys": {
-          "github_stars": 14575
+          "github_stars": 14645
         }
       },
       "versions": [
@@ -11534,7 +11608,7 @@
           "modlens"
         ],
         "sortKeys": {
-          "github_stars": 5167
+          "github_stars": 5172
         }
       },
       "versions": [
@@ -12124,7 +12198,7 @@
           "ste100"
         ],
         "sortKeys": {
-          "github_stars": 6942
+          "github_stars": 6951
         }
       },
       "versions": [
@@ -12279,7 +12353,7 @@
           "repository-tools"
         ],
         "sortKeys": {
-          "github_stars": 6224
+          "github_stars": 6259
         }
       },
       "versions": [
@@ -12542,7 +12616,7 @@
           "plugin"
         ],
         "sortKeys": {
-          "github_stars": 3045
+          "github_stars": 3048
         }
       },
       "versions": [
@@ -12578,10 +12652,23 @@
           "agents"
         ],
         "sortKeys": {
-          "github_stars": 10352
+          "github_stars": 10400
         }
       },
       "versions": [
+        {
+          "version": "0.4.13-alpha.2",
+          "publishTimestamp": 1797128075,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/Fei2411/DeepSeek-Bot",
+            "commit": "adb7c8e4bc88546fc13b7e6bd4cc96c7528375a0",
+            "path": "ds-bot"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.5"
+          }
+        },
         {
           "version": "0.4.13-alpha.1",
           "publishTimestamp": 1797072240,
@@ -13091,7 +13178,7 @@
           "llm"
         ],
         "sortKeys": {
-          "github_stars": 3303
+          "github_stars": 3311
         }
       },
       "versions": [
@@ -13590,7 +13677,7 @@
           "chinese-platforms"
         ],
         "sortKeys": {
-          "github_stars": 2386
+          "github_stars": 2390
         }
       },
       "versions": [
@@ -13624,7 +13711,7 @@
           "tunnel"
         ],
         "sortKeys": {
-          "github_stars": 3313
+          "github_stars": 3324
         }
       },
       "versions": [
@@ -14809,6 +14896,18 @@
         }
       },
       "versions": [
+        {
+          "version": "3.6.2",
+          "publishTimestamp": 1797149958,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/ysr666/dsh-vision-router",
+            "commit": "65595ec954b13821ee9803db46f9751ac5faea46"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.5 <0.3.1-0"
+          }
+        },
         {
           "version": "3.6.1",
           "publishTimestamp": 1797013466,
@@ -16292,17 +16391,17 @@
           "小红书"
         ],
         "sortKeys": {
-          "github_stars": 1990
+          "github_stars": 2006
         }
       },
       "versions": [
         {
           "version": "1.0.0",
-          "publishTimestamp": 1796980467,
+          "publishTimestamp": 1797146789,
           "source": {
             "type": "git",
             "url": "https://github.com/hanliang97/MatrixMedia",
-            "commit": "bb31e8f08882247b356f0908cd0bfb33b3c04538",
+            "commit": "0e73f5a2f91e1999cd19cab4de92acce5c1df21d",
             "path": "dsh-plugin"
           },
           "engines": {
