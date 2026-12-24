@@ -40,7 +40,7 @@
         "fr": "Déléguez une tâche à Claude Code à l’aide de son authentification et de ses paramètres natifs.",
         "ja": "Claude Code のネイティブの認証と設定を使用して、単独のタスクを委派します。",
         "pt": "Delegue uma tarefa a Claude Code usando sua autenticação e configurações nativas.",
-        "ru": "Делегируйте одну задачу Claude Code, используя его встроенную аутентификацию и настройки.",
+        "ru": "Делегирует одну задачу Claude Code, используя его собственную аутентификацию и настройки.",
         "zh": "使用 Claude Code 原生认证和设置委派单个任务。"
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMzYiIGhlaWdodD0iMzYiIHZpZXdCb3g9IjAgMCAzNiAzNiIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB4PSIxNC45ODkzIiB5PSIxNS4xODc3IiB3aWR0aD0iMTIuMjM2NSIgaGVpZ2h0PSIxMi4yMzY1IiByeD0iMiIgZmlsbD0idXJsKCNkc2hfcGx1Z2luX2FydF9SMGEpIiBmaWxsLW9wYWNpdHk9IjAuOCI+PC9yZWN0PjxyZWN0IHg9IjguODcxMDkiIHk9IjkuMDY5NyIgd2lkdGg9IjEyLjIzNjUiIGhlaWdodD0iMTIuMjM2NSIgcng9IjIiIGZpbGw9InVybCgjZHNoX3BsdWdpbl9hcnRfUjBiKSIgZmlsbC1vcGFjaXR5PSIwLjgiPjwvcmVjdD48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImRzaF9wbHVnaW5fYXJ0X1IwYSIgeDE9IjIxLjEwNzUiIHkxPSIxNS4xODc3IiB4Mj0iMjEuMTA3NSIgeTI9IjI3LjQyNDMiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj48c3RvcCBzdG9wLWNvbG9yPSIjNDVFN0E0Ij48L3N0b3A+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMDU5MDlEIj48L3N0b3A+PC9saW5lYXJHcmFkaWVudD48bGluZWFyR3JhZGllbnQgaWQ9ImRzaF9wbHVnaW5fYXJ0X1IwYiIgeDE9IjE0Ljk4OTQiIHkxPSI5LjA2OTciIHgyPSIxNC45ODk0IiB5Mj0iMjEuMzA2MyIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiPjxzdG9wIHN0b3AtY29sb3I9IiM2OUI5RkYiPjwvc3RvcD48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMzMjRERTIiPjwvc3RvcD48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48L3N2Zz4K",
@@ -49,6 +49,16 @@
         "directory": "packages/subagent/subagent-claude-code"
       },
       "versions": [
+        {
+          "version": "0.4.0-alpha.1",
+          "publishTimestamp": 1798036265,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": "0.4.0-alpha.1"
+          }
+        },
         {
           "version": "0.3.0-rc.5",
           "publishTimestamp": 1798015679,
@@ -542,8 +552,8 @@
       ],
       "metadata": {
         "sortKeys": {
-          "github_stars": 299040,
-          "npm_weekly_downloads": 21459
+          "github_stars": 299615,
+          "npm_weekly_downloads": 18976
         }
       }
     },
@@ -566,7 +576,7 @@
         "fr": "Déléguez une tâche à Codex à l’aide de son authentification et de ses paramètres natifs.",
         "ja": "Codex のネイティブの認証と設定を使用して、単独のタスクを委派します。",
         "pt": "Delegue uma tarefa a Codex usando sua autenticação e configurações nativas.",
-        "ru": "Делегируйте одну задачу Codex, используя его встроенную аутентификацию и настройки.",
+        "ru": "Делегирует одну задачу Codex, используя его собственную аутентификацию и настройки.",
         "zh": "使用 Codex 原生认证和设置委派单个任务。"
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMzYiIGhlaWdodD0iMzYiIHZpZXdCb3g9IjAgMCAzNiAzNiIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB4PSIxNC45ODkzIiB5PSIxNS4xODc3IiB3aWR0aD0iMTIuMjM2NSIgaGVpZ2h0PSIxMi4yMzY1IiByeD0iMiIgZmlsbD0idXJsKCNkc2hfcGx1Z2luX2FydF9SMGEpIiBmaWxsLW9wYWNpdHk9IjAuOCI+PC9yZWN0PjxyZWN0IHg9IjguODcxMDkiIHk9IjkuMDY5NyIgd2lkdGg9IjEyLjIzNjUiIGhlaWdodD0iMTIuMjM2NSIgcng9IjIiIGZpbGw9InVybCgjZHNoX3BsdWdpbl9hcnRfUjBiKSIgZmlsbC1vcGFjaXR5PSIwLjgiPjwvcmVjdD48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImRzaF9wbHVnaW5fYXJ0X1IwYSIgeDE9IjIxLjEwNzUiIHkxPSIxNS4xODc3IiB4Mj0iMjEuMTA3NSIgeTI9IjI3LjQyNDMiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj48c3RvcCBzdG9wLWNvbG9yPSIjNDVFN0E0Ij48L3N0b3A+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMDU5MDlEIj48L3N0b3A+PC9saW5lYXJHcmFkaWVudD48bGluZWFyR3JhZGllbnQgaWQ9ImRzaF9wbHVnaW5fYXJ0X1IwYiIgeDE9IjE0Ljk4OTQiIHkxPSI5LjA2OTciIHgyPSIxNC45ODk0IiB5Mj0iMjEuMzA2MyIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiPjxzdG9wIHN0b3AtY29sb3I9IiM2OUI5RkYiPjwvc3RvcD48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMzMjRERTIiPjwvc3RvcD48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48L3N2Zz4K",
@@ -575,6 +585,16 @@
         "directory": "packages/subagent/subagent-codex"
       },
       "versions": [
+        {
+          "version": "0.4.0-alpha.1",
+          "publishTimestamp": 1798036239,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": "0.4.0-alpha.1"
+          }
+        },
         {
           "version": "0.3.0-rc.5",
           "publishTimestamp": 1798015622,
@@ -1068,18 +1088,16 @@
       ],
       "metadata": {
         "sortKeys": {
-          "github_stars": 299040,
-          "npm_weekly_downloads": 28497
+          "github_stars": 299615,
+          "npm_weekly_downloads": 25010
         }
       }
     },
     {
       "name": "@furongjun1999/dsh-memory",
       "title": "@furongjun1999/dsh-memory",
-      "description": "灵枢（Lingshu·líng shū）DeepSeek Harness 插件：完整大脑——长期记忆/知识飞轮/自我认知/递归反思接入 DSH，对话自动沉淀进 md_cg 认知图（md 文档）",
-      "repository": {
-        "url": "https://github.com/FuRongJun-1999/dsh-memory"
-      },
+      "description": "灵枢记忆 · DSH 本机插件。独立 Markdown 原件，按身份授权，核对来源与修订。含 Python 核心，需独立安装。",
+      "homepage": "https://github.com/FuRongJun-1999/dsh-memory",
       "metadata": {
         "keywords": [
           "deepseek",
@@ -1087,19 +1105,34 @@
           "dsh-plugin",
           "cordis",
           "memory",
-          "agent",
-          "aeis",
           "lingshu",
-          "multi-agent",
-          "spatiotemporal",
-          "knowledge-graph"
+          "markdown"
         ],
         "sortKeys": {
-          "github_stars": 811,
-          "npm_weekly_downloads": 8023
+          "npm_weekly_downloads": 6574
         }
       },
       "versions": [
+        {
+          "version": "1.0.7",
+          "publishTimestamp": 1798098077,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": "0.2.2-rc.5 || 0.3.0-rc.5"
+          }
+        },
+        {
+          "version": "1.0.6",
+          "publishTimestamp": 1798084330,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": "0.2.2-rc.5"
+          }
+        },
         {
           "version": "0.12.1",
           "publishTimestamp": 1797220423,
@@ -2227,8 +2260,8 @@
       ],
       "metadata": {
         "sortKeys": {
-          "github_stars": 10887,
-          "npm_weekly_downloads": 3059
+          "github_stars": 10895,
+          "npm_weekly_downloads": 2807
         }
       }
     },
@@ -2272,8 +2305,8 @@
           "ai-office"
         ],
         "sortKeys": {
-          "github_stars": 4187,
-          "npm_weekly_downloads": 36462
+          "github_stars": 4193,
+          "npm_weekly_downloads": 30536
         }
       },
       "versions": [
@@ -3766,8 +3799,8 @@
       ],
       "metadata": {
         "sortKeys": {
-          "github_stars": 5558,
-          "npm_weekly_downloads": 104285
+          "github_stars": 5566,
+          "npm_weekly_downloads": 89284
         }
       }
     },
@@ -3810,8 +3843,8 @@
           "ui"
         ],
         "sortKeys": {
-          "github_stars": 5722,
-          "npm_weekly_downloads": 169822
+          "github_stars": 5743,
+          "npm_weekly_downloads": 154022
         }
       },
       "versions": [
@@ -5615,7 +5648,7 @@
         "zh": "费用计量 (dsh-cost-meter)"
       },
       "description": {
-        "en": "DeepSeek Harness 会话费用统计插件:本会话成本、当日费用、历史记录与官方价格同步,支持多厂商多模型价格计费(内置 170+ 模型 ID 价格目录与自动匹配)、主流 Coding Plan 订阅额度查询与显示(含 TokenPlus、OpenKodo、Ollama Cloud、WorkBuddy 官方积分、OpenDesign 工作区查询、含小米 MiMo Token Plan 控制台 Cookie 查询、SCNet Token Plan 本地 Credits 计量与火山方舟 Coding Plan 与 Agent Plan 独立额度、千问 Token Plan 阿里云 AccessKey 查询)、自定义 Provider 余额查询(可配任意 HTTP 端点)与余额进度条、峰谷计价时段显示与切换前弹窗/系统通知提醒(位置/提前量/类型可配),界面中英双语。Session cost tracking plugin for DeepSeek Harness: per-conversation cost, daily totals, history and official price sync, with multi-vendor model pricing (built-in 170+ model-ID catalog with auto-matching), Coding Plan quota queries & display for multiple providers (including TokenPlus, OpenKodo, Ollama Cloud, WorkBuddy official credits, OpenDesign workspace queries, Xiaomi MiMo Token Plan via console cookie, local credits metering for the SCNet Token Plan and separate Volcano Ark Coding Plan and Agent Plan quotas, plus Qwen Token Plan via Alibaba Cloud AccessKey), plan/API dual-track billing with per-1% & full-window Token Plan usage estimates, custom provider balance lookup (configurable HTTP endpoint) and balance progress bar, plus peak/off-peak pricing display with pre-switch popup & system-notification alerts (position / lead time / type configurable), in a bilingual (Chinese/English) UI.",
+        "en": "DeepSeek Harness 会话费用统计插件:本会话成本、当日费用、历史记录与官方价格同步,支持多厂商多模型价格计费(内置 1,000 多条渠道与模型价格记录，支持自动匹配)、主流 Coding Plan 订阅额度查询与显示(含 TokenPlus、OpenKodo、Ollama Cloud、WorkBuddy 官方积分、OpenDesign 工作区查询、含小米 MiMo Token Plan 控制台 Cookie 查询、SCNet Token Plan 本地 Credits 计量与火山方舟 Coding Plan 与 Agent Plan 独立额度、千问 Token Plan 阿里云 AccessKey 查询)、自定义 Provider 余额查询(可配任意 HTTP 端点)与余额进度条、峰谷计价时段显示与切换前弹窗/系统通知提醒(位置/提前量/类型可配),界面中英双语。Session cost tracking plugin for DeepSeek Harness: per-conversation cost, daily totals, history and official price sync, with multi-vendor model pricing (over 1,000 provider and model entries with auto-matching), Coding Plan quota queries & display for multiple providers (including TokenPlus, OpenKodo, Ollama Cloud, WorkBuddy official credits, OpenDesign workspace queries, Xiaomi MiMo Token Plan via console cookie, local credits metering for the SCNet Token Plan and separate Volcano Ark Coding Plan and Agent Plan quotas, plus Qwen Token Plan via Alibaba Cloud AccessKey), plan/API dual-track billing with per-1% & full-window Token Plan usage estimates, custom provider balance lookup (configurable HTTP endpoint) and balance progress bar, plus peak/off-peak pricing display with pre-switch popup & system-notification alerts (position / lead time / type configurable), in a bilingual (Chinese/English) UI.",
         "zh": "费用计量：按会话统计 token 与成本，含各厂商余额与峰谷计价提醒"
       },
       "homepage": "https://github.com/Han-1413141/dsh-cost-meter#readme",
@@ -5640,11 +5673,25 @@
           "language"
         ],
         "sortKeys": {
-          "github_stars": 869,
-          "npm_weekly_downloads": 85023
+          "github_stars": 873,
+          "npm_weekly_downloads": 63797
         }
       },
       "versions": [
+        {
+          "version": "1.9.123",
+          "publishTimestamp": 1798038099,
+          "source": {
+            "type": "npm"
+          }
+        },
+        {
+          "version": "1.9.122",
+          "publishTimestamp": 1798021045,
+          "source": {
+            "type": "npm"
+          }
+        },
         {
           "version": "1.9.121",
           "publishTimestamp": 1798004664,
@@ -8007,10 +8054,50 @@
         ],
         "sortKeys": {
           "github_stars": 362,
-          "npm_weekly_downloads": 26335
+          "npm_weekly_downloads": 24045
         }
       },
       "versions": [
+        {
+          "version": "0.30.0-alpha.3",
+          "publishTimestamp": 1798102955,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.4.0-alpha.1 <0.5.0-0"
+          }
+        },
+        {
+          "version": "0.30.0-alpha.2",
+          "publishTimestamp": 1798099996,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.4.0-alpha.1 <0.5.0-0"
+          }
+        },
+        {
+          "version": "0.30.0-alpha.1",
+          "publishTimestamp": 1798076452,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.4.0-alpha.1 <0.5.0-0"
+          }
+        },
+        {
+          "version": "0.29.1",
+          "publishTimestamp": 1798100013,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.1 <0.4.0-0"
+          }
+        },
         {
           "version": "0.29.0",
           "publishTimestamp": 1797671744,
@@ -8966,17 +9053,17 @@
           "everos"
         ],
         "sortKeys": {
-          "github_stars": 14141
+          "github_stars": 14163
         }
       },
       "versions": [
         {
           "version": "0.2.0",
-          "publishTimestamp": 1798010707,
+          "publishTimestamp": 1798096512,
           "source": {
             "type": "git",
             "url": "https://github.com/EverMind-AI/EverOS",
-            "commit": "bbf9a6864b153dca33f1e5eeacf75e713ae9bcb8",
+            "commit": "2b04e59f3095811e2da55912f4e0f6b5bceb1695",
             "path": "plugins/dsh"
           },
           "engines": {
@@ -9002,7 +9089,7 @@
           "browser-automation"
         ],
         "sortKeys": {
-          "github_stars": 11199
+          "github_stars": 11215
         }
       },
       "versions": [
@@ -9045,10 +9132,46 @@
           "plugin-manager"
         ],
         "sortKeys": {
-          "github_stars": 15332
+          "github_stars": 15385
         }
       },
       "versions": [
+        {
+          "version": "1.88.11",
+          "publishTimestamp": 1798105500,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-market/dsh-market",
+            "commit": "e228b5384c2621df74f1b1afde57126f40fd1b7a"
+          },
+          "engines": {
+            "dsh": ">=0.1.0-rc.7"
+          }
+        },
+        {
+          "version": "1.88.10",
+          "publishTimestamp": 1798043179,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-market/dsh-market",
+            "commit": "a98a47a724f6ec766a23a2c1294625d7e7e6147e"
+          },
+          "engines": {
+            "dsh": ">=0.1.0-rc.7"
+          }
+        },
+        {
+          "version": "1.88.9",
+          "publishTimestamp": 1798040599,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-market/dsh-market",
+            "commit": "0c3a3cfdc32441445eeebdb53a28cea58ebc1573"
+          },
+          "engines": {
+            "dsh": "^0.1.0-rc.7 || ^0.1.1-rc.2 || ^0.1.2-alpha.2 || ^0.2.0-rc.1 || ^0.2.1-alpha.3 || ^0.2.1-rc.1 || ^0.2.2-rc.1 || ^0.2.3-alpha.1 || ^0.3.0-alpha.1"
+          }
+        },
         {
           "version": "1.88.8",
           "publishTimestamp": 1797837999,
@@ -12011,7 +12134,7 @@
           "modlens"
         ],
         "sortKeys": {
-          "github_stars": 5221
+          "github_stars": 5223
         }
       },
       "versions": [
@@ -12601,7 +12724,7 @@
           "ste100"
         ],
         "sortKeys": {
-          "github_stars": 7078
+          "github_stars": 7097
         }
       },
       "versions": [
@@ -12765,7 +12888,7 @@
           "repository-tools"
         ],
         "sortKeys": {
-          "github_stars": 6537
+          "github_stars": 6547
         }
       },
       "versions": [
@@ -13076,17 +13199,17 @@
           "plugin"
         ],
         "sortKeys": {
-          "github_stars": 3102
+          "github_stars": 3105
         }
       },
       "versions": [
         {
-          "version": "0.1.14",
-          "publishTimestamp": 1797589396,
+          "version": "0.1.15",
+          "publishTimestamp": 1798103821,
           "source": {
             "type": "git",
             "url": "https://github.com/zilliztech/memsearch",
-            "commit": "125f4a4f6fc00b850d441efec37b070fe7ec6a8c",
+            "commit": "133c92210d326dffd2db887a522f8d0dba9a6111",
             "path": "plugins/dsh"
           }
         }
@@ -13112,10 +13235,36 @@
           "agents"
         ],
         "sortKeys": {
-          "github_stars": 10931
+          "github_stars": 10989
         }
       },
       "versions": [
+        {
+          "version": "0.4.16-alpha.8",
+          "publishTimestamp": 1798078564,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/Fei2411/DeepSeek-Bot",
+            "commit": "44b32b3e82e6e42fb8bfcf9f6726799ba4777906",
+            "path": "ds-bot"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.5"
+          }
+        },
+        {
+          "version": "0.4.16-alpha.7",
+          "publishTimestamp": 1798022845,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/Fei2411/DeepSeek-Bot",
+            "commit": "904f6f1f889df9cd72133488bc84c1eee5147230",
+            "path": "ds-bot"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.5"
+          }
+        },
         {
           "version": "0.4.16-alpha.6",
           "publishTimestamp": 1797992311,
@@ -13885,7 +14034,7 @@
           "llm"
         ],
         "sortKeys": {
-          "github_stars": 3444
+          "github_stars": 3456
         }
       },
       "versions": [
@@ -14396,7 +14545,7 @@
           "chinese-platforms"
         ],
         "sortKeys": {
-          "github_stars": 2431
+          "github_stars": 2438
         }
       },
       "versions": [
@@ -14430,7 +14579,7 @@
           "tunnel"
         ],
         "sortKeys": {
-          "github_stars": 3403
+          "github_stars": 3410
         }
       },
       "versions": [
@@ -15530,7 +15679,7 @@
           "dsh-plugin"
         ],
         "sortKeys": {
-          "github_stars": 1624
+          "github_stars": 1625
         }
       },
       "versions": [
@@ -15597,11 +15746,11 @@
       "versions": [
         {
           "version": "0.1.0",
-          "publishTimestamp": 1797303133,
+          "publishTimestamp": 1798105520,
           "source": {
             "type": "git",
             "url": "https://github.com/mem9-ai/mem9",
-            "commit": "7410d37d54f74c19669a5dcb36d8c7d7e72d5e6b",
+            "commit": "386570b4fd817dafd96bb84287cacf4b3d2f0a3d",
             "path": "dsh-plugin"
           },
           "engines": {
@@ -15611,7 +15760,7 @@
       ],
       "metadata": {
         "sortKeys": {
-          "github_stars": 1238
+          "github_stars": 1239
         }
       }
     },
@@ -15638,7 +15787,7 @@
           "plugin"
         ],
         "sortKeys": {
-          "github_stars": 1331
+          "github_stars": 1332
         }
       },
       "versions": [
@@ -16493,7 +16642,7 @@
           "generative-ai"
         ],
         "sortKeys": {
-          "github_stars": 976
+          "github_stars": 975
         }
       },
       "versions": [
@@ -16544,7 +16693,7 @@
           "tauri"
         ],
         "sortKeys": {
-          "github_stars": 840
+          "github_stars": 839
         }
       },
       "versions": [
@@ -17149,17 +17298,17 @@
           "小红书"
         ],
         "sortKeys": {
-          "github_stars": 2096
+          "github_stars": 2111
         }
       },
       "versions": [
         {
           "version": "1.0.0",
-          "publishTimestamp": 1798018748,
+          "publishTimestamp": 1798086028,
           "source": {
             "type": "git",
             "url": "https://github.com/hanliang97/MatrixMedia",
-            "commit": "d8e5a104862d2abb06a58ddbc8ba22bbbf6c97aa",
+            "commit": "0dcf3991046365e90f7f5b7610e5c860f0fcc274",
             "path": "dsh-plugin"
           },
           "engines": {
@@ -17193,7 +17342,7 @@
           "gui-automation"
         ],
         "sortKeys": {
-          "github_stars": 961
+          "github_stars": 962
         }
       },
       "versions": [
@@ -17809,11 +17958,11 @@
       "versions": [
         {
           "version": "2.5.0",
-          "publishTimestamp": 1795325161,
+          "publishTimestamp": 1798099166,
           "source": {
             "type": "git",
             "url": "https://github.com/toby-bridges/api-relay-audit",
-            "commit": "c21351f709cade291122941e00de0accc620d7be"
+            "commit": "3da35278f28269191e735406a40dd39987dfc4fb"
           },
           "engines": {
             "dsh": "0.1.0-rc.6 || 0.1.7-rc.2 || 0.2.0-rc.2"
