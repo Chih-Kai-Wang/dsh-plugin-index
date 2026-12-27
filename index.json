@@ -50,6 +50,26 @@
       },
       "versions": [
         {
+          "version": "0.4.0-rc.1",
+          "publishTimestamp": 1798302220,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": "0.4.0-rc.1"
+          }
+        },
+        {
+          "version": "0.4.0-alpha.3",
+          "publishTimestamp": 1798300010,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": "0.4.0-alpha.3"
+          }
+        },
+        {
           "version": "0.4.0-alpha.2",
           "publishTimestamp": 1798270053,
           "source": {
@@ -562,8 +582,8 @@
       ],
       "metadata": {
         "sortKeys": {
-          "github_stars": 300520,
-          "npm_weekly_downloads": 16875
+          "github_stars": 300929,
+          "npm_weekly_downloads": 17059
         }
       }
     },
@@ -595,6 +615,26 @@
         "directory": "packages/subagent/subagent-codex"
       },
       "versions": [
+        {
+          "version": "0.4.0-rc.1",
+          "publishTimestamp": 1798302172,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": "0.4.0-rc.1"
+          }
+        },
+        {
+          "version": "0.4.0-alpha.3",
+          "publishTimestamp": 1798299933,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": "0.4.0-alpha.3"
+          }
+        },
         {
           "version": "0.4.0-alpha.2",
           "publishTimestamp": 1798270118,
@@ -1108,8 +1148,8 @@
       ],
       "metadata": {
         "sortKeys": {
-          "github_stars": 300520,
-          "npm_weekly_downloads": 22006
+          "github_stars": 300929,
+          "npm_weekly_downloads": 22307
         }
       }
     },
@@ -1129,7 +1169,7 @@
           "markdown"
         ],
         "sortKeys": {
-          "npm_weekly_downloads": 6089
+          "npm_weekly_downloads": 6274
         }
       },
       "versions": [
@@ -2300,8 +2340,8 @@
       ],
       "metadata": {
         "sortKeys": {
-          "github_stars": 10900,
-          "npm_weekly_downloads": 2280
+          "github_stars": 10901,
+          "npm_weekly_downloads": 2242
         }
       }
     },
@@ -2345,11 +2385,25 @@
           "ai-office"
         ],
         "sortKeys": {
-          "github_stars": 4210,
-          "npm_weekly_downloads": 25325
+          "github_stars": 4225,
+          "npm_weekly_downloads": 26964
         }
       },
       "versions": [
+        {
+          "version": "5.16.1",
+          "publishTimestamp": 1798343890,
+          "source": {
+            "type": "npm"
+          }
+        },
+        {
+          "version": "5.16.0",
+          "publishTimestamp": 1798279204,
+          "source": {
+            "type": "npm"
+          }
+        },
         {
           "version": "5.15.0",
           "publishTimestamp": 1798260736,
@@ -3846,8 +3900,8 @@
       ],
       "metadata": {
         "sortKeys": {
-          "github_stars": 5576,
-          "npm_weekly_downloads": 90421
+          "github_stars": 5584,
+          "npm_weekly_downloads": 90695
         }
       }
     },
@@ -3890,11 +3944,21 @@
           "ui"
         ],
         "sortKeys": {
-          "github_stars": 5781,
-          "npm_weekly_downloads": 148782
+          "github_stars": 5794,
+          "npm_weekly_downloads": 153016
         }
       },
       "versions": [
+        {
+          "version": "0.101.0",
+          "publishTimestamp": 1798364263,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.2 || >=0.2.1-rc.2 || >=0.2.2-rc.1 || >=0.3.0-rc.5 || >=0.4.0-rc.1"
+          }
+        },
         {
           "version": "0.100.1",
           "publishTimestamp": 1798238629,
@@ -5740,11 +5804,25 @@
           "language"
         ],
         "sortKeys": {
-          "github_stars": 877,
-          "npm_weekly_downloads": 54864
+          "github_stars": 876,
+          "npm_weekly_downloads": 56929
         }
       },
       "versions": [
+        {
+          "version": "1.9.132",
+          "publishTimestamp": 1798364495,
+          "source": {
+            "type": "npm"
+          }
+        },
+        {
+          "version": "1.9.131",
+          "publishTimestamp": 1798346651,
+          "source": {
+            "type": "npm"
+          }
+        },
         {
           "version": "1.9.130",
           "publishTimestamp": 1798276626,
@@ -8169,11 +8247,21 @@
           "ui"
         ],
         "sortKeys": {
-          "github_stars": 365,
-          "npm_weekly_downloads": 23032
+          "github_stars": 367,
+          "npm_weekly_downloads": 21915
         }
       },
       "versions": [
+        {
+          "version": "0.30.0",
+          "publishTimestamp": 1798341493,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.4.0-rc.1 <0.5.0-0"
+          }
+        },
         {
           "version": "0.30.0-alpha.4",
           "publishTimestamp": 1798166797,
@@ -9179,17 +9267,17 @@
           "everos"
         ],
         "sortKeys": {
-          "github_stars": 14209
+          "github_stars": 14213
         }
       },
       "versions": [
         {
           "version": "0.2.0",
-          "publishTimestamp": 1798203564,
+          "publishTimestamp": 1798359181,
           "source": {
             "type": "git",
             "url": "https://github.com/EverMind-AI/EverOS",
-            "commit": "d832577f1551c9a64126223079953f68e52652ed",
+            "commit": "2ba8d913007acfbd650cc6063f6885b85ee1dc4b",
             "path": "plugins/dsh"
           },
           "engines": {
@@ -9215,7 +9303,7 @@
           "browser-automation"
         ],
         "sortKeys": {
-          "github_stars": 11238
+          "github_stars": 11249
         }
       },
       "versions": [
@@ -9258,10 +9346,34 @@
           "plugin-manager"
         ],
         "sortKeys": {
-          "github_stars": 15511
+          "github_stars": 15557
         }
       },
       "versions": [
+        {
+          "version": "1.89.1",
+          "publishTimestamp": 1798304516,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-market/dsh-market",
+            "commit": "95e8ce9e7cb51ec1309b9333e4d6946af3aa9a6f"
+          },
+          "engines": {
+            "dsh": ">=0.1.0-rc.7"
+          }
+        },
+        {
+          "version": "1.89.0",
+          "publishTimestamp": 1798282542,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-market/dsh-market",
+            "commit": "a9d72a6e6c3ca5c70ba4998e3866d71e6031066e"
+          },
+          "engines": {
+            "dsh": ">=0.1.0-rc.7"
+          }
+        },
         {
           "version": "1.89.0-beta.2",
           "publishTimestamp": 1798215610,
@@ -12284,7 +12396,7 @@
           "modlens"
         ],
         "sortKeys": {
-          "github_stars": 5227
+          "github_stars": 5228
         }
       },
       "versions": [
@@ -12874,7 +12986,7 @@
           "ste100"
         ],
         "sortKeys": {
-          "github_stars": 7120
+          "github_stars": 7130
         }
       },
       "versions": [
@@ -13047,10 +13159,22 @@
           "repository-tools"
         ],
         "sortKeys": {
-          "github_stars": 6564
+          "github_stars": 6582
         }
       },
       "versions": [
+        {
+          "version": "0.5.12",
+          "publishTimestamp": 1798359541,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/T-Auto/dsh-ops",
+            "commit": "671f23311b8527b819b81a78465b3433b36fe66e"
+          },
+          "engines": {
+            "dsh": ">=0.4.0-rc.1"
+          }
+        },
         {
           "version": "0.5.11",
           "publishTimestamp": 1797706798,
@@ -13358,7 +13482,7 @@
           "plugin"
         ],
         "sortKeys": {
-          "github_stars": 3109
+          "github_stars": 3116
         }
       },
       "versions": [
@@ -13394,10 +13518,23 @@
           "agents"
         ],
         "sortKeys": {
-          "github_stars": 11050
+          "github_stars": 11070
         }
       },
       "versions": [
+        {
+          "version": "0.4.16-alpha.12",
+          "publishTimestamp": 1798282699,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/Fei2411/DeepSeek-Bot",
+            "commit": "5287dc8654a4c1dbf2342aa6241e7943c5b40340",
+            "path": "ds-bot"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.5"
+          }
+        },
         {
           "version": "0.4.16-alpha.11",
           "publishTimestamp": 1798199793,
@@ -14232,7 +14369,7 @@
           "llm"
         ],
         "sortKeys": {
-          "github_stars": 3478
+          "github_stars": 3486
         }
       },
       "versions": [
@@ -14743,7 +14880,7 @@
           "chinese-platforms"
         ],
         "sortKeys": {
-          "github_stars": 2448
+          "github_stars": 2452
         }
       },
       "versions": [
@@ -14777,7 +14914,7 @@
           "tunnel"
         ],
         "sortKeys": {
-          "github_stars": 3424
+          "github_stars": 3436
         }
       },
       "versions": [
@@ -15985,10 +16122,22 @@
           "plugin"
         ],
         "sortKeys": {
-          "github_stars": 1336
+          "github_stars": 1338
         }
       },
       "versions": [
+        {
+          "version": "3.8.1",
+          "publishTimestamp": 1798283255,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/ysr666/dsh-vision-router",
+            "commit": "0e464a95dde61038bca8442874cd01115f331224"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.5 <0.3.1-0 || >=0.4.0-alpha.1 <0.4.1-0"
+          }
+        },
         {
           "version": "3.8.0",
           "publishTimestamp": 1798183132,
@@ -17508,7 +17657,7 @@
           "小红书"
         ],
         "sortKeys": {
-          "github_stars": 2123
+          "github_stars": 2134
         }
       },
       "versions": [
@@ -17552,7 +17701,7 @@
           "gui-automation"
         ],
         "sortKeys": {
-          "github_stars": 961
+          "github_stars": 962
         }
       },
       "versions": [
